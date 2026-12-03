@@ -1,0 +1,5 @@
+,mean,std,min,max
+MLP przed obroną,12.3,3.4,7.0,15.4
+MLP po obronie,44.4,12.2,31.8,59.4
+las przed obroną,4.7,0.5,4.2,5.2
+las po obronie (maska + spójne),11.3,0.3,11.0,11.6

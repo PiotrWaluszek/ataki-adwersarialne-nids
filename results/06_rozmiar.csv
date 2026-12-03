@@ -1,0 +1,5 @@
+,rozmiar pliku [MB],złożoność
+MLP przed obroną,0.17903804779052734,13 057 parametrów
+MLP po obronie,0.1790313720703125,13 057 parametrów
+las przed obroną,7.348259925842285,62 954 węzłów w 100 drzewach
+las po obronie (maska + spójne),11.246895790100098,76 558 węzłów w 100 drzewach

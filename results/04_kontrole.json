@@ -1,0 +1,7 @@
+{
+ "odsetek zerowych gradientów (obronione sieci, najwięcej)": 0.0,
+ "konfiguracje, w których FGSM silniejszy od PGD o > 1 rekord": 0,
+ "konfiguracje, w których recall rośnie z ε o > 1 rekord": 0,
+ "przewaga silnego ataku nad PGD przy ε ≤ 0.1 [p.p.], najwięcej": 9.44881889763779,
+ "przewaga silnego ataku nad PGD przy ε > 0.1 [p.p.], najwięcej": 99.32508436445444
+}

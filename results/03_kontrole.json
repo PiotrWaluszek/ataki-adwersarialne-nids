@@ -1,0 +1,10 @@
+{
+ "największe przekroczenie ε": 2.9802322387695312e-08,
+ "największa zmiana poza maską": 0.0,
+ "największa zmiana w dół z maską": 0.0,
+ "zaburzane rekordy: tylko ataki (y = 1)": true,
+ "konfiguracje, w których PGD słabszy od FGSM": 1,
+ "konfiguracje, w których recall PGD rośnie z ε": 0,
+ "największy odsetek zerowych gradientów": 0.0,
+ "wariant spójny: odsetek próbek łamiących reguły": 0.0
+}

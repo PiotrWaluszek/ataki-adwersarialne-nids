@@ -1,0 +1,26 @@
+model,ziarno,alarmy (cały poniedziałek),alarmy na godzinę
+MLP przed obroną,0,961,120.125
+MLP przed obroną,1,1432,179.0
+MLP przed obroną,2,2721,340.125
+MLP przed obroną,3,2697,337.125
+MLP przed obroną,4,2565,320.625
+MLP po obronie,0,2421,302.625
+MLP po obronie,1,2056,257.0
+MLP po obronie,2,3092,386.5
+MLP po obronie,3,3124,390.5
+MLP po obronie,4,3118,389.75
+las przed obroną,0,205,25.625
+las przed obroną,1,231,28.875
+las przed obroną,2,222,27.75
+las przed obroną,3,225,28.125
+las przed obroną,4,230,28.75
+las po obronie (maska),0,211,26.375
+las po obronie (maska),1,226,28.25
+las po obronie (maska),2,228,28.5
+las po obronie (maska),3,223,27.875
+las po obronie (maska),4,231,28.875
+las po obronie (maska + spójne),0,221,27.625
+las po obronie (maska + spójne),1,211,26.375
+las po obronie (maska + spójne),2,237,29.625
+las po obronie (maska + spójne),3,234,29.25
+las po obronie (maska + spójne),4,216,27.0

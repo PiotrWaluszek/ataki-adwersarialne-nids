@@ -1,0 +1,37 @@
+wariant,eps,atak,omija detekcję,spójne,spójne bez reguły o liczbie pakietów,zmienione cechy (mediana)
+bez ograniczeń,0.01,DoS Hulk,2693,0.0,0.18418121054585965,16.0
+bez ograniczeń,0.01,FTP-Patator,287,0.0,0.09407665505226481,19.0
+bez ograniczeń,0.02,DoS Hulk,5931,0.0,0.10706457595683695,17.0
+bez ograniczeń,0.02,FTP-Patator,888,0.0,0.6486486486486487,17.0
+bez ograniczeń,0.05,DoS Hulk,25643,0.0,0.013960925008774324,19.0
+bez ograniczeń,0.05,FTP-Patator,888,0.0,0.0,17.0
+bez ograniczeń,0.1,DoS Hulk,25643,0.0008579339390866903,0.005654564598525914,19.0
+bez ograniczeń,0.1,FTP-Patator,888,0.0,0.0,17.0
+bez ograniczeń,0.15,DoS Hulk,25643,0.0030807627812658427,0.0030807627812658427,19.0
+bez ograniczeń,0.15,FTP-Patator,888,0.0,0.0,17.0
+bez ograniczeń,0.2,DoS Hulk,25643,0.0,0.0,19.0
+bez ograniczeń,0.2,FTP-Patator,888,0.0,0.0,17.0
+z maską,0.01,DoS Hulk,252,0.14285714285714285,0.5277777777777778,5.0
+z maską,0.01,FTP-Patator,11,0.0,0.5454545454545454,7.0
+z maską,0.02,DoS Hulk,2204,0.02041742286751361,0.22686025408348456,5.0
+z maską,0.02,FTP-Patator,311,0.0,0.13183279742765272,10.0
+z maską,0.05,DoS Hulk,6297,0.010639987295537558,0.07225663014133714,6.0
+z maską,0.05,FTP-Patator,888,0.0,0.5867117117117117,6.0
+z maską,0.1,DoS Hulk,24597,0.0043907793633369925,0.0043907793633369925,8.0
+z maską,0.1,FTP-Patator,888,0.0,0.0,6.0
+z maską,0.15,DoS Hulk,25642,0.008150690273769596,0.008150690273769596,8.0
+z maską,0.15,FTP-Patator,888,0.0,0.0,6.0
+z maską,0.2,DoS Hulk,25643,0.005342588620676208,0.005342588620676208,8.0
+z maską,0.2,FTP-Patator,888,0.0,0.0,7.0
+spójny,0.01,DoS Hulk,115,1.0,1.0,3.0
+spójny,0.01,FTP-Patator,2,1.0,1.0,6.5
+spójny,0.02,DoS Hulk,441,1.0,1.0,6.0
+spójny,0.02,FTP-Patator,23,1.0,1.0,7.0
+spójny,0.05,DoS Hulk,3534,1.0,1.0,7.0
+spójny,0.05,FTP-Patator,888,1.0,1.0,7.0
+spójny,0.1,DoS Hulk,14238,1.0,1.0,11.0
+spójny,0.1,FTP-Patator,888,1.0,1.0,7.0
+spójny,0.15,DoS Hulk,25557,1.0,1.0,11.0
+spójny,0.15,FTP-Patator,888,1.0,1.0,7.0
+spójny,0.2,DoS Hulk,25629,1.0,1.0,11.0
+spójny,0.2,FTP-Patator,888,1.0,1.0,7.0

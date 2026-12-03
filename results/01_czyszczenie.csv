@@ -1,0 +1,8 @@
+krok,BENIGN,DoS Hulk,FTP-Patator,razem,ubyło
+0. przed czyszczeniem,872105,231073,7938,1111116,0
+1. bez NaN i Inf,871496,230124,7935,1109555,1561
+2. bez duplikatów,821166,172846,5931,999943,109612
+3. bez sprzecznych etykiet,821095,172775,5931,999801,142
+4. bez wartości ujemnych,820005,172617,5927,998549,1252
+"5. bez portu i zbędnych kolumn, bez duplikatów",759782,172617,5927,938326,60223
+6. bez sprzecznych etykiet (60 cech),759781,172616,5927,938324,2

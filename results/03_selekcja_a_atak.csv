@@ -1,0 +1,71 @@
+cechy,wariant,eps,atak,recall
+20,bez ograniczeń,0.0,DoS Hulk,0.990383129924301
+20,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+20,bez ograniczeń,0.01,DoS Hulk,0.8863741696276842
+20,bez ograniczeń,0.01,FTP-Patator,0.6760404949381328
+20,bez ograniczeń,0.02,DoS Hulk,0.761316236675421
+20,bez ograniczeń,0.02,FTP-Patator,0.0
+20,bez ograniczeń,0.05,DoS Hulk,0.0
+20,bez ograniczeń,0.05,FTP-Patator,0.0
+20,bez ograniczeń,0.1,DoS Hulk,0.0
+20,bez ograniczeń,0.1,FTP-Patator,0.0
+20,bez ograniczeń,0.15,DoS Hulk,0.0
+20,bez ograniczeń,0.15,FTP-Patator,0.0
+20,bez ograniczeń,0.2,DoS Hulk,0.0
+20,bez ograniczeń,0.2,FTP-Patator,0.0
+20,z maską,0.0,DoS Hulk,0.990383129924301
+20,z maską,0.0,FTP-Patator,0.9988751406074241
+20,z maską,0.01,DoS Hulk,0.9806503939440754
+20,z maską,0.01,FTP-Patator,0.9865016872890888
+20,z maską,0.02,DoS Hulk,0.9052603120655028
+20,z maską,0.02,FTP-Patator,0.6490438695163104
+20,z maską,0.05,DoS Hulk,0.7471805963231887
+20,z maską,0.05,FTP-Patator,0.0
+20,z maską,0.1,DoS Hulk,0.04039857871157114
+20,z maską,0.1,FTP-Patator,0.0
+20,z maską,0.15,DoS Hulk,3.862196817549822e-05
+20,z maską,0.15,FTP-Patator,0.0
+20,z maską,0.2,DoS Hulk,0.0
+20,z maską,0.2,FTP-Patator,0.0
+20,spójny,0.0,DoS Hulk,0.990383129924301
+20,spójny,0.0,FTP-Patator,0.9988751406074241
+20,spójny,0.01,DoS Hulk,0.9859416035841186
+20,spójny,0.01,FTP-Patator,0.9966254218222722
+20,spójny,0.02,DoS Hulk,0.9733508419589062
+20,spójny,0.02,FTP-Patator,0.9730033745781778
+20,spójny,0.05,DoS Hulk,0.8538930943920903
+20,spójny,0.05,FTP-Patator,0.0
+20,spójny,0.1,DoS Hulk,0.44048354704155723
+20,spójny,0.1,FTP-Patator,0.0
+20,spójny,0.15,DoS Hulk,0.0033214892630928474
+20,spójny,0.15,FTP-Patator,0.0
+20,spójny,0.2,DoS Hulk,0.0005407075544569751
+20,spójny,0.2,FTP-Patator,0.0
+60,bez ograniczeń,0.0,DoS Hulk,0.9924687162057778
+60,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+60,bez ograniczeń,0.01,DoS Hulk,0.9606442144291674
+60,bez ograniczeń,0.01,FTP-Patator,0.9955005624296963
+60,bez ograniczeń,0.02,DoS Hulk,0.8448169318708482
+60,bez ograniczeń,0.02,FTP-Patator,0.41057367829021374
+60,bez ograniczeń,0.05,DoS Hulk,0.4047968484473969
+60,bez ograniczeń,0.05,FTP-Patator,0.0
+60,bez ograniczeń,0.1,DoS Hulk,0.00011586590452649467
+60,bez ograniczeń,0.1,FTP-Patator,0.0
+60,bez ograniczeń,0.15,DoS Hulk,0.0
+60,bez ograniczeń,0.15,FTP-Patator,0.0
+60,bez ograniczeń,0.2,DoS Hulk,0.0
+60,bez ograniczeń,0.2,FTP-Patator,0.0
+60,z maską,0.0,DoS Hulk,0.9924687162057778
+60,z maską,0.0,FTP-Patator,0.9988751406074241
+60,z maską,0.01,DoS Hulk,0.9906921056697049
+60,z maską,0.01,FTP-Patator,0.9988751406074241
+60,z maską,0.02,DoS Hulk,0.986907152788506
+60,z maską,0.02,FTP-Patator,0.9988751406074241
+60,z maską,0.05,DoS Hulk,0.9163448169318709
+60,z maską,0.05,FTP-Patator,0.5725534308211474
+60,z maską,0.1,DoS Hulk,0.8344662443998146
+60,z maską,0.1,FTP-Patator,0.0
+60,z maską,0.15,DoS Hulk,0.6283794222153561
+60,z maską,0.15,FTP-Patator,0.0
+60,z maską,0.2,DoS Hulk,0.2021473814305577
+60,z maską,0.2,FTP-Patator,0.0

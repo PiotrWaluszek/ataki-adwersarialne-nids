@@ -1,0 +1,22 @@
+{
+ "after_nan_inf_duplicates": {
+  "BENIGN": 821166,
+  "DoS Hulk": 172846,
+  "FTP-Patator": 5931
+ },
+ "after_cleaning": {
+  "BENIGN": 759781,
+  "DoS Hulk": 172616,
+  "FTP-Patator": 5927
+ },
+ "n_features": 60,
+ "monday_shared_with_tue_wed": 24646,
+ "monday_final": 433650,
+ "test": {
+  "BENIGN": 113968,
+  "DoS Hulk": 25892,
+  "FTP-Patator": 889
+ },
+ "size_mb_before": 661.2,
+ "size_mb_after": 214.8
+}

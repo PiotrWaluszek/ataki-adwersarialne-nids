@@ -1,0 +1,52 @@
+{
+ "selected_features": [
+  "Total Fwd Packets",
+  "Total Backward Packets",
+  "Total Length of Fwd Packets",
+  "Fwd Packet Length Max",
+  "Fwd Packet Length Min",
+  "Fwd Packet Length Std",
+  "Bwd Packet Length Min",
+  "Flow IAT Std",
+  "Fwd IAT Total",
+  "Fwd IAT Mean",
+  "Fwd IAT Max",
+  "Fwd Header Length",
+  "Bwd Header Length",
+  "Min Packet Length",
+  "Packet Length Variance",
+  "Init_Win_bytes_forward",
+  "Init_Win_bytes_backward",
+  "Active Mean",
+  "Active Max",
+  "Active Min"
+ ],
+ "rf_params": {
+  "n_estimators": 100,
+  "max_depth": 20,
+  "min_samples_split": 10
+ },
+ "mlp_params": {
+  "layers": [
+   128,
+   64,
+   32
+  ],
+  "dropout": 0.0,
+  "learning_rate": 0.0003
+ },
+ "thresholds": {
+  "rf_seed0": 0.6579934668709442,
+  "mlp_seed0": 0.8562650680541992,
+  "rf_seed1": 0.5767474622785701,
+  "mlp_seed1": 0.5723207592964172,
+  "rf_seed2": 0.5992276369103693,
+  "mlp_seed2": 0.7449089884757996,
+  "rf_seed3": 0.6254269954907026,
+  "mlp_seed3": 0.646691620349884,
+  "rf_seed4": 0.5771886102504412,
+  "mlp_seed4": 0.4602620005607605,
+  "mlp_b": 0.9102092981338501,
+  "mlp_60": 0.816015362739563
+ }
+}

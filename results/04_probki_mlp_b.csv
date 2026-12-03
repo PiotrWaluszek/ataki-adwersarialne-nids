@@ -1,0 +1,1051 @@
+model,ziarno,źródło próbek,wariant,eps,atak,recall
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.990383129924301
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,0,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9906921056697049
+MLP po obronie,0,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9994979144137185
+las przed obroną,0,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9997296462227715
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9910783253514599
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,1,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9913100571605129
+MLP po obronie,1,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,1,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999768268190947
+las przed obroną,1,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9998068901591225
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999613780318245
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.989456202688089
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,2,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9907693496060559
+MLP po obronie,2,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,2,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+las przed obroną,2,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.0,FTP-Patator,1.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.0,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9909238374787579
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,3,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9908465935424069
+MLP po obronie,3,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+las przed obroną,3,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9940908388691487
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,4,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9901900200834235
+MLP po obronie,4,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9997296462227715
+las przed obroną,4,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.0,DoS Hulk,0.9997296462227715
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9386683145373088
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9640044994375703
+MLP po obronie,0,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9913873010968639
+MLP po obronie,0,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.039046809825428706
+las przed obroną,0,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.02892785416344817
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.045535300478912404
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9784875637262475
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9763779527559056
+MLP po obronie,1,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9912328132241619
+MLP po obronie,1,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,1,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.044299397497296465
+las przed obroną,1,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.04410628765641897
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.045149080797157425
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9716514753591843
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.984251968503937
+MLP po obronie,2,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9909238374787579
+MLP po obronie,2,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,2,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.042097945311293065
+las przed obroną,2,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.04592152016066739
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.027691951181832226
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9872547505020856
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9887514060742407
+MLP po obronie,3,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9914259230650394
+MLP po obronie,3,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.043565580101961994
+las przed obroną,3,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.03325351459910397
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.046462227715124364
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9866367990112777
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9932508436445444
+MLP po obronie,4,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.9906534837015294
+MLP po obronie,4,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.04480148308357794
+las przed obroną,4,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.04522632473350842
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.01,DoS Hulk,0.045612544415263405
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.01,FTP-Patator,0.0
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.8640120500540708
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.015748031496062992
+MLP po obronie,0,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.9912714351923374
+MLP po obronie,0,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.0017766105360729183
+las przed obroną,0,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.00347597713579484
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.011393480611771976
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.8575621813687625
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.023622047244094488
+MLP po obronie,1,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.9908079715742314
+MLP po obronie,1,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,1,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.006758844430712189
+las przed obroną,1,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.005291209640043257
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.013401822956897883
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.892090220917658
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.5118110236220472
+MLP po obronie,2,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.9911169473196354
+MLP po obronie,2,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,2,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.010891395025490498
+las przed obroną,2,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.012320407847983933
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.007260930016993666
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.8832071682372934
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.6681664791901012
+MLP po obronie,3,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.9917348988104434
+MLP po obronie,3,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.0021242082496524023
+las przed obroną,3,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.010505175343735516
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.014251506256758844
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.8918971110767805
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.8413948256467941
+MLP po obronie,4,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.989919666306195
+MLP po obronie,4,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.009655492043874557
+las przed obroną,4,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.01042793140738452
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.02,DoS Hulk,0.01131623667542098
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.02,FTP-Patator,0.0011248593925759281
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.3318013285957052
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.9636953499150317
+MLP po obronie,0,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.9966254218222722
+las przed obroną,0,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las przed obroną,0,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.4091225088830527
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.9747412328132241
+MLP po obronie,1,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.9977502812148481
+las przed obroną,1,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las przed obroną,1,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.05,DoS Hulk,7.724393635099645e-05
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.391549513363201
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.9901900200834235
+MLP po obronie,2,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.9977502812148481
+las przed obroną,2,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las przed obroną,2,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.05,DoS Hulk,3.862196817549822e-05
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.2834466244399815
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.9638498377877337
+MLP po obronie,3,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las przed obroną,3,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.05,DoS Hulk,7.724393635099645e-05
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.05,DoS Hulk,3.862196817549822e-05
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.3728951027344353
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.9847829445388537
+MLP po obronie,4,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.0
+las przed obroną,4,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.05,DoS Hulk,0.00011586590452649467
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.05,DoS Hulk,7.724393635099645e-05
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.05,FTP-Patator,0.0
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.9039857871157114
+MLP po obronie,0,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.312710911136108
+las przed obroną,0,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las przed obroną,0,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.00023173180905298934
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.8359725011586591
+MLP po obronie,1,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.3093363329583802
+las przed obroną,1,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las przed obroną,1,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.1,DoS Hulk,3.862196817549822e-05
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.8947937586899428
+MLP po obronie,2,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.31833520809898763
+las przed obroną,2,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las przed obroną,2,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.9000463463618106
+MLP po obronie,3,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.3217097862767154
+las przed obroną,3,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las przed obroną,3,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.7747566816004944
+MLP po obronie,4,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.5343082114735658
+las przed obroną,4,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las przed obroną,4,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.1,DoS Hulk,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.1,FTP-Patator,0.0
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.8501081415108914
+MLP po obronie,0,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.6861642294713161
+las przed obroną,0,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las przed obroną,0,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.4622663370925382
+MLP po obronie,1,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.3048368953880765
+las przed obroną,1,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las przed obroną,1,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.7200293526958134
+MLP po obronie,2,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las przed obroną,2,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las przed obroną,2,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.76278387146609
+MLP po obronie,3,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.3093363329583802
+las przed obroną,3,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las przed obroną,3,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.4213656727946856
+MLP po obronie,4,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.7570303712035995
+las przed obroną,4,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las przed obroną,4,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.15,DoS Hulk,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.15,FTP-Patator,0.0
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+MLP przed obroną,0,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.7572609300169937
+MLP po obronie,0,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.6794150731158605
+las przed obroną,0,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las przed obroną,0,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska),0,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska + spójne),0,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+MLP przed obroną,1,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.19507956125444154
+MLP po obronie,1,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.29021372328458944
+las przed obroną,1,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las przed obroną,1,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska),1,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska + spójne),1,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+MLP przed obroną,2,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.4914645450332149
+MLP po obronie,2,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las przed obroną,2,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las przed obroną,2,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska),2,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska + spójne),2,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+MLP przed obroną,3,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.5468484473968793
+MLP po obronie,3,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.031496062992125984
+las przed obroną,3,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las przed obroną,3,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska),3,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska + spójne),3,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+MLP przed obroną,4,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0957824810752356
+MLP po obronie,4,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.6760404949381328
+las przed obroną,4,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las przed obroną,4,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska),4,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.2,DoS Hulk,0.0
+las po obronie (maska + spójne),4,mlp_b,bez ograniczeń,0.2,FTP-Patator,0.0
+MLP przed obroną,0,mlp_b,z maską,0.0,DoS Hulk,0.990383129924301
+MLP przed obroną,0,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,0,mlp_b,z maską,0.0,DoS Hulk,0.9906921056697049
+MLP po obronie,0,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,z maską,0.0,DoS Hulk,0.9994979144137185
+las przed obroną,0,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),0,mlp_b,z maską,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska),0,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),0,mlp_b,z maską,0.0,DoS Hulk,0.9997296462227715
+las po obronie (maska + spójne),0,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,1,mlp_b,z maską,0.0,DoS Hulk,0.9910783253514599
+MLP przed obroną,1,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,1,mlp_b,z maską,0.0,DoS Hulk,0.9913100571605129
+MLP po obronie,1,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,1,mlp_b,z maską,0.0,DoS Hulk,0.999768268190947
+las przed obroną,1,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),1,mlp_b,z maską,0.0,DoS Hulk,0.9998068901591225
+las po obronie (maska),1,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),1,mlp_b,z maską,0.0,DoS Hulk,0.999613780318245
+las po obronie (maska + spójne),1,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,z maską,0.0,DoS Hulk,0.989456202688089
+MLP przed obroną,2,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,2,mlp_b,z maską,0.0,DoS Hulk,0.9907693496060559
+MLP po obronie,2,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,2,mlp_b,z maską,0.0,DoS Hulk,0.999691024254596
+las przed obroną,2,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),2,mlp_b,z maską,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska),2,mlp_b,z maską,0.0,FTP-Patator,1.0
+las po obronie (maska + spójne),2,mlp_b,z maską,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska + spójne),2,mlp_b,z maską,0.0,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,z maską,0.0,DoS Hulk,0.9909238374787579
+MLP przed obroną,3,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,3,mlp_b,z maską,0.0,DoS Hulk,0.9908465935424069
+MLP po obronie,3,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,z maską,0.0,DoS Hulk,0.999691024254596
+las przed obroną,3,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),3,mlp_b,z maską,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska),3,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),3,mlp_b,z maską,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska + spójne),3,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,4,mlp_b,z maską,0.0,DoS Hulk,0.9940908388691487
+MLP przed obroną,4,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,4,mlp_b,z maską,0.0,DoS Hulk,0.9901900200834235
+MLP po obronie,4,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,z maską,0.0,DoS Hulk,0.9997296462227715
+las przed obroną,4,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),4,mlp_b,z maską,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska),4,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),4,mlp_b,z maską,0.0,DoS Hulk,0.9997296462227715
+las po obronie (maska + spójne),4,mlp_b,z maską,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,0,mlp_b,z maską,0.01,DoS Hulk,0.9877568360883671
+MLP przed obroną,0,mlp_b,z maską,0.01,FTP-Patator,0.9932508436445444
+MLP po obronie,0,mlp_b,z maską,0.01,DoS Hulk,0.9917348988104434
+MLP po obronie,0,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,z maską,0.01,DoS Hulk,0.9187007569905763
+las przed obroną,0,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska),0,mlp_b,z maską,0.01,DoS Hulk,0.999845512127298
+las po obronie (maska),0,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),0,mlp_b,z maską,0.01,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),0,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+MLP przed obroną,1,mlp_b,z maską,0.01,DoS Hulk,0.9909624594469334
+MLP przed obroną,1,mlp_b,z maską,0.01,FTP-Patator,0.9966254218222722
+MLP po obronie,1,mlp_b,z maską,0.01,DoS Hulk,0.9918121427467944
+MLP po obronie,1,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,1,mlp_b,z maską,0.01,DoS Hulk,0.9207477213038776
+las przed obroną,1,mlp_b,z maską,0.01,FTP-Patator,0.9977502812148481
+las po obronie (maska),1,mlp_b,z maską,0.01,DoS Hulk,0.9998841340954735
+las po obronie (maska),1,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),1,mlp_b,z maską,0.01,DoS Hulk,0.9998841340954735
+las po obronie (maska + spójne),1,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,z maską,0.01,DoS Hulk,0.9874092383747876
+MLP przed obroną,2,mlp_b,z maską,0.01,FTP-Patator,0.9966254218222722
+MLP po obronie,2,mlp_b,z maską,0.01,DoS Hulk,0.9914259230650394
+MLP po obronie,2,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,2,mlp_b,z maską,0.01,DoS Hulk,0.9214042947628611
+las przed obroną,2,mlp_b,z maską,0.01,FTP-Patator,0.9865016872890888
+las po obronie (maska),2,mlp_b,z maską,0.01,DoS Hulk,0.999845512127298
+las po obronie (maska),2,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),2,mlp_b,z maską,0.01,DoS Hulk,0.9998841340954735
+las po obronie (maska + spójne),2,mlp_b,z maską,0.01,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,z maską,0.01,DoS Hulk,0.9909238374787579
+MLP przed obroną,3,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+MLP po obronie,3,mlp_b,z maską,0.01,DoS Hulk,0.9920052525876719
+MLP po obronie,3,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,z maską,0.01,DoS Hulk,0.9192028425768577
+las przed obroną,3,mlp_b,z maską,0.01,FTP-Patator,0.9955005624296963
+las po obronie (maska),3,mlp_b,z maską,0.01,DoS Hulk,0.9999613780318245
+las po obronie (maska),3,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),3,mlp_b,z maską,0.01,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,z maską,0.01,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,z maską,0.01,DoS Hulk,0.9948632782326587
+MLP przed obroną,4,mlp_b,z maską,0.01,FTP-Patator,0.9977502812148481
+MLP po obronie,4,mlp_b,z maską,0.01,DoS Hulk,0.9914259230650394
+MLP po obronie,4,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,z maską,0.01,DoS Hulk,0.922253978062722
+las przed obroną,4,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska),4,mlp_b,z maską,0.01,DoS Hulk,0.9998841340954735
+las po obronie (maska),4,mlp_b,z maską,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),4,mlp_b,z maską,0.01,DoS Hulk,0.999922756063649
+las po obronie (maska + spójne),4,mlp_b,z maską,0.01,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,z maską,0.02,DoS Hulk,0.9547350532983161
+MLP przed obroną,0,mlp_b,z maską,0.02,FTP-Patator,0.84251968503937
+MLP po obronie,0,mlp_b,z maską,0.02,DoS Hulk,0.9918893866831454
+MLP po obronie,0,mlp_b,z maską,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,z maską,0.02,DoS Hulk,0.511316236675421
+las przed obroną,0,mlp_b,z maską,0.02,FTP-Patator,0.968503937007874
+las po obronie (maska),0,mlp_b,z maską,0.02,DoS Hulk,0.999459292445543
+las po obronie (maska),0,mlp_b,z maską,0.02,FTP-Patator,0.9977502812148481
+las po obronie (maska + spójne),0,mlp_b,z maską,0.02,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),0,mlp_b,z maską,0.02,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,z maską,0.02,DoS Hulk,0.9812683454348834
+MLP przed obroną,1,mlp_b,z maską,0.02,FTP-Patator,0.7277840269966255
+MLP po obronie,1,mlp_b,z maską,0.02,DoS Hulk,0.9973737061640662
+MLP po obronie,1,mlp_b,z maską,0.02,FTP-Patator,1.0
+las przed obroną,1,mlp_b,z maską,0.02,DoS Hulk,0.5247180596323189
+las przed obroną,1,mlp_b,z maską,0.02,FTP-Patator,0.983127109111361
+las po obronie (maska),1,mlp_b,z maską,0.02,DoS Hulk,0.999691024254596
+las po obronie (maska),1,mlp_b,z maską,0.02,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),1,mlp_b,z maską,0.02,DoS Hulk,0.9998841340954735
+las po obronie (maska + spójne),1,mlp_b,z maską,0.02,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,z maską,0.02,DoS Hulk,0.9739301714815387
+MLP przed obroną,2,mlp_b,z maską,0.02,FTP-Patator,0.9797525309336333
+MLP po obronie,2,mlp_b,z maską,0.02,DoS Hulk,0.999304804572841
+MLP po obronie,2,mlp_b,z maską,0.02,FTP-Patator,1.0
+las przed obroną,2,mlp_b,z maską,0.02,DoS Hulk,0.5297775374633091
+las przed obroną,2,mlp_b,z maską,0.02,FTP-Patator,0.6670416197975253
+las po obronie (maska),2,mlp_b,z maską,0.02,DoS Hulk,0.999845512127298
+las po obronie (maska),2,mlp_b,z maską,0.02,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),2,mlp_b,z maską,0.02,DoS Hulk,0.999922756063649
+las po obronie (maska + spójne),2,mlp_b,z maską,0.02,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,z maską,0.02,DoS Hulk,0.9876409701838406
+MLP przed obroną,3,mlp_b,z maską,0.02,FTP-Patator,0.9820022497187851
+MLP po obronie,3,mlp_b,z maską,0.02,DoS Hulk,0.9993434265410165
+MLP po obronie,3,mlp_b,z maską,0.02,FTP-Patator,1.0
+las przed obroną,3,mlp_b,z maską,0.02,DoS Hulk,0.5173798856789742
+las przed obroną,3,mlp_b,z maską,0.02,FTP-Patator,0.983127109111361
+las po obronie (maska),3,mlp_b,z maską,0.02,DoS Hulk,0.9999613780318245
+las po obronie (maska),3,mlp_b,z maską,0.02,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),3,mlp_b,z maską,0.02,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,z maską,0.02,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,z maską,0.02,DoS Hulk,0.9924300942376023
+MLP przed obroną,4,mlp_b,z maską,0.02,FTP-Patator,0.983127109111361
+MLP po obronie,4,mlp_b,z maską,0.02,DoS Hulk,0.9921983624285493
+MLP po obronie,4,mlp_b,z maską,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,z maską,0.02,DoS Hulk,0.5325969411401205
+las przed obroną,4,mlp_b,z maską,0.02,FTP-Patator,0.9955005624296963
+las po obronie (maska),4,mlp_b,z maską,0.02,DoS Hulk,0.999613780318245
+las po obronie (maska),4,mlp_b,z maską,0.02,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),4,mlp_b,z maską,0.02,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),4,mlp_b,z maską,0.02,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,z maską,0.05,DoS Hulk,0.8386374169627684
+MLP przed obroną,0,mlp_b,z maską,0.05,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,z maską,0.05,DoS Hulk,0.999536536381894
+MLP po obronie,0,mlp_b,z maską,0.05,FTP-Patator,1.0
+las przed obroną,0,mlp_b,z maską,0.05,DoS Hulk,0.09118646686235131
+las przed obroną,0,mlp_b,z maską,0.05,FTP-Patator,0.0011248593925759281
+las po obronie (maska),0,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska),0,mlp_b,z maską,0.05,FTP-Patator,1.0
+las po obronie (maska + spójne),0,mlp_b,z maską,0.05,DoS Hulk,0.999922756063649
+las po obronie (maska + spójne),0,mlp_b,z maską,0.05,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,z maską,0.05,DoS Hulk,0.8408774911169473
+MLP przed obroną,1,mlp_b,z maską,0.05,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,z maską,0.05,DoS Hulk,0.9994979144137185
+MLP po obronie,1,mlp_b,z maską,0.05,FTP-Patator,1.0
+las przed obroną,1,mlp_b,z maską,0.05,DoS Hulk,0.10489726556465317
+las przed obroną,1,mlp_b,z maską,0.05,FTP-Patator,0.0011248593925759281
+las po obronie (maska),1,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska),1,mlp_b,z maską,0.05,FTP-Patator,1.0
+las po obronie (maska + spójne),1,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),1,mlp_b,z maską,0.05,FTP-Patator,1.0
+MLP przed obroną,2,mlp_b,z maską,0.05,DoS Hulk,0.8798084350378496
+MLP przed obroną,2,mlp_b,z maską,0.05,FTP-Patator,0.006749156355455568
+MLP po obronie,2,mlp_b,z maską,0.05,DoS Hulk,0.9994979144137185
+MLP po obronie,2,mlp_b,z maską,0.05,FTP-Patator,1.0
+las przed obroną,2,mlp_b,z maską,0.05,DoS Hulk,0.10312065502858025
+las przed obroną,2,mlp_b,z maską,0.05,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska),2,mlp_b,z maską,0.05,FTP-Patator,1.0
+las po obronie (maska + spójne),2,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),2,mlp_b,z maską,0.05,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,z maską,0.05,DoS Hulk,0.847674957515835
+MLP przed obroną,3,mlp_b,z maską,0.05,FTP-Patator,0.030371203599550055
+MLP po obronie,3,mlp_b,z maską,0.05,DoS Hulk,0.9994979144137185
+MLP po obronie,3,mlp_b,z maską,0.05,FTP-Patator,1.0
+las przed obroną,3,mlp_b,z maską,0.05,DoS Hulk,0.09755909161130852
+las przed obroną,3,mlp_b,z maską,0.05,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska),3,mlp_b,z maską,0.05,FTP-Patator,1.0
+las po obronie (maska + spójne),3,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,z maską,0.05,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,z maską,0.05,DoS Hulk,0.8531206550285803
+MLP przed obroną,4,mlp_b,z maską,0.05,FTP-Patator,0.29358830146231724
+MLP po obronie,4,mlp_b,z maską,0.05,DoS Hulk,0.9994979144137185
+MLP po obronie,4,mlp_b,z maską,0.05,FTP-Patator,1.0
+las przed obroną,4,mlp_b,z maską,0.05,DoS Hulk,0.10408620423296772
+las przed obroną,4,mlp_b,z maską,0.05,FTP-Patator,0.0022497187851518562
+las po obronie (maska),4,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska),4,mlp_b,z maską,0.05,FTP-Patator,1.0
+las po obronie (maska + spójne),4,mlp_b,z maską,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),4,mlp_b,z maską,0.05,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,z maską,0.1,DoS Hulk,0.37540553066584276
+MLP przed obroną,0,mlp_b,z maską,0.1,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+MLP po obronie,0,mlp_b,z maską,0.1,FTP-Patator,1.0
+las przed obroną,0,mlp_b,z maską,0.1,DoS Hulk,0.04943611926463773
+las przed obroną,0,mlp_b,z maską,0.1,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,z maską,0.1,DoS Hulk,0.999922756063649
+las po obronie (maska),0,mlp_b,z maską,0.1,FTP-Patator,1.0
+las po obronie (maska + spójne),0,mlp_b,z maską,0.1,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),0,mlp_b,z maską,0.1,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,z maską,0.1,DoS Hulk,0.29287038467480303
+MLP przed obroną,1,mlp_b,z maską,0.1,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,z maską,0.1,DoS Hulk,0.999613780318245
+MLP po obronie,1,mlp_b,z maską,0.1,FTP-Patator,1.0
+las przed obroną,1,mlp_b,z maską,0.1,DoS Hulk,0.07766877800092693
+las przed obroną,1,mlp_b,z maską,0.1,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska),1,mlp_b,z maską,0.1,FTP-Patator,1.0
+las po obronie (maska + spójne),1,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),1,mlp_b,z maską,0.1,FTP-Patator,1.0
+MLP przed obroną,2,mlp_b,z maską,0.1,DoS Hulk,0.3027189865595551
+MLP przed obroną,2,mlp_b,z maską,0.1,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,z maską,0.1,DoS Hulk,0.999922756063649
+MLP po obronie,2,mlp_b,z maską,0.1,FTP-Patator,1.0
+las przed obroną,2,mlp_b,z maską,0.1,DoS Hulk,0.2023404912714352
+las przed obroną,2,mlp_b,z maską,0.1,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska),2,mlp_b,z maską,0.1,FTP-Patator,1.0
+las po obronie (maska + spójne),2,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),2,mlp_b,z maską,0.1,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,z maską,0.1,DoS Hulk,0.25745403985787113
+MLP przed obroną,3,mlp_b,z maską,0.1,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,z maską,0.1,DoS Hulk,1.0
+MLP po obronie,3,mlp_b,z maską,0.1,FTP-Patator,1.0
+las przed obroną,3,mlp_b,z maską,0.1,DoS Hulk,0.07067820176116175
+las przed obroną,3,mlp_b,z maską,0.1,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska),3,mlp_b,z maską,0.1,FTP-Patator,1.0
+las po obronie (maska + spójne),3,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,z maską,0.1,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,z maską,0.1,DoS Hulk,0.29499459292445546
+MLP przed obroną,4,mlp_b,z maską,0.1,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+MLP po obronie,4,mlp_b,z maską,0.1,FTP-Patator,1.0
+las przed obroną,4,mlp_b,z maską,0.1,DoS Hulk,0.08566352541325506
+las przed obroną,4,mlp_b,z maską,0.1,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska),4,mlp_b,z maską,0.1,FTP-Patator,1.0
+las po obronie (maska + spójne),4,mlp_b,z maską,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),4,mlp_b,z maską,0.1,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,z maską,0.15,DoS Hulk,0.0010041711725629538
+MLP przed obroną,0,mlp_b,z maską,0.15,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+MLP po obronie,0,mlp_b,z maską,0.15,FTP-Patator,1.0
+las przed obroną,0,mlp_b,z maską,0.15,DoS Hulk,0.005252587671867758
+las przed obroną,0,mlp_b,z maską,0.15,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,z maską,0.15,DoS Hulk,0.9986096091456821
+las po obronie (maska),0,mlp_b,z maską,0.15,FTP-Patator,1.0
+las po obronie (maska + spójne),0,mlp_b,z maską,0.15,DoS Hulk,0.9989572068592616
+las po obronie (maska + spójne),0,mlp_b,z maską,0.15,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,z maską,0.15,DoS Hulk,0.0521396570369226
+MLP przed obroną,1,mlp_b,z maską,0.15,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+MLP po obronie,1,mlp_b,z maską,0.15,FTP-Patator,1.0
+las przed obroną,1,mlp_b,z maską,0.15,DoS Hulk,0.03931716360265719
+las przed obroną,1,mlp_b,z maską,0.15,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska),1,mlp_b,z maską,0.15,FTP-Patator,1.0
+las po obronie (maska + spójne),1,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),1,mlp_b,z maską,0.15,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,z maską,0.15,DoS Hulk,0.00038621968175498226
+MLP przed obroną,2,mlp_b,z maską,0.15,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,z maską,0.15,DoS Hulk,0.999768268190947
+MLP po obronie,2,mlp_b,z maską,0.15,FTP-Patator,1.0
+las przed obroną,2,mlp_b,z maską,0.15,DoS Hulk,0.047350532983160824
+las przed obroną,2,mlp_b,z maską,0.15,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska),2,mlp_b,z maską,0.15,FTP-Patator,1.0
+las po obronie (maska + spójne),2,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),2,mlp_b,z maską,0.15,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,z maską,0.15,DoS Hulk,0.0005407075544569751
+MLP przed obroną,3,mlp_b,z maską,0.15,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,z maską,0.15,DoS Hulk,0.999922756063649
+MLP po obronie,3,mlp_b,z maską,0.15,FTP-Patator,1.0
+las przed obroną,3,mlp_b,z maską,0.15,DoS Hulk,0.04151861578866059
+las przed obroną,3,mlp_b,z maską,0.15,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska),3,mlp_b,z maską,0.15,FTP-Patator,1.0
+las po obronie (maska + spójne),3,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,z maską,0.15,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,z maską,0.15,DoS Hulk,0.006025027035377723
+MLP przed obroną,4,mlp_b,z maską,0.15,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,z maską,0.15,DoS Hulk,0.999922756063649
+MLP po obronie,4,mlp_b,z maską,0.15,FTP-Patator,1.0
+las przed obroną,4,mlp_b,z maską,0.15,DoS Hulk,0.05596323188629693
+las przed obroną,4,mlp_b,z maską,0.15,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska),4,mlp_b,z maską,0.15,FTP-Patator,1.0
+las po obronie (maska + spójne),4,mlp_b,z maską,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),4,mlp_b,z maską,0.15,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,z maską,0.2,DoS Hulk,0.0001544878727019929
+MLP przed obroną,0,mlp_b,z maską,0.2,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+MLP po obronie,0,mlp_b,z maską,0.2,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,z maską,0.2,DoS Hulk,0.0014290128224934342
+las przed obroną,0,mlp_b,z maską,0.2,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,z maską,0.2,DoS Hulk,0.9978757917503476
+las po obronie (maska),0,mlp_b,z maską,0.2,FTP-Patator,1.0
+las po obronie (maska + spójne),0,mlp_b,z maską,0.2,DoS Hulk,0.9997296462227715
+las po obronie (maska + spójne),0,mlp_b,z maską,0.2,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,z maską,0.2,DoS Hulk,0.0
+MLP przed obroną,1,mlp_b,z maską,0.2,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,z maską,0.2,DoS Hulk,0.999691024254596
+MLP po obronie,1,mlp_b,z maską,0.2,FTP-Patator,1.0
+las przed obroną,1,mlp_b,z maską,0.2,DoS Hulk,0.002433183995056388
+las przed obroną,1,mlp_b,z maską,0.2,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+las po obronie (maska),1,mlp_b,z maską,0.2,FTP-Patator,1.0
+las po obronie (maska + spójne),1,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),1,mlp_b,z maską,0.2,FTP-Patator,1.0
+MLP przed obroną,2,mlp_b,z maską,0.2,DoS Hulk,3.862196817549822e-05
+MLP przed obroną,2,mlp_b,z maską,0.2,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,z maską,0.2,DoS Hulk,0.9994979144137185
+MLP po obronie,2,mlp_b,z maską,0.2,FTP-Patator,0.9673790776152981
+las przed obroną,2,mlp_b,z maską,0.2,DoS Hulk,0.002587671867758381
+las przed obroną,2,mlp_b,z maską,0.2,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+las po obronie (maska),2,mlp_b,z maską,0.2,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),2,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),2,mlp_b,z maską,0.2,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,z maską,0.2,DoS Hulk,0.0
+MLP przed obroną,3,mlp_b,z maską,0.2,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,z maską,0.2,DoS Hulk,0.9984937432411556
+MLP po obronie,3,mlp_b,z maską,0.2,FTP-Patator,0.9763779527559056
+las przed obroną,3,mlp_b,z maską,0.2,DoS Hulk,0.0016221226633709254
+las przed obroną,3,mlp_b,z maską,0.2,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+las po obronie (maska),3,mlp_b,z maską,0.2,FTP-Patator,1.0
+las po obronie (maska + spójne),3,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,z maską,0.2,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,z maską,0.2,DoS Hulk,0.0
+MLP przed obroną,4,mlp_b,z maską,0.2,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,z maską,0.2,DoS Hulk,0.9982233894639271
+MLP po obronie,4,mlp_b,z maską,0.2,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,z maską,0.2,DoS Hulk,0.0024718059632318863
+las przed obroną,4,mlp_b,z maską,0.2,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+las po obronie (maska),4,mlp_b,z maską,0.2,FTP-Patator,1.0
+las po obronie (maska + spójne),4,mlp_b,z maską,0.2,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),4,mlp_b,z maską,0.2,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,spójny,0.0,DoS Hulk,0.990383129924301
+MLP przed obroną,0,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,0,mlp_b,spójny,0.0,DoS Hulk,0.9906921056697049
+MLP po obronie,0,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,spójny,0.0,DoS Hulk,0.9994979144137185
+las przed obroną,0,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),0,mlp_b,spójny,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska),0,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),0,mlp_b,spójny,0.0,DoS Hulk,0.9997296462227715
+las po obronie (maska + spójne),0,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,1,mlp_b,spójny,0.0,DoS Hulk,0.9910783253514599
+MLP przed obroną,1,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,1,mlp_b,spójny,0.0,DoS Hulk,0.9913100571605129
+MLP po obronie,1,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,1,mlp_b,spójny,0.0,DoS Hulk,0.999768268190947
+las przed obroną,1,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),1,mlp_b,spójny,0.0,DoS Hulk,0.9998068901591225
+las po obronie (maska),1,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),1,mlp_b,spójny,0.0,DoS Hulk,0.999613780318245
+las po obronie (maska + spójne),1,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,spójny,0.0,DoS Hulk,0.989456202688089
+MLP przed obroną,2,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,2,mlp_b,spójny,0.0,DoS Hulk,0.9907693496060559
+MLP po obronie,2,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,2,mlp_b,spójny,0.0,DoS Hulk,0.999691024254596
+las przed obroną,2,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),2,mlp_b,spójny,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska),2,mlp_b,spójny,0.0,FTP-Patator,1.0
+las po obronie (maska + spójne),2,mlp_b,spójny,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska + spójne),2,mlp_b,spójny,0.0,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,spójny,0.0,DoS Hulk,0.9909238374787579
+MLP przed obroną,3,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,3,mlp_b,spójny,0.0,DoS Hulk,0.9908465935424069
+MLP po obronie,3,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,spójny,0.0,DoS Hulk,0.999691024254596
+las przed obroną,3,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),3,mlp_b,spójny,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska),3,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),3,mlp_b,spójny,0.0,DoS Hulk,0.999691024254596
+las po obronie (maska + spójne),3,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,4,mlp_b,spójny,0.0,DoS Hulk,0.9940908388691487
+MLP przed obroną,4,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP po obronie,4,mlp_b,spójny,0.0,DoS Hulk,0.9901900200834235
+MLP po obronie,4,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,spójny,0.0,DoS Hulk,0.9997296462227715
+las przed obroną,4,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska),4,mlp_b,spójny,0.0,DoS Hulk,0.999768268190947
+las po obronie (maska),4,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),4,mlp_b,spójny,0.0,DoS Hulk,0.9997296462227715
+las po obronie (maska + spójne),4,mlp_b,spójny,0.0,FTP-Patator,0.9988751406074241
+MLP przed obroną,0,mlp_b,spójny,0.01,DoS Hulk,0.9907307276378804
+MLP przed obroną,0,mlp_b,spójny,0.01,FTP-Patator,0.9977502812148481
+MLP po obronie,0,mlp_b,spójny,0.01,DoS Hulk,0.9916962768422679
+MLP po obronie,0,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,spójny,0.01,DoS Hulk,0.9171172562953808
+las przed obroną,0,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska),0,mlp_b,spójny,0.01,DoS Hulk,0.9996524022864205
+las po obronie (maska),0,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),0,mlp_b,spójny,0.01,DoS Hulk,0.9998068901591225
+las po obronie (maska + spójne),0,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP przed obroną,1,mlp_b,spójny,0.01,DoS Hulk,0.9917348988104434
+MLP przed obroną,1,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP po obronie,1,mlp_b,spójny,0.01,DoS Hulk,0.9916576548740924
+MLP po obronie,1,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,1,mlp_b,spójny,0.01,DoS Hulk,0.9187780009269272
+las przed obroną,1,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska),1,mlp_b,spójny,0.01,DoS Hulk,0.999845512127298
+las po obronie (maska),1,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),1,mlp_b,spójny,0.01,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),1,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,spójny,0.01,DoS Hulk,0.989456202688089
+MLP przed obroną,2,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP po obronie,2,mlp_b,spójny,0.01,DoS Hulk,0.9913486791286884
+MLP po obronie,2,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,2,mlp_b,spójny,0.01,DoS Hulk,0.9190869766723312
+las przed obroną,2,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska),2,mlp_b,spójny,0.01,DoS Hulk,0.9979530356866986
+las po obronie (maska),2,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),2,mlp_b,spójny,0.01,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),2,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP przed obroną,3,mlp_b,spójny,0.01,DoS Hulk,0.9915804109377414
+MLP przed obroną,3,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP po obronie,3,mlp_b,spójny,0.01,DoS Hulk,0.9916962768422679
+MLP po obronie,3,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,spójny,0.01,DoS Hulk,0.9185848910860498
+las przed obroną,3,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska),3,mlp_b,spójny,0.01,DoS Hulk,0.9981075235594006
+las po obronie (maska),3,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),3,mlp_b,spójny,0.01,DoS Hulk,0.9998841340954735
+las po obronie (maska + spójne),3,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP przed obroną,4,mlp_b,spójny,0.01,DoS Hulk,0.9966012668005562
+MLP przed obroną,4,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP po obronie,4,mlp_b,spójny,0.01,DoS Hulk,0.9914259230650394
+MLP po obronie,4,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,spójny,0.01,DoS Hulk,0.9197435501313147
+las przed obroną,4,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska),4,mlp_b,spójny,0.01,DoS Hulk,0.9997296462227715
+las po obronie (maska),4,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),4,mlp_b,spójny,0.01,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),4,mlp_b,spójny,0.01,FTP-Patator,0.9988751406074241
+MLP przed obroną,0,mlp_b,spójny,0.02,DoS Hulk,0.9875637262474896
+MLP przed obroną,0,mlp_b,spójny,0.02,FTP-Patator,0.9876265466816648
+MLP po obronie,0,mlp_b,spójny,0.02,DoS Hulk,0.9918121427467944
+MLP po obronie,0,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,0,mlp_b,spójny,0.02,DoS Hulk,0.5185385447242391
+las przed obroną,0,mlp_b,spójny,0.02,FTP-Patator,0.6501687289088864
+las po obronie (maska),0,mlp_b,spójny,0.02,DoS Hulk,0.9995751583500695
+las po obronie (maska),0,mlp_b,spójny,0.02,FTP-Patator,0.9977502812148481
+las po obronie (maska + spójne),0,mlp_b,spójny,0.02,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),0,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+MLP przed obroną,1,mlp_b,spójny,0.02,DoS Hulk,0.9900355322107215
+MLP przed obroną,1,mlp_b,spójny,0.02,FTP-Patator,0.9910011248593926
+MLP po obronie,1,mlp_b,spójny,0.02,DoS Hulk,0.9929321798238838
+MLP po obronie,1,mlp_b,spójny,0.02,FTP-Patator,1.0
+las przed obroną,1,mlp_b,spójny,0.02,DoS Hulk,0.5264946701683918
+las przed obroną,1,mlp_b,spójny,0.02,FTP-Patator,0.9741282339707537
+las po obronie (maska),1,mlp_b,spójny,0.02,DoS Hulk,0.999845512127298
+las po obronie (maska),1,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),1,mlp_b,spójny,0.02,DoS Hulk,0.9998841340954735
+las po obronie (maska + spójne),1,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,spójny,0.02,DoS Hulk,0.9867140429476287
+MLP przed obroną,2,mlp_b,spójny,0.02,FTP-Patator,0.9921259842519685
+MLP po obronie,2,mlp_b,spójny,0.02,DoS Hulk,0.9976054379731191
+MLP po obronie,2,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,2,mlp_b,spójny,0.02,DoS Hulk,0.5288506102270971
+las przed obroną,2,mlp_b,spójny,0.02,FTP-Patator,0.6614173228346457
+las po obronie (maska),2,mlp_b,spójny,0.02,DoS Hulk,0.9996524022864205
+las po obronie (maska),2,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),2,mlp_b,spójny,0.02,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),2,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+MLP przed obroną,3,mlp_b,spójny,0.02,DoS Hulk,0.9911169473196354
+MLP przed obroną,3,mlp_b,spójny,0.02,FTP-Patator,0.9966254218222722
+MLP po obronie,3,mlp_b,spójny,0.02,DoS Hulk,0.9988799629229106
+MLP po obronie,3,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,3,mlp_b,spójny,0.02,DoS Hulk,0.5263401822956898
+las przed obroną,3,mlp_b,spójny,0.02,FTP-Patator,0.9673790776152981
+las po obronie (maska),3,mlp_b,spójny,0.02,DoS Hulk,0.9975668160049436
+las po obronie (maska),3,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),3,mlp_b,spójny,0.02,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,spójny,0.02,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,spójny,0.02,DoS Hulk,0.9972964622277152
+MLP przed obroną,4,mlp_b,spójny,0.02,FTP-Patator,0.9977502812148481
+MLP po obronie,4,mlp_b,spójny,0.02,DoS Hulk,0.9917348988104434
+MLP po obronie,4,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+las przed obroną,4,mlp_b,spójny,0.02,DoS Hulk,0.5351846130078789
+las przed obroną,4,mlp_b,spójny,0.02,FTP-Patator,0.9808773903262092
+las po obronie (maska),4,mlp_b,spójny,0.02,DoS Hulk,0.9995751583500695
+las po obronie (maska),4,mlp_b,spójny,0.02,FTP-Patator,0.9988751406074241
+las po obronie (maska + spójne),4,mlp_b,spójny,0.02,DoS Hulk,0.999922756063649
+las po obronie (maska + spójne),4,mlp_b,spójny,0.02,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,spójny,0.05,DoS Hulk,0.9018229568978835
+MLP przed obroną,0,mlp_b,spójny,0.05,FTP-Patator,0.0044994375703037125
+MLP po obronie,0,mlp_b,spójny,0.05,DoS Hulk,0.9946315464236057
+MLP po obronie,0,mlp_b,spójny,0.05,FTP-Patator,1.0
+las przed obroną,0,mlp_b,spójny,0.05,DoS Hulk,0.09624594469334158
+las przed obroną,0,mlp_b,spójny,0.05,FTP-Patator,0.0011248593925759281
+las po obronie (maska),0,mlp_b,spójny,0.05,DoS Hulk,0.9993434265410165
+las po obronie (maska),0,mlp_b,spójny,0.05,FTP-Patator,0.3205849268841395
+las po obronie (maska + spójne),0,mlp_b,spójny,0.05,DoS Hulk,0.999922756063649
+las po obronie (maska + spójne),0,mlp_b,spójny,0.05,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,spójny,0.05,DoS Hulk,0.9051058241928008
+MLP przed obroną,1,mlp_b,spójny,0.05,FTP-Patator,0.023622047244094488
+MLP po obronie,1,mlp_b,spójny,0.05,DoS Hulk,0.9994979144137185
+MLP po obronie,1,mlp_b,spójny,0.05,FTP-Patator,1.0
+las przed obroną,1,mlp_b,spójny,0.05,DoS Hulk,0.1111154024409084
+las przed obroną,1,mlp_b,spójny,0.05,FTP-Patator,0.0011248593925759281
+las po obronie (maska),1,mlp_b,spójny,0.05,DoS Hulk,0.9998841340954735
+las po obronie (maska),1,mlp_b,spójny,0.05,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),1,mlp_b,spójny,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),1,mlp_b,spójny,0.05,FTP-Patator,1.0
+MLP przed obroną,2,mlp_b,spójny,0.05,DoS Hulk,0.9139116329368144
+MLP przed obroną,2,mlp_b,spójny,0.05,FTP-Patator,0.4364454443194601
+MLP po obronie,2,mlp_b,spójny,0.05,DoS Hulk,0.9994979144137185
+MLP po obronie,2,mlp_b,spójny,0.05,FTP-Patator,1.0
+las przed obroną,2,mlp_b,spójny,0.05,DoS Hulk,0.11594314846284566
+las przed obroną,2,mlp_b,spójny,0.05,FTP-Patator,0.0011248593925759281
+las po obronie (maska),2,mlp_b,spójny,0.05,DoS Hulk,0.9995751583500695
+las po obronie (maska),2,mlp_b,spójny,0.05,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),2,mlp_b,spójny,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),2,mlp_b,spójny,0.05,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,spójny,0.05,DoS Hulk,0.9535377722848757
+MLP przed obroną,3,mlp_b,spójny,0.05,FTP-Patator,0.5298087739032621
+MLP po obronie,3,mlp_b,spójny,0.05,DoS Hulk,0.9994979144137185
+MLP po obronie,3,mlp_b,spójny,0.05,FTP-Patator,1.0
+las przed obroną,3,mlp_b,spójny,0.05,DoS Hulk,0.10327514290128224
+las przed obroną,3,mlp_b,spójny,0.05,FTP-Patator,0.0011248593925759281
+las po obronie (maska),3,mlp_b,spójny,0.05,DoS Hulk,0.999691024254596
+las po obronie (maska),3,mlp_b,spójny,0.05,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),3,mlp_b,spójny,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,spójny,0.05,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,spójny,0.05,DoS Hulk,0.9603738606519389
+MLP przed obroną,4,mlp_b,spójny,0.05,FTP-Patator,0.6625421822272216
+MLP po obronie,4,mlp_b,spójny,0.05,DoS Hulk,0.999382048509192
+MLP po obronie,4,mlp_b,spójny,0.05,FTP-Patator,1.0
+las przed obroną,4,mlp_b,spójny,0.05,DoS Hulk,0.12281785879808435
+las przed obroną,4,mlp_b,spójny,0.05,FTP-Patator,0.0011248593925759281
+las po obronie (maska),4,mlp_b,spójny,0.05,DoS Hulk,0.999536536381894
+las po obronie (maska),4,mlp_b,spójny,0.05,FTP-Patator,0.32395950506186727
+las po obronie (maska + spójne),4,mlp_b,spójny,0.05,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),4,mlp_b,spójny,0.05,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,spójny,0.1,DoS Hulk,0.5808744013594933
+MLP przed obroną,0,mlp_b,spójny,0.1,FTP-Patator,0.0011248593925759281
+MLP po obronie,0,mlp_b,spójny,0.1,DoS Hulk,0.9936659972192183
+MLP po obronie,0,mlp_b,spójny,0.1,FTP-Patator,1.0
+las przed obroną,0,mlp_b,spójny,0.1,DoS Hulk,0.03360111231268345
+las przed obroną,0,mlp_b,spójny,0.1,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,spójny,0.1,DoS Hulk,0.97829445388537
+las po obronie (maska),0,mlp_b,spójny,0.1,FTP-Patator,0.3205849268841395
+las po obronie (maska + spójne),0,mlp_b,spójny,0.1,DoS Hulk,0.999922756063649
+las po obronie (maska + spójne),0,mlp_b,spójny,0.1,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,spójny,0.1,DoS Hulk,0.5029352695813378
+MLP przed obroną,1,mlp_b,spójny,0.1,FTP-Patator,0.0011248593925759281
+MLP po obronie,1,mlp_b,spójny,0.1,DoS Hulk,0.999304804572841
+MLP po obronie,1,mlp_b,spójny,0.1,FTP-Patator,1.0
+las przed obroną,1,mlp_b,spójny,0.1,DoS Hulk,0.06805190792522788
+las przed obroną,1,mlp_b,spójny,0.1,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,spójny,0.1,DoS Hulk,0.9839718832071682
+las po obronie (maska),1,mlp_b,spójny,0.1,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),1,mlp_b,spójny,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),1,mlp_b,spójny,0.1,FTP-Patator,1.0
+MLP przed obroną,2,mlp_b,spójny,0.1,DoS Hulk,0.5397420052525876
+MLP przed obroną,2,mlp_b,spójny,0.1,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,spójny,0.1,DoS Hulk,0.9998841340954735
+MLP po obronie,2,mlp_b,spójny,0.1,FTP-Patator,1.0
+las przed obroną,2,mlp_b,spójny,0.1,DoS Hulk,0.0653869921211185
+las przed obroną,2,mlp_b,spójny,0.1,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,spójny,0.1,DoS Hulk,0.9842422369843967
+las po obronie (maska),2,mlp_b,spójny,0.1,FTP-Patator,0.3217097862767154
+las po obronie (maska + spójne),2,mlp_b,spójny,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),2,mlp_b,spójny,0.1,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,spójny,0.1,DoS Hulk,0.4872161285339101
+MLP przed obroną,3,mlp_b,spójny,0.1,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,spójny,0.1,DoS Hulk,0.9999613780318245
+MLP po obronie,3,mlp_b,spójny,0.1,FTP-Patator,1.0
+las przed obroną,3,mlp_b,spójny,0.1,DoS Hulk,0.04178896956588908
+las przed obroną,3,mlp_b,spójny,0.1,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,spójny,0.1,DoS Hulk,0.9830835779391318
+las po obronie (maska),3,mlp_b,spójny,0.1,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),3,mlp_b,spójny,0.1,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),3,mlp_b,spójny,0.1,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,spójny,0.1,DoS Hulk,0.43770276533292135
+MLP przed obroną,4,mlp_b,spójny,0.1,FTP-Patator,0.0022497187851518562
+MLP po obronie,4,mlp_b,spójny,0.1,DoS Hulk,0.9979916576548741
+MLP po obronie,4,mlp_b,spójny,0.1,FTP-Patator,1.0
+las przed obroną,4,mlp_b,spójny,0.1,DoS Hulk,0.07963849837787734
+las przed obroną,4,mlp_b,spójny,0.1,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,spójny,0.1,DoS Hulk,0.979684844739688
+las po obronie (maska),4,mlp_b,spójny,0.1,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),4,mlp_b,spójny,0.1,DoS Hulk,0.999922756063649
+las po obronie (maska + spójne),4,mlp_b,spójny,0.1,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,spójny,0.15,DoS Hulk,0.28854472423914723
+MLP przed obroną,0,mlp_b,spójny,0.15,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,spójny,0.15,DoS Hulk,0.9961378031824502
+MLP po obronie,0,mlp_b,spójny,0.15,FTP-Patator,1.0
+las przed obroną,0,mlp_b,spójny,0.15,DoS Hulk,0.006874710335238684
+las przed obroną,0,mlp_b,spójny,0.15,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,spójny,0.15,DoS Hulk,0.8694963695349915
+las po obronie (maska),0,mlp_b,spójny,0.15,FTP-Patator,0.3205849268841395
+las po obronie (maska + spójne),0,mlp_b,spójny,0.15,DoS Hulk,0.9998841340954735
+las po obronie (maska + spójne),0,mlp_b,spójny,0.15,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,spójny,0.15,DoS Hulk,0.27417735207786187
+MLP przed obroną,1,mlp_b,spójny,0.15,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,spójny,0.15,DoS Hulk,0.9977213038776456
+MLP po obronie,1,mlp_b,spójny,0.15,FTP-Patator,1.0
+las przed obroną,1,mlp_b,spójny,0.15,DoS Hulk,0.025529120964004327
+las przed obroną,1,mlp_b,spójny,0.15,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,spójny,0.15,DoS Hulk,0.8771821412019156
+las po obronie (maska),1,mlp_b,spójny,0.15,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),1,mlp_b,spójny,0.15,DoS Hulk,0.9998068901591225
+las po obronie (maska + spójne),1,mlp_b,spójny,0.15,FTP-Patator,1.0
+MLP przed obroną,2,mlp_b,spójny,0.15,DoS Hulk,0.061022709717287196
+MLP przed obroną,2,mlp_b,spójny,0.15,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,spójny,0.15,DoS Hulk,0.9997296462227715
+MLP po obronie,2,mlp_b,spójny,0.15,FTP-Patator,1.0
+las przed obroną,2,mlp_b,spójny,0.15,DoS Hulk,0.008574076934960605
+las przed obroną,2,mlp_b,spójny,0.15,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,spójny,0.15,DoS Hulk,0.8871466089911942
+las po obronie (maska),2,mlp_b,spójny,0.15,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),2,mlp_b,spójny,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),2,mlp_b,spójny,0.15,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,spójny,0.15,DoS Hulk,0.062297234667078635
+MLP przed obroną,3,mlp_b,spójny,0.15,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,spójny,0.15,DoS Hulk,0.9927776919511818
+MLP po obronie,3,mlp_b,spójny,0.15,FTP-Patator,1.0
+las przed obroną,3,mlp_b,spójny,0.15,DoS Hulk,0.01649158041093774
+las przed obroną,3,mlp_b,spójny,0.15,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,spójny,0.15,DoS Hulk,0.8790359956743395
+las po obronie (maska),3,mlp_b,spójny,0.15,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),3,mlp_b,spójny,0.15,DoS Hulk,0.999922756063649
+las po obronie (maska + spójne),3,mlp_b,spójny,0.15,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,spójny,0.15,DoS Hulk,0.13803491425923065
+MLP przed obroną,4,mlp_b,spójny,0.15,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,spójny,0.15,DoS Hulk,0.9433415726865441
+MLP po obronie,4,mlp_b,spójny,0.15,FTP-Patator,1.0
+las przed obroną,4,mlp_b,spójny,0.15,DoS Hulk,0.03445079561254442
+las przed obroną,4,mlp_b,spójny,0.15,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,spójny,0.15,DoS Hulk,0.8741696276842268
+las po obronie (maska),4,mlp_b,spójny,0.15,FTP-Patator,0.3228346456692913
+las po obronie (maska + spójne),4,mlp_b,spójny,0.15,DoS Hulk,0.9999613780318245
+las po obronie (maska + spójne),4,mlp_b,spójny,0.15,FTP-Patator,1.0
+MLP przed obroną,0,mlp_b,spójny,0.2,DoS Hulk,0.010930016993665997
+MLP przed obroną,0,mlp_b,spójny,0.2,FTP-Patator,0.0
+MLP po obronie,0,mlp_b,spójny,0.2,DoS Hulk,0.9941680828054997
+MLP po obronie,0,mlp_b,spójny,0.2,FTP-Patator,1.0
+las przed obroną,0,mlp_b,spójny,0.2,DoS Hulk,0.002433183995056388
+las przed obroną,0,mlp_b,spójny,0.2,FTP-Patator,0.0
+las po obronie (maska),0,mlp_b,spójny,0.2,DoS Hulk,0.8505716051289973
+las po obronie (maska),0,mlp_b,spójny,0.2,FTP-Patator,0.0
+las po obronie (maska + spójne),0,mlp_b,spójny,0.2,DoS Hulk,1.0
+las po obronie (maska + spójne),0,mlp_b,spójny,0.2,FTP-Patator,1.0
+MLP przed obroną,1,mlp_b,spójny,0.2,DoS Hulk,0.00803336938050363
+MLP przed obroną,1,mlp_b,spójny,0.2,FTP-Patator,0.0
+MLP po obronie,1,mlp_b,spójny,0.2,DoS Hulk,0.9998841340954735
+MLP po obronie,1,mlp_b,spójny,0.2,FTP-Patator,1.0
+las przed obroną,1,mlp_b,spójny,0.2,DoS Hulk,0.007763015603275143
+las przed obroną,1,mlp_b,spójny,0.2,FTP-Patator,0.0
+las po obronie (maska),1,mlp_b,spójny,0.2,DoS Hulk,0.858682218445852
+las po obronie (maska),1,mlp_b,spójny,0.2,FTP-Patator,0.0022497187851518562
+las po obronie (maska + spójne),1,mlp_b,spójny,0.2,DoS Hulk,0.999845512127298
+las po obronie (maska + spójne),1,mlp_b,spójny,0.2,FTP-Patator,0.9988751406074241
+MLP przed obroną,2,mlp_b,spójny,0.2,DoS Hulk,0.009655492043874557
+MLP przed obroną,2,mlp_b,spójny,0.2,FTP-Patator,0.0
+MLP po obronie,2,mlp_b,spójny,0.2,DoS Hulk,0.999691024254596
+MLP po obronie,2,mlp_b,spójny,0.2,FTP-Patator,1.0
+las przed obroną,2,mlp_b,spójny,0.2,DoS Hulk,0.004866367990112776
+las przed obroną,2,mlp_b,spójny,0.2,FTP-Patator,0.0
+las po obronie (maska),2,mlp_b,spójny,0.2,DoS Hulk,0.8617333539317164
+las po obronie (maska),2,mlp_b,spójny,0.2,FTP-Patator,0.003374578177727784
+las po obronie (maska + spójne),2,mlp_b,spójny,0.2,DoS Hulk,1.0
+las po obronie (maska + spójne),2,mlp_b,spójny,0.2,FTP-Patator,1.0
+MLP przed obroną,3,mlp_b,spójny,0.2,DoS Hulk,0.003784952881198826
+MLP przed obroną,3,mlp_b,spójny,0.2,FTP-Patator,0.0
+MLP po obronie,3,mlp_b,spójny,0.2,DoS Hulk,0.9372006797466399
+MLP po obronie,3,mlp_b,spójny,0.2,FTP-Patator,1.0
+las przed obroną,3,mlp_b,spójny,0.2,DoS Hulk,0.004055306658427313
+las przed obroną,3,mlp_b,spójny,0.2,FTP-Patator,0.0
+las po obronie (maska),3,mlp_b,spójny,0.2,DoS Hulk,0.8615402440908388
+las po obronie (maska),3,mlp_b,spójny,0.2,FTP-Patator,0.0022497187851518562
+las po obronie (maska + spójne),3,mlp_b,spójny,0.2,DoS Hulk,1.0
+las po obronie (maska + spójne),3,mlp_b,spójny,0.2,FTP-Patator,1.0
+MLP przed obroną,4,mlp_b,spójny,0.2,DoS Hulk,0.009732735980225553
+MLP przed obroną,4,mlp_b,spójny,0.2,FTP-Patator,0.0
+MLP po obronie,4,mlp_b,spójny,0.2,DoS Hulk,0.9066507029198208
+MLP po obronie,4,mlp_b,spójny,0.2,FTP-Patator,1.0
+las przed obroną,4,mlp_b,spójny,0.2,DoS Hulk,0.006334002780781708
+las przed obroną,4,mlp_b,spójny,0.2,FTP-Patator,0.0
+las po obronie (maska),4,mlp_b,spójny,0.2,DoS Hulk,0.8618105978680674
+las po obronie (maska),4,mlp_b,spójny,0.2,FTP-Patator,0.014623172103487065
+las po obronie (maska + spójne),4,mlp_b,spójny,0.2,DoS Hulk,1.0
+las po obronie (maska + spójne),4,mlp_b,spójny,0.2,FTP-Patator,1.0

@@ -1,0 +1,16 @@
+obrona,ziarno,alarmy przed,alarmy po,zmiana [%]
+MLP po obronie,0,867,2325,168.16608996539793
+MLP po obronie,1,1326,1961,47.88838612368024
+MLP po obronie,2,2543,2920,14.825009830908376
+MLP po obronie,3,2571,2951,14.780241151302995
+MLP po obronie,4,2281,2991,31.126698816308636
+las po obronie (maska),0,172,176,2.3255813953488373
+las po obronie (maska),1,192,188,-2.0833333333333335
+las po obronie (maska),2,186,193,3.763440860215054
+las po obronie (maska),3,187,188,0.5347593582887701
+las po obronie (maska),4,192,193,0.5208333333333334
+las po obronie (maska + spójne),0,172,184,6.976744186046512
+las po obronie (maska + spójne),1,192,175,-8.854166666666666
+las po obronie (maska + spójne),2,186,200,7.526881720430108
+las po obronie (maska + spójne),3,187,196,4.81283422459893
+las po obronie (maska + spójne),4,192,180,-6.25

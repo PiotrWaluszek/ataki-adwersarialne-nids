@@ -1,0 +1,85 @@
+# All project settings in one place (read with nids_adv.config.load_config()).
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  files:
+    monday: Monday-WorkingHours.pcap_ISCX.csv
+    tuesday: Tuesday-WorkingHours.pcap_ISCX.csv
+    wednesday: Wednesday-workingHours.pcap_ISCX.csv
+  classes: [BENIGN, DoS Hulk, FTP-Patator]
+  benign_class: BENIGN
+  significant_digits: 10   # common float precision (how Tue/Wed are stored)
+
+split:
+  seed: 42               # one fixed split for the whole project
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+# Columns removed from the model input
+columns:
+  port: Destination Port
+  constant:
+    - Bwd PSH Flags
+    - Fwd URG Flags
+    - Bwd URG Flags
+    - CWE Flag Count
+    - Fwd Avg Bytes/Bulk
+    - Fwd Avg Packets/Bulk
+    - Fwd Avg Bulk Rate
+    - Bwd Avg Bytes/Bulk
+    - Bwd Avg Packets/Bulk
+    - Bwd Avg Bulk Rate
+  duplicated:             # dropped column: the column that stays
+    Subflow Fwd Packets: Total Fwd Packets
+    Subflow Bwd Packets: Total Backward Packets
+    Subflow Fwd Bytes: Total Length of Fwd Packets
+    Subflow Bwd Bytes: Total Length of Bwd Packets
+    Avg Fwd Segment Size: Fwd Packet Length Mean
+    SYN Flag Count: Fwd PSH Flags
+    Fwd Header Length.1: Fwd Header Length
+  tcp_window: [Init_Win_bytes_forward, Init_Win_bytes_backward]   # -1 here means "no window"
+  tcp_flags: [FIN Flag Count, SYN Flag Count, RST Flag Count, PSH Flag Count, ACK Flag Count, URG Flag Count, ECE Flag Count, Fwd PSH Flags]
+
+# Features the attacker may increase (25 features, from the project outline)
+mask:
+  - Flow Duration
+  - Total Fwd Packets
+  - Total Length of Fwd Packets
+  - act_data_pkt_fwd
+  - Fwd Packet Length Max
+  - Fwd Packet Length Min
+  - Fwd Packet Length Mean
+  - Fwd Packet Length Std
+  - Flow IAT Mean
+  - Flow IAT Std
+  - Flow IAT Max
+  - Flow IAT Min
+  - Fwd IAT Total
+  - Fwd IAT Mean
+  - Fwd IAT Std
+  - Fwd IAT Max
+  - Fwd IAT Min
+  - Active Mean
+  - Active Std
+  - Active Max
+  - Active Min
+  - Idle Mean
+  - Idle Std
+  - Idle Max
+  - Idle Min
+
+experiments:
+  seeds: [0, 1, 2, 3, 4]
+  epsilons: [0.01, 0.02, 0.05, 0.1, 0.15, 0.2]
+  pgd_steps: 20
+
+# Numbers from the project outline, shown next to our results in notebook 01.
+# The outline is a plan: a justified difference is reported and explained, not forced.
+expected:
+  after_nan_inf_duplicates: {BENIGN: 821166, DoS Hulk: 172846, FTP-Patator: 5931}
+  after_cleaning: {BENIGN: 759781, DoS Hulk: 172616, FTP-Patator: 5927}
+  n_features: 60
+  monday_shared_with_tue_wed: 1285
+  monday_final: 457011

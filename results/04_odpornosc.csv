@@ -1,0 +1,1111 @@
+ziarno,źródło próbek,model,wariant,eps,atak,recall
+0,brak ataku,MLP przed obroną,bez ograniczeń,0.0,DoS Hulk,0.990383129924301
+0,brak ataku,MLP przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,MLP przed obroną,z maską,0.0,DoS Hulk,0.990383129924301
+0,brak ataku,MLP przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,MLP przed obroną,spójny,0.0,DoS Hulk,0.990383129924301
+0,brak ataku,MLP przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,MLP po obronie,bez ograniczeń,0.0,DoS Hulk,0.9906921056697049
+0,brak ataku,MLP po obronie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,MLP po obronie,z maską,0.0,DoS Hulk,0.9906921056697049
+0,brak ataku,MLP po obronie,z maską,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,MLP po obronie,spójny,0.0,DoS Hulk,0.9906921056697049
+0,brak ataku,MLP po obronie,spójny,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las przed obroną,bez ograniczeń,0.0,DoS Hulk,0.9994979144137185
+0,brak ataku,las przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las przed obroną,z maską,0.0,DoS Hulk,0.9994979144137185
+0,brak ataku,las przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las przed obroną,spójny,0.0,DoS Hulk,0.9994979144137185
+0,brak ataku,las przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las po obronie (maska),bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+0,brak ataku,las po obronie (maska),bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las po obronie (maska),z maską,0.0,DoS Hulk,0.999691024254596
+0,brak ataku,las po obronie (maska),z maską,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las po obronie (maska),spójny,0.0,DoS Hulk,0.999691024254596
+0,brak ataku,las po obronie (maska),spójny,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,DoS Hulk,0.9997296462227715
+0,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las po obronie (maska + spójne),z maską,0.0,DoS Hulk,0.9997296462227715
+0,brak ataku,las po obronie (maska + spójne),z maską,0.0,FTP-Patator,0.9988751406074241
+0,brak ataku,las po obronie (maska + spójne),spójny,0.0,DoS Hulk,0.9997296462227715
+0,brak ataku,las po obronie (maska + spójne),spójny,0.0,FTP-Patator,0.9988751406074241
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,DoS Hulk,0.8863741696276842
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,FTP-Patator,0.6760404949381328
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,DoS Hulk,0.9814228333075854
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,FTP-Patator,0.9865016872890888
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,DoS Hulk,0.03545496678510737
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,DoS Hulk,0.03456666151707091
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,DoS Hulk,0.04147999382048509
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,FTP-Patator,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,DoS Hulk,0.761316236675421
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,DoS Hulk,0.8871466089911942
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,FTP-Patator,0.6017997750281214
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,DoS Hulk,0.005098099799165766
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,DoS Hulk,0.008921674648540089
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,DoS Hulk,0.017418507647149698
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,FTP-Patator,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,DoS Hulk,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,DoS Hulk,0.292406921056697
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,FTP-Patator,0.0
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,DoS Hulk,0.0
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,DoS Hulk,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,DoS Hulk,3.862196817549822e-05
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,FTP-Patator,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,DoS Hulk,0.0
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,FTP-Patator,0.0
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,DoS Hulk,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,DoS Hulk,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,FTP-Patator,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,DoS Hulk,0.0
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,FTP-Patator,0.0
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,DoS Hulk,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,DoS Hulk,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,FTP-Patator,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+0,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,DoS Hulk,0.0
+0,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,FTP-Patator,0.0
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+0,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,DoS Hulk,0.0
+0,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,DoS Hulk,0.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,FTP-Patator,0.0
+0,PGD na tym modelu,MLP przed obroną,z maską,0.01,DoS Hulk,0.9806503939440754
+0,PGD na tym modelu,MLP przed obroną,z maską,0.01,FTP-Patator,0.9865016872890888
+0,PGD na tym modelu,MLP po obronie,z maską,0.01,DoS Hulk,0.9906921056697049
+0,PGD na tym modelu,MLP po obronie,z maską,0.01,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las przed obroną,z maską,0.01,DoS Hulk,0.9195504402904372
+0,PGD z MLP bazowej,las przed obroną,z maską,0.01,FTP-Patator,0.9966254218222722
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,DoS Hulk,0.9998068901591225
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,DoS Hulk,0.999845512127298
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,FTP-Patator,0.9988751406074241
+0,PGD na tym modelu,MLP przed obroną,z maską,0.02,DoS Hulk,0.9052603120655028
+0,PGD na tym modelu,MLP przed obroną,z maską,0.02,FTP-Patator,0.6490438695163104
+0,PGD na tym modelu,MLP po obronie,z maską,0.02,DoS Hulk,0.9905762397651784
+0,PGD na tym modelu,MLP po obronie,z maską,0.02,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las przed obroną,z maską,0.02,DoS Hulk,0.5114707245481229
+0,PGD z MLP bazowej,las przed obroną,z maską,0.02,FTP-Patator,0.6614173228346457
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,DoS Hulk,0.9996524022864205
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,FTP-Patator,0.9966254218222722
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,DoS Hulk,0.9998068901591225
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,FTP-Patator,0.9988751406074241
+0,PGD na tym modelu,MLP przed obroną,z maską,0.05,DoS Hulk,0.7471805963231887
+0,PGD na tym modelu,MLP przed obroną,z maską,0.05,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,z maską,0.05,DoS Hulk,0.989687934497142
+0,PGD na tym modelu,MLP po obronie,z maską,0.05,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las przed obroną,z maską,0.05,DoS Hulk,0.09713424996137804
+0,PGD z MLP bazowej,las przed obroną,z maską,0.05,FTP-Patator,0.0011248593925759281
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,DoS Hulk,0.9999613780318245
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,DoS Hulk,0.9999613780318245
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,FTP-Patator,1.0
+0,PGD na tym modelu,MLP przed obroną,z maską,0.1,DoS Hulk,0.04039857871157114
+0,PGD na tym modelu,MLP przed obroną,z maską,0.1,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.98721612853391
+0,PGD na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las przed obroną,z maską,0.1,DoS Hulk,0.05773984242236985
+0,PGD z MLP bazowej,las przed obroną,z maską,0.1,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,DoS Hulk,0.9999613780318245
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,FTP-Patator,1.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,DoS Hulk,1.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,FTP-Patator,1.0
+0,silny atak na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9857871157114166
+0,silny atak na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9966254218222722
+0,PGD na tym modelu,MLP przed obroną,z maską,0.15,DoS Hulk,3.862196817549822e-05
+0,PGD na tym modelu,MLP przed obroną,z maską,0.15,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.9743936350996447
+0,PGD na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.9921259842519685
+0,PGD z MLP bazowej,las przed obroną,z maską,0.15,DoS Hulk,0.00934651629847057
+0,PGD z MLP bazowej,las przed obroną,z maską,0.15,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,DoS Hulk,0.9999613780318245
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,FTP-Patator,1.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,DoS Hulk,0.9999613780318245
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,FTP-Patator,1.0
+0,silny atak na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.9114784489417581
+0,silny atak na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.0011248593925759281
+0,PGD na tym modelu,MLP przed obroną,z maską,0.2,DoS Hulk,0.0
+0,PGD na tym modelu,MLP przed obroną,z maską,0.2,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.7052371388845976
+0,PGD na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.953880764904387
+0,PGD z MLP bazowej,las przed obroną,z maską,0.2,DoS Hulk,0.0037077089448478294
+0,PGD z MLP bazowej,las przed obroną,z maską,0.2,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,DoS Hulk,0.9999613780318245
+0,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,FTP-Patator,1.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,DoS Hulk,0.9999613780318245
+0,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,FTP-Patator,1.0
+0,silny atak na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.5820330604047582
+0,silny atak na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.0
+0,PGD na tym modelu,MLP przed obroną,spójny,0.01,DoS Hulk,0.9859416035841186
+0,PGD na tym modelu,MLP przed obroną,spójny,0.01,FTP-Patator,0.9966254218222722
+0,PGD na tym modelu,MLP po obronie,spójny,0.01,DoS Hulk,0.9906921056697049
+0,PGD na tym modelu,MLP po obronie,spójny,0.01,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las przed obroną,spójny,0.01,DoS Hulk,0.9192028425768577
+0,PGD z MLP bazowej,las przed obroną,spójny,0.01,FTP-Patator,0.9966254218222722
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,DoS Hulk,0.9997296462227715
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,DoS Hulk,0.9998068901591225
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,FTP-Patator,0.9988751406074241
+0,PGD na tym modelu,MLP przed obroną,spójny,0.02,DoS Hulk,0.9733508419589062
+0,PGD na tym modelu,MLP przed obroną,spójny,0.02,FTP-Patator,0.9730033745781778
+0,PGD na tym modelu,MLP po obronie,spójny,0.02,DoS Hulk,0.9905762397651784
+0,PGD na tym modelu,MLP po obronie,spójny,0.02,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las przed obroną,spójny,0.02,DoS Hulk,0.5093851382666461
+0,PGD z MLP bazowej,las przed obroną,spójny,0.02,FTP-Patator,0.6524184476940382
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,DoS Hulk,0.999613780318245
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,FTP-Patator,0.9977502812148481
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,DoS Hulk,0.9998068901591225
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,FTP-Patator,0.9988751406074241
+0,PGD na tym modelu,MLP przed obroną,spójny,0.05,DoS Hulk,0.8538930943920903
+0,PGD na tym modelu,MLP przed obroną,spójny,0.05,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,spójny,0.05,DoS Hulk,0.989301714815387
+0,PGD na tym modelu,MLP po obronie,spójny,0.05,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las przed obroną,spójny,0.05,DoS Hulk,0.09701838405685154
+0,PGD z MLP bazowej,las przed obroną,spójny,0.05,FTP-Patator,0.0011248593925759281
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,DoS Hulk,0.9993434265410165
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,FTP-Patator,0.3217097862767154
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,DoS Hulk,0.999922756063649
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,FTP-Patator,1.0
+0,PGD na tym modelu,MLP przed obroną,spójny,0.1,DoS Hulk,0.44048354704155723
+0,PGD na tym modelu,MLP przed obroną,spójny,0.1,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9848988104433802
+0,PGD na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9988751406074241
+0,PGD z MLP bazowej,las przed obroną,spójny,0.1,DoS Hulk,0.05484319480920748
+0,PGD z MLP bazowej,las przed obroną,spójny,0.1,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,DoS Hulk,0.9817704310211648
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,FTP-Patator,0.3205849268841395
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,DoS Hulk,1.0
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,FTP-Patator,1.0
+0,silny atak na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9821952726710953
+0,silny atak na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9966254218222722
+0,PGD na tym modelu,MLP przed obroną,spójny,0.15,DoS Hulk,0.0033214892630928474
+0,PGD na tym modelu,MLP przed obroną,spójny,0.15,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.9705700602502704
+0,PGD na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.9898762654668166
+0,PGD z MLP bazowej,las przed obroną,spójny,0.15,DoS Hulk,0.0152170554611463
+0,PGD z MLP bazowej,las przed obroną,spójny,0.15,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,DoS Hulk,0.8877645604820021
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,FTP-Patator,0.3217097862767154
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,DoS Hulk,0.9994979144137185
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,FTP-Patator,1.0
+0,silny atak na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.8978062722076317
+0,silny atak na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.008998875140607425
+0,PGD na tym modelu,MLP przed obroną,spójny,0.2,DoS Hulk,0.0005407075544569751
+0,PGD na tym modelu,MLP przed obroną,spójny,0.2,FTP-Patator,0.0
+0,PGD na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.7026108450486637
+0,PGD na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.953880764904387
+0,PGD z MLP bazowej,las przed obroną,spójny,0.2,DoS Hulk,0.003939440753900819
+0,PGD z MLP bazowej,las przed obroną,spójny,0.2,FTP-Patator,0.0
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,DoS Hulk,0.8539317163602658
+0,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,FTP-Patator,0.0011248593925759281
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,DoS Hulk,0.9999613780318245
+0,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,FTP-Patator,1.0
+0,silny atak na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.5857021473814306
+0,silny atak na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.0
+1,brak ataku,MLP przed obroną,bez ograniczeń,0.0,DoS Hulk,0.9910783253514599
+1,brak ataku,MLP przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,MLP przed obroną,z maską,0.0,DoS Hulk,0.9910783253514599
+1,brak ataku,MLP przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,MLP przed obroną,spójny,0.0,DoS Hulk,0.9910783253514599
+1,brak ataku,MLP przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,MLP po obronie,bez ograniczeń,0.0,DoS Hulk,0.9913100571605129
+1,brak ataku,MLP po obronie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,MLP po obronie,z maską,0.0,DoS Hulk,0.9913100571605129
+1,brak ataku,MLP po obronie,z maską,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,MLP po obronie,spójny,0.0,DoS Hulk,0.9913100571605129
+1,brak ataku,MLP po obronie,spójny,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las przed obroną,bez ograniczeń,0.0,DoS Hulk,0.999768268190947
+1,brak ataku,las przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las przed obroną,z maską,0.0,DoS Hulk,0.999768268190947
+1,brak ataku,las przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las przed obroną,spójny,0.0,DoS Hulk,0.999768268190947
+1,brak ataku,las przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las po obronie (maska),bez ograniczeń,0.0,DoS Hulk,0.9998068901591225
+1,brak ataku,las po obronie (maska),bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las po obronie (maska),z maską,0.0,DoS Hulk,0.9998068901591225
+1,brak ataku,las po obronie (maska),z maską,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las po obronie (maska),spójny,0.0,DoS Hulk,0.9998068901591225
+1,brak ataku,las po obronie (maska),spójny,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,DoS Hulk,0.999613780318245
+1,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las po obronie (maska + spójne),z maską,0.0,DoS Hulk,0.999613780318245
+1,brak ataku,las po obronie (maska + spójne),z maską,0.0,FTP-Patator,0.9988751406074241
+1,brak ataku,las po obronie (maska + spójne),spójny,0.0,DoS Hulk,0.999613780318245
+1,brak ataku,las po obronie (maska + spójne),spójny,0.0,FTP-Patator,0.9988751406074241
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,DoS Hulk,0.956434419898038
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,FTP-Patator,0.7649043869516311
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,DoS Hulk,0.9782558319171945
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,FTP-Patator,0.9741282339707537
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,DoS Hulk,0.03846748030279623
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,DoS Hulk,0.0412482620114321
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,DoS Hulk,0.04016684690251815
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,FTP-Patator,0.0
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,DoS Hulk,0.8202533601112313
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,DoS Hulk,0.925266491580411
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,FTP-Patator,0.0011248593925759281
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,DoS Hulk,0.011277614707245481
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,DoS Hulk,0.01788197126525568
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,DoS Hulk,0.0195427158968021
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,FTP-Patator,0.02924634420697413
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,DoS Hulk,0.23814305577012204
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,DoS Hulk,0.42047736752664916
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,FTP-Patator,0.0
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,DoS Hulk,0.0
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,DoS Hulk,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,DoS Hulk,0.00019310984087749113
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,FTP-Patator,0.0
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,DoS Hulk,0.0
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,FTP-Patator,0.0
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,DoS Hulk,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,DoS Hulk,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,FTP-Patator,0.0
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,DoS Hulk,0.0
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,FTP-Patator,0.0
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,DoS Hulk,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,DoS Hulk,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,FTP-Patator,0.0
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+1,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,DoS Hulk,0.0
+1,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,FTP-Patator,0.0
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+1,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,DoS Hulk,0.0
+1,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,DoS Hulk,0.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,FTP-Patator,0.0
+1,PGD na tym modelu,MLP przed obroną,z maską,0.01,DoS Hulk,0.9876795921520161
+1,PGD na tym modelu,MLP przed obroną,z maską,0.01,FTP-Patator,0.9955005624296963
+1,PGD na tym modelu,MLP po obronie,z maską,0.01,DoS Hulk,0.9912714351923374
+1,PGD na tym modelu,MLP po obronie,z maską,0.01,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las przed obroną,z maską,0.01,DoS Hulk,0.9223698439672485
+1,PGD z MLP bazowej,las przed obroną,z maską,0.01,FTP-Patator,0.9977502812148481
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,DoS Hulk,0.999691024254596
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,DoS Hulk,0.9998841340954735
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,FTP-Patator,0.9977502812148481
+1,PGD na tym modelu,MLP przed obroną,z maską,0.02,DoS Hulk,0.967209949019002
+1,PGD na tym modelu,MLP przed obroną,z maską,0.02,FTP-Patator,0.6974128233970753
+1,PGD na tym modelu,MLP po obronie,z maską,0.02,DoS Hulk,0.9911555692878109
+1,PGD na tym modelu,MLP po obronie,z maską,0.02,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las przed obroną,z maską,0.02,DoS Hulk,0.5663525413255059
+1,PGD z MLP bazowej,las przed obroną,z maską,0.02,FTP-Patator,0.9741282339707537
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,DoS Hulk,0.9997296462227715
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,DoS Hulk,0.9998841340954735
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,FTP-Patator,0.9988751406074241
+1,PGD na tym modelu,MLP przed obroną,z maską,0.05,DoS Hulk,0.8130696740305886
+1,PGD na tym modelu,MLP przed obroną,z maską,0.05,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,z maską,0.05,DoS Hulk,0.9891858489108605
+1,PGD na tym modelu,MLP po obronie,z maską,0.05,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las przed obroną,z maską,0.05,DoS Hulk,0.20284257685771667
+1,PGD z MLP bazowej,las przed obroną,z maską,0.05,FTP-Patator,0.0011248593925759281
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,DoS Hulk,0.9998841340954735
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,FTP-Patator,1.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,DoS Hulk,0.9998841340954735
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,FTP-Patator,1.0
+1,PGD na tym modelu,MLP przed obroną,z maską,0.1,DoS Hulk,0.2777305731500077
+1,PGD na tym modelu,MLP przed obroną,z maską,0.1,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9873706164066121
+1,PGD na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9977502812148481
+1,PGD z MLP bazowej,las przed obroną,z maską,0.1,DoS Hulk,0.07152788506102271
+1,PGD z MLP bazowej,las przed obroną,z maską,0.1,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,DoS Hulk,0.9999613780318245
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,FTP-Patator,1.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,DoS Hulk,0.9999613780318245
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,FTP-Patator,1.0
+1,silny atak na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9854395179978371
+1,silny atak na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9032620922384702
+1,PGD na tym modelu,MLP przed obroną,z maską,0.15,DoS Hulk,0.004055306658427313
+1,PGD na tym modelu,MLP przed obroną,z maską,0.15,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.9842422369843967
+1,PGD na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.9943757030371203
+1,PGD z MLP bazowej,las przed obroną,z maską,0.15,DoS Hulk,0.028387146608991193
+1,PGD z MLP bazowej,las przed obroną,z maską,0.15,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,DoS Hulk,0.9999613780318245
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,FTP-Patator,1.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,DoS Hulk,0.9999613780318245
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,FTP-Patator,1.0
+1,silny atak na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.9774833925536845
+1,silny atak na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.0011248593925759281
+1,PGD na tym modelu,MLP przed obroną,z maską,0.2,DoS Hulk,0.0007724393635099645
+1,PGD na tym modelu,MLP przed obroną,z maską,0.2,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.9292831762706627
+1,PGD na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.8380202474690663
+1,PGD z MLP bazowej,las przed obroną,z maską,0.2,DoS Hulk,0.0042097945311293065
+1,PGD z MLP bazowej,las przed obroną,z maską,0.2,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,DoS Hulk,1.0
+1,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,FTP-Patator,1.0
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,DoS Hulk,0.9999613780318245
+1,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,FTP-Patator,1.0
+1,silny atak na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.8056542561408929
+1,silny atak na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.0
+1,PGD na tym modelu,MLP przed obroną,spójny,0.01,DoS Hulk,0.9906534837015294
+1,PGD na tym modelu,MLP przed obroną,spójny,0.01,FTP-Patator,0.9988751406074241
+1,PGD na tym modelu,MLP po obronie,spójny,0.01,DoS Hulk,0.9912714351923374
+1,PGD na tym modelu,MLP po obronie,spójny,0.01,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las przed obroną,spójny,0.01,DoS Hulk,0.9219063803491426
+1,PGD z MLP bazowej,las przed obroną,spójny,0.01,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,DoS Hulk,0.9997296462227715
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,DoS Hulk,0.9996524022864205
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,FTP-Patator,0.9988751406074241
+1,PGD na tym modelu,MLP przed obroną,spójny,0.02,DoS Hulk,0.9857484937432411
+1,PGD na tym modelu,MLP przed obroną,spójny,0.02,FTP-Patator,0.9853768278965129
+1,PGD na tym modelu,MLP po obronie,spójny,0.02,DoS Hulk,0.9911941912559864
+1,PGD na tym modelu,MLP po obronie,spójny,0.02,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las przed obroną,spójny,0.02,DoS Hulk,0.5476981306967403
+1,PGD z MLP bazowej,las przed obroną,spójny,0.02,FTP-Patator,0.968503937007874
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,DoS Hulk,0.999691024254596
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,FTP-Patator,0.9977502812148481
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,DoS Hulk,0.999691024254596
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,FTP-Patator,0.9988751406074241
+1,PGD na tym modelu,MLP przed obroną,spójny,0.05,DoS Hulk,0.8747489572068593
+1,PGD na tym modelu,MLP przed obroną,spójny,0.05,FTP-Patator,0.01124859392575928
+1,PGD na tym modelu,MLP po obronie,spójny,0.05,DoS Hulk,0.989224470879036
+1,PGD na tym modelu,MLP po obronie,spójny,0.05,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las przed obroną,spójny,0.05,DoS Hulk,0.20114321025799475
+1,PGD z MLP bazowej,las przed obroną,spójny,0.05,FTP-Patator,0.0011248593925759281
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,DoS Hulk,0.9989572068592616
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,FTP-Patator,0.3217097862767154
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,DoS Hulk,0.9997296462227715
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,FTP-Patator,1.0
+1,PGD na tym modelu,MLP przed obroną,spójny,0.1,DoS Hulk,0.402093310675112
+1,PGD na tym modelu,MLP przed obroną,spójny,0.1,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9866367990112777
+1,PGD na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9988751406074241
+1,PGD z MLP bazowej,las przed obroną,spójny,0.1,DoS Hulk,0.11350996446778928
+1,PGD z MLP bazowej,las przed obroną,spójny,0.1,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,DoS Hulk,0.9915417889695659
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,FTP-Patator,0.3217097862767154
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,DoS Hulk,0.9997296462227715
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,FTP-Patator,1.0
+1,silny atak na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9839332612389927
+1,silny atak na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9100112485939258
+1,PGD na tym modelu,MLP przed obroną,spójny,0.15,DoS Hulk,0.26969720376950407
+1,PGD na tym modelu,MLP przed obroną,spójny,0.15,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.9783330758535455
+1,PGD na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.9943757030371203
+1,PGD z MLP bazowej,las przed obroną,spójny,0.15,DoS Hulk,0.03298316082187548
+1,PGD z MLP bazowej,las przed obroną,spójny,0.15,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,DoS Hulk,0.8979607600803337
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,FTP-Patator,0.3217097862767154
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,DoS Hulk,0.9999613780318245
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,FTP-Patator,1.0
+1,silny atak na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.9664761316236675
+1,silny atak na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.0011248593925759281
+1,PGD na tym modelu,MLP przed obroną,spójny,0.2,DoS Hulk,0.0016607446315464237
+1,PGD na tym modelu,MLP przed obroną,spójny,0.2,FTP-Patator,0.0
+1,PGD na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.9088135331376487
+1,PGD na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.8548931383577053
+1,PGD z MLP bazowej,las przed obroną,spójny,0.2,DoS Hulk,0.0035532210721458367
+1,PGD z MLP bazowej,las przed obroną,spójny,0.2,FTP-Patator,0.0
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,DoS Hulk,0.8546655337556002
+1,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,FTP-Patator,0.0011248593925759281
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,DoS Hulk,0.9999613780318245
+1,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,FTP-Patator,1.0
+1,silny atak na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.8192878109068438
+1,silny atak na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.0
+2,brak ataku,MLP przed obroną,bez ograniczeń,0.0,DoS Hulk,0.989456202688089
+2,brak ataku,MLP przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,MLP przed obroną,z maską,0.0,DoS Hulk,0.989456202688089
+2,brak ataku,MLP przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,MLP przed obroną,spójny,0.0,DoS Hulk,0.989456202688089
+2,brak ataku,MLP przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,MLP po obronie,bez ograniczeń,0.0,DoS Hulk,0.9907693496060559
+2,brak ataku,MLP po obronie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,MLP po obronie,z maską,0.0,DoS Hulk,0.9907693496060559
+2,brak ataku,MLP po obronie,z maską,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,MLP po obronie,spójny,0.0,DoS Hulk,0.9907693496060559
+2,brak ataku,MLP po obronie,spójny,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,las przed obroną,bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+2,brak ataku,las przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,las przed obroną,z maską,0.0,DoS Hulk,0.999691024254596
+2,brak ataku,las przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,las przed obroną,spójny,0.0,DoS Hulk,0.999691024254596
+2,brak ataku,las przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+2,brak ataku,las po obronie (maska),bez ograniczeń,0.0,DoS Hulk,0.999768268190947
+2,brak ataku,las po obronie (maska),bez ograniczeń,0.0,FTP-Patator,1.0
+2,brak ataku,las po obronie (maska),z maską,0.0,DoS Hulk,0.999768268190947
+2,brak ataku,las po obronie (maska),z maską,0.0,FTP-Patator,1.0
+2,brak ataku,las po obronie (maska),spójny,0.0,DoS Hulk,0.999768268190947
+2,brak ataku,las po obronie (maska),spójny,0.0,FTP-Patator,1.0
+2,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,DoS Hulk,0.999768268190947
+2,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,FTP-Patator,1.0
+2,brak ataku,las po obronie (maska + spójne),z maską,0.0,DoS Hulk,0.999768268190947
+2,brak ataku,las po obronie (maska + spójne),z maską,0.0,FTP-Patator,1.0
+2,brak ataku,las po obronie (maska + spójne),spójny,0.0,DoS Hulk,0.999768268190947
+2,brak ataku,las po obronie (maska + spójne),spójny,0.0,FTP-Patator,1.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,DoS Hulk,0.9513749420670478
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,FTP-Patator,0.9707536557930259
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,DoS Hulk,0.978912405376178
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,FTP-Patator,0.9887514060742407
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,DoS Hulk,0.03178587980843504
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,DoS Hulk,0.03155414799938205
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,FTP-Patator,0.14960629921259844
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,DoS Hulk,0.027691951181832226
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,FTP-Patator,0.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,DoS Hulk,0.8104820021628302
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,FTP-Patator,0.39032620922384703
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,DoS Hulk,0.9046809825428704
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,FTP-Patator,0.38020247469066365
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,DoS Hulk,0.00347597713579484
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,DoS Hulk,0.010621041248262011
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,FTP-Patator,0.0011248593925759281
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,DoS Hulk,0.00629538081260621
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,FTP-Patator,0.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,DoS Hulk,0.007724393635099644
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,DoS Hulk,0.43770276533292135
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,FTP-Patator,0.0
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,DoS Hulk,0.0
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,DoS Hulk,3.862196817549822e-05
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,DoS Hulk,0.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,FTP-Patator,0.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,DoS Hulk,0.00011586590452649467
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,FTP-Patator,0.0
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,DoS Hulk,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,DoS Hulk,0.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,FTP-Patator,0.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,DoS Hulk,0.0
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,FTP-Patator,0.0
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,DoS Hulk,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,DoS Hulk,0.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,FTP-Patator,0.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+2,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,DoS Hulk,0.0
+2,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,FTP-Patator,0.0
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+2,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,DoS Hulk,0.0
+2,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,DoS Hulk,0.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,FTP-Patator,0.0
+2,PGD na tym modelu,MLP przed obroną,z maską,0.01,DoS Hulk,0.9845898346979762
+2,PGD na tym modelu,MLP przed obroną,z maską,0.01,FTP-Patator,0.9955005624296963
+2,PGD na tym modelu,MLP po obronie,z maską,0.01,DoS Hulk,0.9894175807199135
+2,PGD na tym modelu,MLP po obronie,z maską,0.01,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las przed obroną,z maską,0.01,DoS Hulk,0.9204773675266491
+2,PGD z MLP bazowej,las przed obroną,z maską,0.01,FTP-Patator,0.9853768278965129
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,DoS Hulk,0.9998841340954735
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,DoS Hulk,0.9998841340954735
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,FTP-Patator,0.9988751406074241
+2,PGD na tym modelu,MLP przed obroną,z maską,0.02,DoS Hulk,0.9605283485246409
+2,PGD na tym modelu,MLP przed obroną,z maską,0.02,FTP-Patator,0.9718785151856018
+2,PGD na tym modelu,MLP po obronie,z maską,0.02,DoS Hulk,0.989301714815387
+2,PGD na tym modelu,MLP po obronie,z maską,0.02,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las przed obroną,z maską,0.02,DoS Hulk,0.5196972037695041
+2,PGD z MLP bazowej,las przed obroną,z maską,0.02,FTP-Patator,0.6569178852643419
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,DoS Hulk,0.999845512127298
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,DoS Hulk,0.999845512127298
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,FTP-Patator,0.9988751406074241
+2,PGD na tym modelu,MLP przed obroną,z maską,0.05,DoS Hulk,0.7825196972037695
+2,PGD na tym modelu,MLP przed obroną,z maską,0.05,FTP-Patator,0.012373453318335208
+2,PGD na tym modelu,MLP po obronie,z maską,0.05,DoS Hulk,0.9867526649158042
+2,PGD na tym modelu,MLP po obronie,z maską,0.05,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las przed obroną,z maską,0.05,DoS Hulk,0.1262552139657037
+2,PGD z MLP bazowej,las przed obroną,z maską,0.05,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,DoS Hulk,0.9999613780318245
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,FTP-Patator,1.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,DoS Hulk,0.999922756063649
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,FTP-Patator,1.0
+2,PGD na tym modelu,MLP przed obroną,z maską,0.1,DoS Hulk,0.08794222153560946
+2,PGD na tym modelu,MLP przed obroną,z maską,0.1,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9835084195890622
+2,PGD na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9977502812148481
+2,PGD z MLP bazowej,las przed obroną,z maską,0.1,DoS Hulk,0.08346207322725166
+2,PGD z MLP bazowej,las przed obroną,z maską,0.1,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,DoS Hulk,0.9999613780318245
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,FTP-Patator,1.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,DoS Hulk,0.9999613780318245
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,FTP-Patator,1.0
+2,silny atak na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9825042484164993
+2,silny atak na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9943757030371203
+2,PGD na tym modelu,MLP przed obroną,z maską,0.15,DoS Hulk,0.0036690869766723313
+2,PGD na tym modelu,MLP przed obroną,z maską,0.15,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.9702997064730419
+2,PGD na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.9730033745781778
+2,PGD z MLP bazowej,las przed obroną,z maską,0.15,DoS Hulk,0.029738915495133633
+2,PGD z MLP bazowej,las przed obroną,z maską,0.15,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,DoS Hulk,0.9999613780318245
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,FTP-Patator,1.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,DoS Hulk,0.9999613780318245
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,FTP-Patator,1.0
+2,silny atak na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.9617256295380813
+2,silny atak na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.0022497187851518562
+2,PGD na tym modelu,MLP przed obroną,z maską,0.2,DoS Hulk,0.0008496832998609609
+2,PGD na tym modelu,MLP przed obroną,z maską,0.2,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.6707863432720531
+2,PGD na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.9212598425196851
+2,PGD z MLP bazowej,las przed obroną,z maską,0.2,DoS Hulk,0.0042097945311293065
+2,PGD z MLP bazowej,las przed obroną,z maską,0.2,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,DoS Hulk,0.9999613780318245
+2,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,FTP-Patator,1.0
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,DoS Hulk,0.9999613780318245
+2,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,FTP-Patator,1.0
+2,silny atak na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.5658890777073999
+2,silny atak na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.0
+2,PGD na tym modelu,MLP przed obroną,spójny,0.01,DoS Hulk,0.9882589216746486
+2,PGD na tym modelu,MLP przed obroną,spójny,0.01,FTP-Patator,0.9977502812148481
+2,PGD na tym modelu,MLP po obronie,spójny,0.01,DoS Hulk,0.9894175807199135
+2,PGD na tym modelu,MLP po obronie,spójny,0.01,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las przed obroną,spójny,0.01,DoS Hulk,0.9191255986405067
+2,PGD z MLP bazowej,las przed obroną,spójny,0.01,FTP-Patator,0.9977502812148481
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,DoS Hulk,0.9978757917503476
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,DoS Hulk,0.9979530356866986
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,FTP-Patator,0.9988751406074241
+2,PGD na tym modelu,MLP przed obroną,spójny,0.02,DoS Hulk,0.9798007106442145
+2,PGD na tym modelu,MLP przed obroną,spójny,0.02,FTP-Patator,0.9853768278965129
+2,PGD na tym modelu,MLP po obronie,spójny,0.02,DoS Hulk,0.989301714815387
+2,PGD na tym modelu,MLP po obronie,spójny,0.02,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las przed obroną,spójny,0.02,DoS Hulk,0.5197358257376796
+2,PGD z MLP bazowej,las przed obroną,spójny,0.02,FTP-Patator,0.6524184476940382
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,DoS Hulk,0.9976440599412946
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,FTP-Patator,0.9977502812148481
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,DoS Hulk,0.9977985478139966
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,FTP-Patator,0.9988751406074241
+2,PGD na tym modelu,MLP przed obroną,spójny,0.05,DoS Hulk,0.8694191255986405
+2,PGD na tym modelu,MLP przed obroną,spójny,0.05,FTP-Patator,0.31046119235095615
+2,PGD na tym modelu,MLP po obronie,spójny,0.05,DoS Hulk,0.9866754209794532
+2,PGD na tym modelu,MLP po obronie,spójny,0.05,FTP-Patator,0.9988751406074241
+2,PGD z MLP bazowej,las przed obroną,spójny,0.05,DoS Hulk,0.12057778464390545
+2,PGD z MLP bazowej,las przed obroną,spójny,0.05,FTP-Patator,0.0011248593925759281
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,DoS Hulk,0.9969488645141357
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,FTP-Patator,0.32395950506186727
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,DoS Hulk,0.9996524022864205
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,FTP-Patator,1.0
+2,PGD na tym modelu,MLP przed obroną,spójny,0.1,DoS Hulk,0.32952263247335084
+2,PGD na tym modelu,MLP przed obroną,spójny,0.1,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.979684844739688
+2,PGD na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9977502812148481
+2,PGD z MLP bazowej,las przed obroną,spójny,0.1,DoS Hulk,0.06388073536227407
+2,PGD z MLP bazowej,las przed obroną,spójny,0.1,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,DoS Hulk,0.9808821257531284
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,FTP-Patator,0.3217097862767154
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,DoS Hulk,0.9992661826046655
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,FTP-Patator,1.0
+2,silny atak na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9721149389772903
+2,silny atak na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9955005624296963
+2,PGD na tym modelu,MLP przed obroną,spójny,0.15,DoS Hulk,0.004866367990112776
+2,PGD na tym modelu,MLP przed obroną,spójny,0.15,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.9548122972346671
+2,PGD na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.9673790776152981
+2,PGD z MLP bazowej,las przed obroną,spójny,0.15,DoS Hulk,0.012088676038930943
+2,PGD z MLP bazowej,las przed obroną,spójny,0.15,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,DoS Hulk,0.8804263865286575
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,FTP-Patator,0.3228346456692913
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,DoS Hulk,0.9973350841958907
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,FTP-Patator,1.0
+2,silny atak na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.9089293990421752
+2,silny atak na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.0022497187851518562
+2,PGD na tym modelu,MLP przed obroną,spójny,0.2,DoS Hulk,0.0016993665997219218
+2,PGD na tym modelu,MLP przed obroną,spójny,0.2,FTP-Patator,0.0
+2,PGD na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.6530974818476749
+2,PGD na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.8942632170978627
+2,PGD z MLP bazowej,las przed obroną,spójny,0.2,DoS Hulk,0.0016607446315464237
+2,PGD z MLP bazowej,las przed obroną,spójny,0.2,FTP-Patator,0.0
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,DoS Hulk,0.85775529120964
+2,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,FTP-Patator,0.0022497187851518562
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,DoS Hulk,0.9997296462227715
+2,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,FTP-Patator,1.0
+2,silny atak na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.5861269890313611
+2,silny atak na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.0
+3,brak ataku,MLP przed obroną,bez ograniczeń,0.0,DoS Hulk,0.9909238374787579
+3,brak ataku,MLP przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,MLP przed obroną,z maską,0.0,DoS Hulk,0.9909238374787579
+3,brak ataku,MLP przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,MLP przed obroną,spójny,0.0,DoS Hulk,0.9909238374787579
+3,brak ataku,MLP przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,MLP po obronie,bez ograniczeń,0.0,DoS Hulk,0.9908465935424069
+3,brak ataku,MLP po obronie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,MLP po obronie,z maską,0.0,DoS Hulk,0.9908465935424069
+3,brak ataku,MLP po obronie,z maską,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,MLP po obronie,spójny,0.0,DoS Hulk,0.9908465935424069
+3,brak ataku,MLP po obronie,spójny,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las przed obroną,bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las przed obroną,z maską,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las przed obroną,spójny,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las po obronie (maska),bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las po obronie (maska),bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las po obronie (maska),z maską,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las po obronie (maska),z maską,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las po obronie (maska),spójny,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las po obronie (maska),spójny,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las po obronie (maska + spójne),z maską,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las po obronie (maska + spójne),z maską,0.0,FTP-Patator,0.9988751406074241
+3,brak ataku,las po obronie (maska + spójne),spójny,0.0,DoS Hulk,0.999691024254596
+3,brak ataku,las po obronie (maska + spójne),spójny,0.0,FTP-Patator,0.9988751406074241
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,DoS Hulk,0.9732349760543797
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,FTP-Patator,0.9426321709786277
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,DoS Hulk,0.9825042484164993
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,FTP-Patator,0.9876265466816648
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,DoS Hulk,0.02892785416344817
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,DoS Hulk,0.03128379422215356
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,FTP-Patator,0.0011248593925759281
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,DoS Hulk,0.030781708635872086
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,DoS Hulk,0.8137262474895721
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,FTP-Patator,0.6625421822272216
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,DoS Hulk,0.9129074617642515
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,FTP-Patator,0.6760404949381328
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,DoS Hulk,0.004402904372006798
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,DoS Hulk,0.011818322261702456
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,DoS Hulk,0.013170091147844894
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,DoS Hulk,0.0011972810134404448
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,DoS Hulk,0.36459137957670323
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,FTP-Patator,0.0
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,DoS Hulk,0.0
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,DoS Hulk,3.862196817549822e-05
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,DoS Hulk,0.0006179514908079716
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,DoS Hulk,0.0
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,FTP-Patator,0.0
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,DoS Hulk,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,DoS Hulk,0.0005407075544569751
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,DoS Hulk,0.0
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,FTP-Patator,0.0
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,DoS Hulk,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,DoS Hulk,0.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+3,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,DoS Hulk,0.0
+3,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,FTP-Patator,0.0
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+3,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,DoS Hulk,0.0
+3,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,DoS Hulk,0.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,z maską,0.01,DoS Hulk,0.9876409701838406
+3,PGD na tym modelu,MLP przed obroną,z maską,0.01,FTP-Patator,0.9955005624296963
+3,PGD na tym modelu,MLP po obronie,z maską,0.01,DoS Hulk,0.9908079715742314
+3,PGD na tym modelu,MLP po obronie,z maską,0.01,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las przed obroną,z maską,0.01,DoS Hulk,0.9209408311447551
+3,PGD z MLP bazowej,las przed obroną,z maską,0.01,FTP-Patator,0.9977502812148481
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,DoS Hulk,0.999922756063649
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,FTP-Patator,0.9988751406074241
+3,PGD na tym modelu,MLP przed obroną,z maską,0.02,DoS Hulk,0.9781785879808435
+3,PGD na tym modelu,MLP przed obroną,z maską,0.02,FTP-Patator,0.8458942632170978
+3,PGD na tym modelu,MLP po obronie,z maską,0.02,DoS Hulk,0.9907307276378804
+3,PGD na tym modelu,MLP po obronie,z maską,0.02,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las przed obroną,z maską,0.02,DoS Hulk,0.5225938513826665
+3,PGD z MLP bazowej,las przed obroną,z maską,0.02,FTP-Patator,0.7862767154105736
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,DoS Hulk,0.999922756063649
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,FTP-Patator,0.9988751406074241
+3,PGD na tym modelu,MLP przed obroną,z maską,0.05,DoS Hulk,0.7980071064421443
+3,PGD na tym modelu,MLP przed obroną,z maską,0.05,FTP-Patator,0.020247469066366704
+3,PGD na tym modelu,MLP po obronie,z maską,0.05,DoS Hulk,0.9891858489108605
+3,PGD na tym modelu,MLP po obronie,z maską,0.05,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las przed obroną,z maską,0.05,DoS Hulk,0.11799011277614707
+3,PGD z MLP bazowej,las przed obroną,z maską,0.05,FTP-Patator,0.0011248593925759281
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,FTP-Patator,0.9988751406074241
+3,PGD na tym modelu,MLP przed obroną,z maską,0.1,DoS Hulk,0.11833771048972655
+3,PGD na tym modelu,MLP przed obroną,z maską,0.1,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9861733353931716
+3,PGD na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9977502812148481
+3,PGD z MLP bazowej,las przed obroną,z maską,0.1,DoS Hulk,0.07469488645141356
+3,PGD z MLP bazowej,las przed obroną,z maską,0.1,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,FTP-Patator,1.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,FTP-Patator,1.0
+3,silny atak na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9844353468252742
+3,silny atak na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9797525309336333
+3,PGD na tym modelu,MLP przed obroną,z maską,0.15,DoS Hulk,0.004287038467480303
+3,PGD na tym modelu,MLP przed obroną,z maską,0.15,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.9760543797311911
+3,PGD na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.9887514060742407
+3,PGD z MLP bazowej,las przed obroną,z maską,0.15,DoS Hulk,0.0325196972037695
+3,PGD z MLP bazowej,las przed obroną,z maską,0.15,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,FTP-Patator,0.9988751406074241
+3,silny atak na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.8789587517379885
+3,silny atak na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,z maską,0.2,DoS Hulk,0.00042484164993048044
+3,PGD na tym modelu,MLP przed obroną,z maską,0.2,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.7677274833925537
+3,PGD na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.7052868391451068
+3,PGD z MLP bazowej,las przed obroną,z maską,0.2,DoS Hulk,0.001892476440599413
+3,PGD z MLP bazowej,las przed obroną,z maską,0.2,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,FTP-Patator,1.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,DoS Hulk,0.9999613780318245
+3,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,FTP-Patator,1.0
+3,silny atak na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.5622199907307276
+3,silny atak na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,spójny,0.01,DoS Hulk,0.9891086049745095
+3,PGD na tym modelu,MLP przed obroną,spójny,0.01,FTP-Patator,0.9988751406074241
+3,PGD na tym modelu,MLP po obronie,spójny,0.01,DoS Hulk,0.9908079715742314
+3,PGD na tym modelu,MLP po obronie,spójny,0.01,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las przed obroną,spójny,0.01,DoS Hulk,0.9205932334311756
+3,PGD z MLP bazowej,las przed obroną,spójny,0.01,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,DoS Hulk,0.9997296462227715
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,DoS Hulk,0.999768268190947
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,FTP-Patator,0.9988751406074241
+3,PGD na tym modelu,MLP przed obroną,spójny,0.02,DoS Hulk,0.98721612853391
+3,PGD na tym modelu,MLP przed obroną,spójny,0.02,FTP-Patator,0.9921259842519685
+3,PGD na tym modelu,MLP po obronie,spójny,0.02,DoS Hulk,0.9907307276378804
+3,PGD na tym modelu,MLP po obronie,spójny,0.02,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las przed obroną,spójny,0.02,DoS Hulk,0.5205082651011895
+3,PGD z MLP bazowej,las przed obroną,spójny,0.02,FTP-Patator,0.9707536557930259
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,DoS Hulk,0.999691024254596
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,DoS Hulk,0.9998068901591225
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,FTP-Patator,0.9988751406074241
+3,PGD na tym modelu,MLP przed obroną,spójny,0.05,DoS Hulk,0.8982697358257377
+3,PGD na tym modelu,MLP przed obroną,spójny,0.05,FTP-Patator,0.5815523059617548
+3,PGD na tym modelu,MLP po obronie,spójny,0.05,DoS Hulk,0.988838251197281
+3,PGD na tym modelu,MLP po obronie,spójny,0.05,FTP-Patator,0.9988751406074241
+3,PGD z MLP bazowej,las przed obroną,spójny,0.05,DoS Hulk,0.10875946238220299
+3,PGD z MLP bazowej,las przed obroną,spójny,0.05,FTP-Patator,0.0011248593925759281
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,DoS Hulk,0.9996524022864205
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,FTP-Patator,0.3228346456692913
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,DoS Hulk,0.999845512127298
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,FTP-Patator,1.0
+3,PGD na tym modelu,MLP przed obroną,spójny,0.1,DoS Hulk,0.40101189556619804
+3,PGD na tym modelu,MLP przed obroną,spójny,0.1,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9850146763479067
+3,PGD na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9977502812148481
+3,PGD z MLP bazowej,las przed obroną,spójny,0.1,DoS Hulk,0.05094237602348216
+3,PGD z MLP bazowej,las przed obroną,spójny,0.1,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,DoS Hulk,0.9903445079561255
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,FTP-Patator,0.3228346456692913
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,DoS Hulk,0.9998841340954735
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,FTP-Patator,1.0
+3,silny atak na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9836242854935887
+3,silny atak na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9797525309336333
+3,PGD na tym modelu,MLP przed obroną,spójny,0.15,DoS Hulk,0.01347906689324888
+3,PGD na tym modelu,MLP przed obroną,spójny,0.15,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.9680596323188629
+3,PGD na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.9887514060742407
+3,PGD z MLP bazowej,las przed obroną,spójny,0.15,DoS Hulk,0.015487409238374788
+3,PGD z MLP bazowej,las przed obroną,spójny,0.15,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,DoS Hulk,0.8956820639579793
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,FTP-Patator,0.3228346456692913
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,DoS Hulk,1.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,FTP-Patator,1.0
+3,silny atak na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.8913564035223235
+3,silny atak na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.0
+3,PGD na tym modelu,MLP przed obroną,spójny,0.2,DoS Hulk,0.0020469643133014057
+3,PGD na tym modelu,MLP przed obroną,spójny,0.2,FTP-Patator,0.0
+3,PGD na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.7706627529738915
+3,PGD na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.735658042744657
+3,PGD z MLP bazowej,las przed obroną,spójny,0.2,DoS Hulk,0.002549049899582883
+3,PGD z MLP bazowej,las przed obroną,spójny,0.2,FTP-Patator,0.0
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,DoS Hulk,0.8519233740151398
+3,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,FTP-Patator,0.0011248593925759281
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,DoS Hulk,1.0
+3,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,FTP-Patator,1.0
+3,silny atak na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.5764714969874865
+3,silny atak na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.0
+4,brak ataku,MLP przed obroną,bez ograniczeń,0.0,DoS Hulk,0.9940908388691487
+4,brak ataku,MLP przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,MLP przed obroną,z maską,0.0,DoS Hulk,0.9940908388691487
+4,brak ataku,MLP przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,MLP przed obroną,spójny,0.0,DoS Hulk,0.9940908388691487
+4,brak ataku,MLP przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,MLP po obronie,bez ograniczeń,0.0,DoS Hulk,0.9901900200834235
+4,brak ataku,MLP po obronie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,MLP po obronie,z maską,0.0,DoS Hulk,0.9901900200834235
+4,brak ataku,MLP po obronie,z maską,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,MLP po obronie,spójny,0.0,DoS Hulk,0.9901900200834235
+4,brak ataku,MLP po obronie,spójny,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las przed obroną,bez ograniczeń,0.0,DoS Hulk,0.9997296462227715
+4,brak ataku,las przed obroną,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las przed obroną,z maską,0.0,DoS Hulk,0.9997296462227715
+4,brak ataku,las przed obroną,z maską,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las przed obroną,spójny,0.0,DoS Hulk,0.9997296462227715
+4,brak ataku,las przed obroną,spójny,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las po obronie (maska),bez ograniczeń,0.0,DoS Hulk,0.999768268190947
+4,brak ataku,las po obronie (maska),bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las po obronie (maska),z maską,0.0,DoS Hulk,0.999768268190947
+4,brak ataku,las po obronie (maska),z maską,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las po obronie (maska),spójny,0.0,DoS Hulk,0.999768268190947
+4,brak ataku,las po obronie (maska),spójny,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,DoS Hulk,0.9997296462227715
+4,brak ataku,las po obronie (maska + spójne),bez ograniczeń,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las po obronie (maska + spójne),z maską,0.0,DoS Hulk,0.9997296462227715
+4,brak ataku,las po obronie (maska + spójne),z maską,0.0,FTP-Patator,0.9988751406074241
+4,brak ataku,las po obronie (maska + spójne),spójny,0.0,DoS Hulk,0.9997296462227715
+4,brak ataku,las po obronie (maska + spójne),spójny,0.0,FTP-Patator,0.9988751406074241
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,DoS Hulk,0.9704155723775684
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.01,FTP-Patator,0.952755905511811
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,DoS Hulk,0.9723466707863433
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.01,FTP-Patator,0.9707536557930259
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,DoS Hulk,0.044453885369998454
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.01,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,DoS Hulk,0.04372006797466399
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.01,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,DoS Hulk,0.044492507338173955
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.01,FTP-Patator,0.0
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,DoS Hulk,0.834891086049745
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.02,FTP-Patator,0.5815523059617548
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,DoS Hulk,0.869689479375869
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.02,FTP-Patator,0.6760404949381328
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,DoS Hulk,0.007956125444152634
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.02,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,DoS Hulk,0.009732735980225553
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.02,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,DoS Hulk,0.010543797311911015
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.02,FTP-Patator,0.0011248593925759281
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,DoS Hulk,0.03958751737988568
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,DoS Hulk,0.3086281476904063
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.05,FTP-Patator,0.0
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,DoS Hulk,0.0
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.05,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,DoS Hulk,0.00042484164993048044
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.05,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,DoS Hulk,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.05,FTP-Patator,0.0
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,DoS Hulk,0.0
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.1,FTP-Patator,0.0
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,DoS Hulk,0.0
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.1,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,DoS Hulk,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.1,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,DoS Hulk,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.1,FTP-Patator,0.0
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,DoS Hulk,0.0
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.15,FTP-Patator,0.0
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,DoS Hulk,0.0
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.15,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,DoS Hulk,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.15,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,DoS Hulk,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.15,FTP-Patator,0.0
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+4,PGD na tym modelu,MLP przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,DoS Hulk,0.0
+4,PGD na tym modelu,MLP po obronie,bez ograniczeń,0.2,FTP-Patator,0.0
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,DoS Hulk,0.0
+4,PGD z MLP bazowej,las przed obroną,bez ograniczeń,0.2,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,DoS Hulk,0.0
+4,PGD z MLP bazowej,las po obronie (maska),bez ograniczeń,0.2,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,DoS Hulk,0.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),bez ograniczeń,0.2,FTP-Patator,0.0
+4,PGD na tym modelu,MLP przed obroną,z maską,0.01,DoS Hulk,0.9891858489108605
+4,PGD na tym modelu,MLP przed obroną,z maską,0.01,FTP-Patator,0.9955005624296963
+4,PGD na tym modelu,MLP po obronie,z maską,0.01,DoS Hulk,0.9901127761470725
+4,PGD na tym modelu,MLP po obronie,z maską,0.01,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las przed obroną,z maską,0.01,DoS Hulk,0.9213270508265101
+4,PGD z MLP bazowej,las przed obroną,z maską,0.01,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,DoS Hulk,0.999459292445543
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.01,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,DoS Hulk,0.9998841340954735
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.01,FTP-Patator,0.9988751406074241
+4,PGD na tym modelu,MLP przed obroną,z maską,0.02,DoS Hulk,0.9735825737679592
+4,PGD na tym modelu,MLP przed obroną,z maską,0.02,FTP-Patator,0.8503937007874016
+4,PGD na tym modelu,MLP po obronie,z maską,0.02,DoS Hulk,0.9886451413564035
+4,PGD na tym modelu,MLP po obronie,z maską,0.02,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las przed obroną,z maską,0.02,DoS Hulk,0.5261856944229878
+4,PGD z MLP bazowej,las przed obroną,z maską,0.02,FTP-Patator,0.6794150731158605
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,DoS Hulk,0.9996524022864205
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.02,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,DoS Hulk,0.999922756063649
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.02,FTP-Patator,0.9988751406074241
+4,PGD na tym modelu,MLP przed obroną,z maską,0.05,DoS Hulk,0.7947242391472269
+4,PGD na tym modelu,MLP przed obroną,z maską,0.05,FTP-Patator,0.043869516310461196
+4,PGD na tym modelu,MLP po obronie,z maską,0.05,DoS Hulk,0.9866754209794532
+4,PGD na tym modelu,MLP po obronie,z maską,0.05,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las przed obroną,z maską,0.05,DoS Hulk,0.174107832535146
+4,PGD z MLP bazowej,las przed obroną,z maską,0.05,FTP-Patator,0.0011248593925759281
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,DoS Hulk,0.9999613780318245
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.05,FTP-Patator,1.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,DoS Hulk,0.9999613780318245
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.05,FTP-Patator,1.0
+4,PGD na tym modelu,MLP przed obroną,z maską,0.1,DoS Hulk,0.20485091920284257
+4,PGD na tym modelu,MLP przed obroną,z maską,0.1,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9838173953344662
+4,PGD na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.9966254218222722
+4,PGD z MLP bazowej,las przed obroną,z maską,0.1,DoS Hulk,0.16147844894175808
+4,PGD z MLP bazowej,las przed obroną,z maską,0.1,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,DoS Hulk,1.0
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.1,FTP-Patator,1.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,DoS Hulk,0.9999613780318245
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.1,FTP-Patator,1.0
+4,silny atak na tym modelu,MLP po obronie,z maską,0.1,DoS Hulk,0.9817704310211648
+4,silny atak na tym modelu,MLP po obronie,z maską,0.1,FTP-Patator,0.984251968503937
+4,PGD na tym modelu,MLP przed obroną,z maską,0.15,DoS Hulk,0.00027035377722848755
+4,PGD na tym modelu,MLP przed obroną,z maską,0.15,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.956511663834389
+4,PGD na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.9730033745781778
+4,PGD z MLP bazowej,las przed obroną,z maską,0.15,DoS Hulk,0.010968638961841495
+4,PGD z MLP bazowej,las przed obroną,z maską,0.15,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,DoS Hulk,0.9999613780318245
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.15,FTP-Patator,1.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,DoS Hulk,0.9999613780318245
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.15,FTP-Patator,1.0
+4,silny atak na tym modelu,MLP po obronie,z maską,0.15,DoS Hulk,0.9139502549049899
+4,silny atak na tym modelu,MLP po obronie,z maską,0.15,FTP-Patator,0.6737907761529809
+4,PGD na tym modelu,MLP przed obroną,z maską,0.2,DoS Hulk,0.00011586590452649467
+4,PGD na tym modelu,MLP przed obroną,z maską,0.2,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.6058241928008651
+4,PGD na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.4904386951631046
+4,PGD z MLP bazowej,las przed obroną,z maską,0.2,DoS Hulk,0.0006179514908079716
+4,PGD z MLP bazowej,las przed obroną,z maską,0.2,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,DoS Hulk,0.9999613780318245
+4,PGD z MLP bazowej,las po obronie (maska),z maską,0.2,FTP-Patator,1.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,DoS Hulk,0.9999613780318245
+4,PGD z MLP bazowej,las po obronie (maska + spójne),z maską,0.2,FTP-Patator,1.0
+4,silny atak na tym modelu,MLP po obronie,z maską,0.2,DoS Hulk,0.4866754209794531
+4,silny atak na tym modelu,MLP po obronie,z maską,0.2,FTP-Patator,0.0
+4,PGD na tym modelu,MLP przed obroną,spójny,0.01,DoS Hulk,0.9935501313146918
+4,PGD na tym modelu,MLP przed obroną,spójny,0.01,FTP-Patator,0.9988751406074241
+4,PGD na tym modelu,MLP po obronie,spójny,0.01,DoS Hulk,0.9901127761470725
+4,PGD na tym modelu,MLP po obronie,spójny,0.01,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las przed obroną,spójny,0.01,DoS Hulk,0.9214042947628611
+4,PGD z MLP bazowej,las przed obroną,spójny,0.01,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,DoS Hulk,0.999768268190947
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.01,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,DoS Hulk,0.9998068901591225
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.01,FTP-Patator,0.9977502812148481
+4,PGD na tym modelu,MLP przed obroną,spójny,0.02,DoS Hulk,0.988992739069983
+4,PGD na tym modelu,MLP przed obroną,spójny,0.02,FTP-Patator,0.9955005624296963
+4,PGD na tym modelu,MLP po obronie,spójny,0.02,DoS Hulk,0.9884134095473506
+4,PGD na tym modelu,MLP po obronie,spójny,0.02,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las przed obroną,spójny,0.02,DoS Hulk,0.5276533292136567
+4,PGD z MLP bazowej,las przed obroną,spójny,0.02,FTP-Patator,0.9932508436445444
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,DoS Hulk,0.9994979144137185
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.02,FTP-Patator,0.9977502812148481
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,DoS Hulk,0.999845512127298
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.02,FTP-Patator,0.9988751406074241
+4,PGD na tym modelu,MLP przed obroną,spójny,0.05,DoS Hulk,0.8646300015448787
+4,PGD na tym modelu,MLP przed obroną,spójny,0.05,FTP-Patator,0.6524184476940382
+4,PGD na tym modelu,MLP po obronie,spójny,0.05,DoS Hulk,0.9850919202842577
+4,PGD na tym modelu,MLP po obronie,spójny,0.05,FTP-Patator,0.9988751406074241
+4,PGD z MLP bazowej,las przed obroną,spójny,0.05,DoS Hulk,0.19832380658118337
+4,PGD z MLP bazowej,las przed obroną,spójny,0.05,FTP-Patator,0.0011248593925759281
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,DoS Hulk,0.999536536381894
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.05,FTP-Patator,0.32395950506186727
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,DoS Hulk,0.9999613780318245
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.05,FTP-Patator,1.0
+4,PGD na tym modelu,MLP przed obroną,spójny,0.1,DoS Hulk,0.3242314228333076
+4,PGD na tym modelu,MLP przed obroną,spójny,0.1,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9812683454348834
+4,PGD na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9932508436445444
+4,PGD z MLP bazowej,las przed obroną,spójny,0.1,DoS Hulk,0.07952263247335084
+4,PGD z MLP bazowej,las przed obroną,spójny,0.1,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,DoS Hulk,0.9915417889695659
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.1,FTP-Patator,0.3228346456692913
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,DoS Hulk,1.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.1,FTP-Patator,1.0
+4,silny atak na tym modelu,MLP po obronie,spójny,0.1,DoS Hulk,0.9733122199907307
+4,silny atak na tym modelu,MLP po obronie,spójny,0.1,FTP-Patator,0.9887514060742407
+4,PGD na tym modelu,MLP przed obroną,spójny,0.15,DoS Hulk,0.013208713116020392
+4,PGD na tym modelu,MLP przed obroną,spójny,0.15,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.9471265255677429
+4,PGD na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.9730033745781778
+4,PGD z MLP bazowej,las przed obroną,spójny,0.15,DoS Hulk,0.03618878418044184
+4,PGD z MLP bazowej,las przed obroną,spójny,0.15,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,DoS Hulk,0.9029043720067975
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.15,FTP-Patator,0.3228346456692913
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,DoS Hulk,1.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.15,FTP-Patator,1.0
+4,silny atak na tym modelu,MLP po obronie,spójny,0.15,DoS Hulk,0.9006642978526186
+4,silny atak na tym modelu,MLP po obronie,spójny,0.15,FTP-Patator,0.7120359955005624
+4,PGD na tym modelu,MLP przed obroną,spójny,0.2,DoS Hulk,3.862196817549822e-05
+4,PGD na tym modelu,MLP przed obroną,spójny,0.2,FTP-Patator,0.0
+4,PGD na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.5785184613007879
+4,PGD na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.4184476940382452
+4,PGD z MLP bazowej,las przed obroną,spójny,0.2,DoS Hulk,0.0064498686853082035
+4,PGD z MLP bazowej,las przed obroną,spójny,0.2,FTP-Patator,0.0
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,DoS Hulk,0.8595319017457129
+4,PGD z MLP bazowej,las po obronie (maska),spójny,0.2,FTP-Patator,0.012373453318335208
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,DoS Hulk,1.0
+4,PGD z MLP bazowej,las po obronie (maska + spójne),spójny,0.2,FTP-Patator,1.0
+4,silny atak na tym modelu,MLP po obronie,spójny,0.2,DoS Hulk,0.4804186621350224
+4,silny atak na tym modelu,MLP po obronie,spójny,0.2,FTP-Patator,0.0011248593925759281

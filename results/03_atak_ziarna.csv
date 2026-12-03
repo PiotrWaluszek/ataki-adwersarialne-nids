@@ -1,0 +1,1261 @@
+ziarno,model,metoda,wariant,eps,atak,recall,asr
+0,MLP,FGSM,bez ograniczeń,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,FGSM,bez ograniczeń,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,PGD,bez ograniczeń,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,PGD,bez ograniczeń,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,FGSM,bez ograniczeń,0.01,DoS Hulk,0.8873397188320716,0.10404398861287678
+0,MLP,FGSM,bez ograniczeń,0.01,FTP-Patator,0.8267716535433071,0.17229729729729726
+0,las losowy,FGSM,bez ograniczeń,0.01,DoS Hulk,0.027267109531901746,0.9727191931682059
+0,las losowy,FGSM,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.01,DoS Hulk,0.8863741696276842,0.10501891354365711
+0,MLP,PGD,bez ograniczeń,0.01,FTP-Patator,0.6760404949381328,0.32319819819819817
+0,las losowy,PGD,bez ograniczeń,0.01,DoS Hulk,0.03545496678510737,0.9645272228447777
+0,las losowy,PGD,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.989378958751738,0.0022228288421791698
+0,MLP,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.9921259842519685,0.006756756756756799
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.040591688552448636,0.9593879207079099
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.08098987626546682,0.9189189189189189
+0,MLP,FGSM,bez ograniczeń,0.02,DoS Hulk,0.7649467016839178,0.22762547283859147
+0,MLP,FGSM,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.02,DoS Hulk,0.002549049899582883,0.9974496696162912
+0,las losowy,FGSM,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.02,DoS Hulk,0.761316236675421,0.23129119057832548
+0,MLP,PGD,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.02,DoS Hulk,0.005098099799165766,0.9948993392325824
+0,las losowy,PGD,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.9784875637262475,0.015598798892485277
+0,MLP,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.9077615298087739,0.09121621621621623
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.007724393635099644,0.9922717261099734
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.0011248593925759281,0.9988738738738738
+0,MLP,FGSM,bez ograniczeń,0.05,DoS Hulk,0.024679437664143364,0.9750809187692547
+0,MLP,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.880387764560482,0.11562609679054714
+0,MLP,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.5230596175478065,0.4774774774774775
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,7.724393635099645e-05,0.9999227172610997
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+0,MLP,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+0,MLP,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,0.6438282094855554,0.3539367468704909
+0,MLP,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.27671541057367827,0.7240990990990991
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+0,MLP,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+0,MLP,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.4796076008033369,0.5182310962055922
+0,MLP,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.2080989876265467,0.7916666666666666
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+0,MLP,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+0,MLP,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+0,las losowy,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+0,MLP,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+0,las losowy,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.36169473196354085,0.6364309948133994
+0,MLP,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.1732283464566929,0.8265765765765766
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+0,las losowy,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+0,MLP,FGSM,z maską,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,FGSM,z maską,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,PGD,z maską,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,PGD,z maską,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,losowe zaburzenie,z maską,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,losowe zaburzenie,z maską,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,FGSM,z maską,0.01,DoS Hulk,0.9807276378804264,0.009749249307803298
+0,MLP,FGSM,z maską,0.01,FTP-Patator,0.9887514060742407,0.010135135135135087
+0,las losowy,FGSM,z maską,0.01,DoS Hulk,0.9195504402904372,0.08014220023957652
+0,las losowy,FGSM,z maską,0.01,FTP-Patator,0.9966254218222722,0.0022522522522522292
+0,MLP,PGD,z maską,0.01,DoS Hulk,0.9806503939440754,0.009827243302265698
+0,MLP,PGD,z maską,0.01,FTP-Patator,0.9865016872890888,0.012387387387387427
+0,las losowy,PGD,z maską,0.01,DoS Hulk,0.9195504402904372,0.08014220023957652
+0,las losowy,PGD,z maską,0.01,FTP-Patator,0.9966254218222722,0.0022522522522522292
+0,MLP,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9906534837015294,0.00062395195569942
+0,MLP,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+0,las losowy,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9585586281476904,0.04111441709494179
+0,las losowy,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+0,MLP,FGSM,z maską,0.02,DoS Hulk,0.9084273134558937,0.08275162812463444
+0,MLP,FGSM,z maską,0.02,FTP-Patator,0.8031496062992126,0.19594594594594594
+0,las losowy,FGSM,z maską,0.02,DoS Hulk,0.510775529120964,0.48904517176088724
+0,las losowy,FGSM,z maską,0.02,FTP-Patator,0.8582677165354331,0.14076576576576572
+0,MLP,PGD,z maską,0.02,DoS Hulk,0.9052603120655028,0.08594938189759393
+0,MLP,PGD,z maską,0.02,FTP-Patator,0.6490438695163104,0.35022522522522526
+0,las losowy,PGD,z maską,0.02,DoS Hulk,0.5114707245481229,0.4883496271107848
+0,las losowy,PGD,z maską,0.02,FTP-Patator,0.6614173228346457,0.33783783783783783
+0,MLP,losowe zaburzenie,z maską,0.02,DoS Hulk,0.989996910242546,0.004640642670514339
+0,MLP,losowe zaburzenie,z maską,0.02,FTP-Patator,0.968503937007874,0.030405405405405372
+0,las losowy,losowe zaburzenie,z maską,0.02,DoS Hulk,0.7530511354858643,0.24672514393910117
+0,las losowy,losowe zaburzenie,z maską,0.02,FTP-Patator,0.9595050618672666,0.0394144144144144
+0,MLP,FGSM,z maską,0.05,DoS Hulk,0.7518538544724239,0.24084545489997267
+0,MLP,FGSM,z maską,0.05,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,z maską,0.05,DoS Hulk,0.11343272053143828,0.8866262220333089
+0,las losowy,FGSM,z maską,0.05,FTP-Patator,0.0022497187851518562,0.9977477477477478
+0,MLP,PGD,z maską,0.05,DoS Hulk,0.7471805963231887,0.24556409156494952
+0,MLP,PGD,z maską,0.05,FTP-Patator,0.0,1.0
+0,las losowy,PGD,z maską,0.05,DoS Hulk,0.09713424996137804,0.9029328799412651
+0,las losowy,PGD,z maską,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+0,MLP,losowe zaburzenie,z maską,0.05,DoS Hulk,0.9389386683145373,0.05982139375268103
+0,MLP,losowe zaburzenie,z maską,0.05,FTP-Patator,0.4341957255343082,0.5664414414414414
+0,las losowy,losowe zaburzenie,z maską,0.05,DoS Hulk,0.5443766414336475,0.4553885389698211
+0,las losowy,losowe zaburzenie,z maską,0.05,FTP-Patator,0.46231721034870643,0.5371621621621622
+0,MLP,FGSM,z maską,0.1,DoS Hulk,0.1435578557083269,0.8550481612915806
+0,MLP,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,z maską,0.1,DoS Hulk,0.09450795612544416,0.9055604930638742
+0,las losowy,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+0,MLP,PGD,z maską,0.1,DoS Hulk,0.04039857871157114,0.959209140896151
+0,MLP,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+0,las losowy,PGD,z maską,0.1,DoS Hulk,0.05773984242236985,0.942308435410951
+0,las losowy,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,z maską,0.1,DoS Hulk,0.7232349760543797,0.27648871036930156
+0,MLP,losowe zaburzenie,z maską,0.1,FTP-Patator,0.10236220472440945,0.8986486486486487
+0,las losowy,losowe zaburzenie,z maską,0.1,DoS Hulk,0.513092847211494,0.4866880482244291
+0,las losowy,losowe zaburzenie,z maską,0.1,FTP-Patator,0.3194600674915636,0.6801801801801801
+0,MLP,FGSM,z maską,0.15,DoS Hulk,0.008110613316854627,0.9918106305814453
+0,MLP,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,z maską,0.15,DoS Hulk,0.07071682372933724,0.9292476525368059
+0,las losowy,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+0,MLP,PGD,z maską,0.15,DoS Hulk,3.862196817549822e-05,0.9999610030027688
+0,MLP,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+0,las losowy,PGD,z maską,0.15,DoS Hulk,0.00934651629847057,0.9906487885930677
+0,las losowy,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,z maską,0.15,DoS Hulk,0.45508265101189554,0.5435401474086495
+0,MLP,losowe zaburzenie,z maską,0.15,FTP-Patator,0.025871766029246346,0.9740990990990991
+0,las losowy,losowe zaburzenie,z maską,0.15,DoS Hulk,0.45809516452958443,0.5417133583214189
+0,las losowy,losowe zaburzenie,z maską,0.15,FTP-Patator,0.24296962879640044,0.7567567567567568
+0,MLP,FGSM,z maską,0.2,DoS Hulk,0.0006565734589834698,0.9993370510470694
+0,MLP,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,z maską,0.2,DoS Hulk,0.032403831299243006,0.9675798910313381
+0,las losowy,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+0,MLP,PGD,z maską,0.2,DoS Hulk,0.0,1.0
+0,MLP,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+0,las losowy,PGD,z maską,0.2,DoS Hulk,0.0037077089448478294,0.9962904285327872
+0,las losowy,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,z maską,0.2,DoS Hulk,0.2851846130078789,0.7129821003782708
+0,MLP,losowe zaburzenie,z maską,0.2,FTP-Patator,0.013498312710911136,0.9864864864864865
+0,las losowy,losowe zaburzenie,z maską,0.2,DoS Hulk,0.3783794222153561,0.6214691448664941
+0,las losowy,losowe zaburzenie,z maską,0.2,FTP-Patator,0.2092238470191226,0.7905405405405406
+0,MLP,FGSM,spójny,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,FGSM,spójny,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,PGD,spójny,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,PGD,spójny,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,losowe zaburzenie,spójny,0.0,DoS Hulk,0.990383129924301,0.0
+0,MLP,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,losowe zaburzenie,spójny,0.0,DoS Hulk,0.9994979144137185,0.0
+0,las losowy,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+0,MLP,FGSM,spójny,0.01,DoS Hulk,0.9861347134249961,0.004328666692664629
+0,MLP,FGSM,spójny,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+0,las losowy,FGSM,spójny,0.01,DoS Hulk,0.9192028425768577,0.08045133119517756
+0,las losowy,FGSM,spójny,0.01,FTP-Patator,0.9966254218222722,0.0022522522522522292
+0,MLP,PGD,spójny,0.01,DoS Hulk,0.9859416035841186,0.004484654681589539
+0,MLP,PGD,spójny,0.01,FTP-Patator,0.9966254218222722,0.0022522522522522292
+0,las losowy,PGD,spójny,0.01,DoS Hulk,0.9192028425768577,0.08045133119517756
+0,las losowy,PGD,spójny,0.01,FTP-Patator,0.9966254218222722,0.0022522522522522292
+0,MLP,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9914645450332149,3.899699723119987e-05
+0,MLP,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+0,las losowy,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9574772130387764,0.042196375439545575
+0,las losowy,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+0,MLP,FGSM,spójny,0.02,DoS Hulk,0.9736984396724857,0.016885699801115317
+0,MLP,FGSM,spójny,0.02,FTP-Patator,0.9786276715410573,0.020270270270270285
+0,las losowy,FGSM,spójny,0.02,DoS Hulk,0.5090375405530666,0.4907840333861432
+0,las losowy,FGSM,spójny,0.02,FTP-Patator,0.6512935883014623,0.347972972972973
+0,MLP,PGD,spójny,0.02,DoS Hulk,0.9733508419589062,0.017197675778965027
+0,MLP,PGD,spójny,0.02,FTP-Patator,0.9730033745781778,0.025900900900900914
+0,las losowy,PGD,spójny,0.02,DoS Hulk,0.5093851382666461,0.49043626106109206
+0,las losowy,PGD,spójny,0.02,FTP-Patator,0.6524184476940382,0.34684684684684686
+0,MLP,losowe zaburzenie,spójny,0.02,DoS Hulk,0.9955198516916423,0.0007409429473930196
+0,MLP,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9977502812148481,0.0011261261261261701
+0,las losowy,losowe zaburzenie,spójny,0.02,DoS Hulk,0.7532828672949173,0.2465705784613007
+0,las losowy,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9302587176602924,0.06869369369369371
+0,MLP,FGSM,spójny,0.05,DoS Hulk,0.858373242700448,0.1334087275279804
+0,MLP,FGSM,spójny,0.05,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,spójny,0.05,DoS Hulk,0.10740769349606057,0.8926542756675296
+0,las losowy,FGSM,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+0,MLP,PGD,spójny,0.05,DoS Hulk,0.8538930943920903,0.13781538821510741
+0,MLP,PGD,spójny,0.05,FTP-Patator,0.0,1.0
+0,las losowy,PGD,spójny,0.05,DoS Hulk,0.09701838405685154,0.9030488040496155
+0,las losowy,PGD,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+0,MLP,losowe zaburzenie,spójny,0.05,DoS Hulk,0.9733122199907307,0.025855009164294396
+0,MLP,losowe zaburzenie,spójny,0.05,FTP-Patator,0.6377952755905512,0.3626126126126126
+0,las losowy,losowe zaburzenie,spójny,0.05,DoS Hulk,0.5446856171790514,0.45531125623092084
+0,las losowy,losowe zaburzenie,spójny,0.05,FTP-Patator,0.421822272215973,0.5777027027027026
+0,MLP,FGSM,spójny,0.1,DoS Hulk,0.44534991503167004,0.5504426159185742
+0,MLP,FGSM,spójny,0.1,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,spójny,0.1,DoS Hulk,0.06156341727174417,0.9385215812048379
+0,las losowy,FGSM,spójny,0.1,FTP-Patator,0.0,1.0
+0,MLP,PGD,spójny,0.1,DoS Hulk,0.44048354704155723,0.5552392465780135
+0,MLP,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+0,las losowy,PGD,spójny,0.1,DoS Hulk,0.05484319480920748,0.9452451794891611
+0,las losowy,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,spójny,0.1,DoS Hulk,0.8454348833616561,0.15454510002729793
+0,MLP,losowe zaburzenie,spójny,0.1,FTP-Patator,0.07424071991001124,0.9268018018018018
+0,las losowy,losowe zaburzenie,spójny,0.1,DoS Hulk,0.4560868221844585,0.5439545577495266
+0,las losowy,losowe zaburzenie,spójny,0.1,FTP-Patator,0.2980877390326209,0.7015765765765766
+0,MLP,FGSM,spójny,0.15,DoS Hulk,0.058589525722230806,0.9408415552002496
+0,MLP,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,spójny,0.15,DoS Hulk,0.032403831299243006,0.9675798910313381
+0,las losowy,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+0,MLP,PGD,spójny,0.15,DoS Hulk,0.0033214892630928474,0.9966462582381157
+0,MLP,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+0,las losowy,PGD,spójny,0.15,DoS Hulk,0.0152170554611463,0.9847753004366475
+0,las losowy,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,spójny,0.15,DoS Hulk,0.597443225706782,0.4015910774870335
+0,MLP,losowe zaburzenie,spójny,0.15,FTP-Patator,0.006749156355455568,0.9932432432432432
+0,las losowy,losowe zaburzenie,spójny,0.15,DoS Hulk,0.206125444152634,0.793925576722439
+0,las losowy,losowe zaburzenie,spójny,0.15,FTP-Patator,0.2215973003374578,0.7781531531531531
+0,MLP,FGSM,spójny,0.2,DoS Hulk,0.0025104279314073843,0.9974651951799711
+0,MLP,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+0,las losowy,FGSM,spójny,0.2,DoS Hulk,0.018808898501467636,0.981181653077785
+0,las losowy,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+0,MLP,PGD,spójny,0.2,DoS Hulk,0.0005407075544569751,0.999454042038763
+0,MLP,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+0,las losowy,PGD,spójny,0.2,DoS Hulk,0.003939440753900819,0.9960585803160864
+0,las losowy,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+0,MLP,losowe zaburzenie,spójny,0.2,DoS Hulk,0.30183068129151863,0.6968763405217798
+0,MLP,losowe zaburzenie,spójny,0.2,FTP-Patator,0.0022497187851518562,0.9977477477477478
+0,las losowy,losowe zaburzenie,spójny,0.2,DoS Hulk,0.13096709408311447,0.868967116194598
+0,las losowy,losowe zaburzenie,spójny,0.2,FTP-Patator,0.18222722159730034,0.8175675675675675
+1,MLP,FGSM,bez ograniczeń,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,FGSM,bez ograniczeń,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,PGD,bez ograniczeń,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,PGD,bez ograniczeń,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,FGSM,bez ograniczeń,0.01,DoS Hulk,0.9580179205932334,0.03335801410701067
+1,MLP,FGSM,bez ograniczeń,0.01,FTP-Patator,0.813273340832396,0.18581081081081086
+1,las losowy,FGSM,bez ograniczeń,0.01,DoS Hulk,0.0368839796076008,0.9631074712199644
+1,las losowy,FGSM,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.01,DoS Hulk,0.956434419898038,0.03495576945559409
+1,MLP,PGD,bez ograniczeń,0.01,FTP-Patator,0.7649043869516311,0.23423423423423428
+1,las losowy,PGD,bez ograniczeń,0.01,DoS Hulk,0.03846748030279623,0.9615236034922352
+1,las losowy,PGD,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.9909238374787579,0.0010521803515062267
+1,MLP,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.05739224470879036,0.942594452599861
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.172103487064117,0.8277027027027027
+1,MLP,FGSM,bez ograniczeń,0.02,DoS Hulk,0.8218368608064267,0.17076497408518765
+1,MLP,FGSM,bez ograniczeń,0.02,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,las losowy,FGSM,bez ograniczeń,0.02,DoS Hulk,0.010814151089139502,0.9891833423472147
+1,las losowy,FGSM,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.02,DoS Hulk,0.8202533601112313,0.17236272943377107
+1,MLP,PGD,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.02,DoS Hulk,0.011277614707245481,0.9887197713049525
+1,las losowy,PGD,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.9871002626293836,0.007014535676707845
+1,MLP,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.9471316085489314,0.05292792792792789
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.016375714506411246,0.983620489840068
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.024746906636670417,0.9752252252252253
+1,MLP,FGSM,bez ograniczeń,0.05,DoS Hulk,0.2530511354858644,0.7446709013678345
+1,MLP,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+1,las losowy,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.05,DoS Hulk,0.23814305577012204,0.759713183430108
+1,MLP,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.9117101807508111,0.0842523674057909
+1,MLP,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.5635545556805399,0.4369369369369369
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.0005793295226324734,0.9994205361971722
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+1,MLP,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+1,MLP,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+1,las losowy,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,0.6920284257685771,0.3053271501500331
+1,MLP,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.34308211473565803,0.6576576576576576
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,3.862196817549822e-05,0.9999613690798115
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+1,MLP,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+1,MLP,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+1,las losowy,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.5244090838869149,0.4734032188924827
+1,MLP,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.24971878515185603,0.7511261261261262
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+1,MLP,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+1,MLP,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+1,las losowy,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+1,MLP,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+1,las losowy,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.3934806117719759,0.6048088539028097
+1,MLP,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.20247469066366705,0.7972972972972973
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+1,las losowy,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+1,MLP,FGSM,z maską,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,FGSM,z maską,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,PGD,z maską,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,PGD,z maską,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,losowe zaburzenie,z maską,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,losowe zaburzenie,z maską,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,FGSM,z maską,0.01,DoS Hulk,0.9877568360883671,0.003351389267760463
+1,MLP,FGSM,z maską,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+1,las losowy,FGSM,z maską,0.01,DoS Hulk,0.9220608682218446,0.0777254114193
+1,las losowy,FGSM,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+1,MLP,PGD,z maską,0.01,DoS Hulk,0.9876795921520161,0.0034293285530572204
+1,MLP,PGD,z maską,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+1,las losowy,PGD,z maską,0.01,DoS Hulk,0.9223698439672485,0.07741636405779184
+1,las losowy,PGD,z maską,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+1,MLP,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9915031670013904,0.00015587857059351506
+1,MLP,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9593310675112003,0.04048520435756775
+1,las losowy,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+1,MLP,FGSM,z maską,0.02,DoS Hulk,0.9695658890777074,0.021706090955145974
+1,MLP,FGSM,z maską,0.02,FTP-Patator,0.7041619797525309,0.29504504504504503
+1,las losowy,FGSM,z maską,0.02,DoS Hulk,0.5387764560482002,0.4610986633701615
+1,las losowy,FGSM,z maską,0.02,FTP-Patator,0.9865016872890888,0.012387387387387427
+1,MLP,PGD,z maską,0.02,DoS Hulk,0.967209949019002,0.024083239156696967
+1,MLP,PGD,z maską,0.02,FTP-Patator,0.6974128233970753,0.30180180180180183
+1,las losowy,PGD,z maską,0.02,DoS Hulk,0.5663525413255059,0.433516186355559
+1,las losowy,PGD,z maską,0.02,FTP-Patator,0.9741282339707537,0.024774774774774744
+1,MLP,losowe zaburzenie,z maską,0.02,DoS Hulk,0.9925459601421288,0.0012859982073963883
+1,MLP,losowe zaburzenie,z maską,0.02,FTP-Patator,0.984251968503937,0.014639639639639657
+1,las losowy,losowe zaburzenie,z maską,0.02,DoS Hulk,0.7558319171945003,0.24403152283087381
+1,las losowy,losowe zaburzenie,z maską,0.02,FTP-Patator,0.9966254218222722,0.0022522522522522292
+1,MLP,FGSM,z maską,0.05,DoS Hulk,0.8139966012668005,0.1786758115428082
+1,MLP,FGSM,z maską,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,las losowy,FGSM,z maską,0.05,DoS Hulk,0.19175807199134867,0.8081974812640037
+1,las losowy,FGSM,z maską,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,PGD,z maską,0.05,DoS Hulk,0.8130696740305886,0.17961108296636918
+1,MLP,PGD,z maską,0.05,FTP-Patator,0.0,1.0
+1,las losowy,PGD,z maską,0.05,DoS Hulk,0.20284257685771667,0.7971104071698988
+1,las losowy,PGD,z maską,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,losowe zaburzenie,z maską,0.05,DoS Hulk,0.9587517379885679,0.03857994622189309
+1,MLP,losowe zaburzenie,z maską,0.05,FTP-Patator,0.6377952755905512,0.3626126126126126
+1,las losowy,losowe zaburzenie,z maską,0.05,DoS Hulk,0.5553839023636644,0.4445259986092869
+1,las losowy,losowe zaburzenie,z maską,0.05,FTP-Patator,0.49943757030371205,0.5
+1,MLP,FGSM,z maską,0.1,DoS Hulk,0.2982774602193728,0.6990374498265851
+1,MLP,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,z maską,0.1,DoS Hulk,0.16437509655492044,0.8355868036776636
+1,las losowy,FGSM,z maską,0.1,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,PGD,z maską,0.1,DoS Hulk,0.2777305731500077,0.7197692997155216
+1,MLP,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+1,las losowy,PGD,z maską,0.1,DoS Hulk,0.07152788506102271,0.928455535810863
+1,las losowy,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,z maską,0.1,DoS Hulk,0.7597327359802255,0.23826039515217645
+1,MLP,losowe zaburzenie,z maską,0.1,FTP-Patator,0.23284589426321708,0.7680180180180181
+1,las losowy,losowe zaburzenie,z maską,0.1,DoS Hulk,0.5418275915340646,0.458085451595457
+1,las losowy,losowe zaburzenie,z maską,0.1,FTP-Patator,0.3610798650168729,0.6385135135135135
+1,MLP,FGSM,z maską,0.15,DoS Hulk,0.06894021319326434,0.9304391878726472
+1,MLP,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,z maską,0.15,DoS Hulk,0.12505793295226325,0.8749130804295758
+1,las losowy,FGSM,z maską,0.15,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,PGD,z maską,0.15,DoS Hulk,0.004055306658427313,0.9959081875219205
+1,MLP,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+1,las losowy,PGD,z maską,0.15,DoS Hulk,0.028387146608991193,0.9716062736614386
+1,las losowy,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,z maską,0.15,DoS Hulk,0.5721844585200062,0.42457425665406645
+1,MLP,losowe zaburzenie,z maską,0.15,FTP-Patator,0.09786276715410573,0.902027027027027
+1,las losowy,losowe zaburzenie,z maską,0.15,DoS Hulk,0.4806890159122509,0.5191995673336939
+1,las losowy,losowe zaburzenie,z maską,0.15,FTP-Patator,0.30033745781777277,0.6993243243243243
+1,MLP,FGSM,z maską,0.2,DoS Hulk,0.004596014212884288,0.9953626125248431
+1,MLP,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,z maską,0.2,DoS Hulk,0.09825428703846747,0.9017229390404079
+1,las losowy,FGSM,z maską,0.2,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,PGD,z maską,0.2,DoS Hulk,0.0007724393635099645,0.9992206071470324
+1,MLP,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+1,las losowy,PGD,z maską,0.2,DoS Hulk,0.0042097945311293065,0.9957892296994515
+1,las losowy,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,z maską,0.2,DoS Hulk,0.39228333075853544,0.6050037021160516
+1,MLP,losowe zaburzenie,z maską,0.2,FTP-Patator,0.04274465691788527,0.9572072072072072
+1,las losowy,losowe zaburzenie,z maską,0.2,DoS Hulk,0.42047736752664916,0.5794251719075949
+1,las losowy,losowe zaburzenie,z maską,0.2,FTP-Patator,0.26659167604049494,0.7331081081081081
+1,MLP,FGSM,spójny,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,FGSM,spójny,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,PGD,spójny,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,PGD,spójny,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,losowe zaburzenie,spójny,0.0,DoS Hulk,0.9910783253514599,0.0
+1,MLP,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,losowe zaburzenie,spójny,0.0,DoS Hulk,0.999768268190947,0.0
+1,las losowy,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+1,MLP,FGSM,spójny,0.01,DoS Hulk,0.9908465935424069,0.00027278749853865136
+1,MLP,FGSM,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,FGSM,spójny,0.01,DoS Hulk,0.9194731963540862,0.08035231399211928
+1,las losowy,FGSM,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+1,MLP,PGD,spójny,0.01,DoS Hulk,0.9906534837015294,0.00042866606913216643
+1,MLP,PGD,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,PGD,spójny,0.01,DoS Hulk,0.9219063803491426,0.07787993510005409
+1,las losowy,PGD,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+1,MLP,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9917348988104434,0.0
+1,MLP,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+1,las losowy,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9583268963386374,0.04148960828246928
+1,las losowy,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+1,MLP,FGSM,spójny,0.02,DoS Hulk,0.9867526649158042,0.0043645999766182
+1,MLP,FGSM,spójny,0.02,FTP-Patator,0.9887514060742407,0.010135135135135087
+1,las losowy,FGSM,spójny,0.02,DoS Hulk,0.5322879653947166,0.4676272888820212
+1,las losowy,FGSM,spójny,0.02,FTP-Patator,0.983127109111361,0.015765765765765716
+1,MLP,PGD,spójny,0.02,DoS Hulk,0.9857484937432411,0.005377810685476048
+1,MLP,PGD,spójny,0.02,FTP-Patator,0.9853768278965129,0.013513513513513487
+1,las losowy,PGD,spójny,0.02,DoS Hulk,0.5476981306967403,0.4521749208066136
+1,las losowy,PGD,spójny,0.02,FTP-Patator,0.968503937007874,0.030405405405405372
+1,MLP,losowe zaburzenie,spójny,0.02,DoS Hulk,0.9948632782326587,0.0002338178558902726
+1,MLP,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9977502812148481,0.0011261261261261701
+1,las losowy,losowe zaburzenie,spójny,0.02,DoS Hulk,0.7542097945311294,0.24565402147879167
+1,las losowy,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9932508436445444,0.005630630630630629
+1,MLP,FGSM,spójny,0.05,DoS Hulk,0.8818167773829755,0.11102451190522578
+1,MLP,FGSM,spójny,0.05,FTP-Patator,0.06974128233970754,0.9301801801801802
+1,las losowy,FGSM,spójny,0.05,DoS Hulk,0.17700448014830836,0.8229931236962065
+1,las losowy,FGSM,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,PGD,spójny,0.05,DoS Hulk,0.8747489572068593,0.11737656365691129
+1,MLP,PGD,spójny,0.05,FTP-Patator,0.01124859392575928,0.9887387387387387
+1,las losowy,PGD,spójny,0.05,DoS Hulk,0.20114321025799475,0.7988487985783821
+1,las losowy,PGD,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,losowe zaburzenie,spójny,0.05,DoS Hulk,0.9882975436428241,0.010404894587116686
+1,MLP,losowe zaburzenie,spójny,0.05,FTP-Patator,0.8571428571428571,0.14301801801801806
+1,las losowy,losowe zaburzenie,spójny,0.05,DoS Hulk,0.55465008496833,0.44525998609286876
+1,las losowy,losowe zaburzenie,spójny,0.05,FTP-Patator,0.43194600674915634,0.5675675675675675
+1,MLP,FGSM,spójny,0.1,DoS Hulk,0.4372393017148154,0.560695218424847
+1,MLP,FGSM,spójny,0.1,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,las losowy,FGSM,spójny,0.1,DoS Hulk,0.15298161594314846,0.8470215560534652
+1,las losowy,FGSM,spójny,0.1,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,PGD,spójny,0.1,DoS Hulk,0.402093310675112,0.594287050387748
+1,MLP,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+1,las losowy,PGD,spójny,0.1,DoS Hulk,0.11350996446778928,0.886463725565943
+1,las losowy,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,spójny,0.1,DoS Hulk,0.8808126062104125,0.11858462257901092
+1,MLP,losowe zaburzenie,spójny,0.1,FTP-Patator,0.27334083239595053,0.7274774774774775
+1,las losowy,losowe zaburzenie,spójny,0.1,DoS Hulk,0.5038621968175498,0.496059646140771
+1,las losowy,losowe zaburzenie,spójny,0.1,FTP-Patator,0.27896512935883017,0.7207207207207207
+1,MLP,FGSM,spójny,0.15,DoS Hulk,0.2780395488954117,0.7213670550641051
+1,MLP,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,spójny,0.15,DoS Hulk,0.07075544569751274,0.9292281542146335
+1,las losowy,FGSM,spójny,0.15,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,PGD,spójny,0.15,DoS Hulk,0.26969720376950407,0.727874985386384
+1,MLP,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+1,las losowy,PGD,spójny,0.15,DoS Hulk,0.03298316082187548,0.9670478250791934
+1,las losowy,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,spójny,0.15,DoS Hulk,0.6603197898964931,0.33829546783055997
+1,MLP,losowe zaburzenie,spójny,0.15,FTP-Patator,0.047244094488188976,0.9538288288288288
+1,las losowy,losowe zaburzenie,spójny,0.15,DoS Hulk,0.24818476749575158,0.7517577068685776
+1,las losowy,losowe zaburzenie,spójny,0.15,FTP-Patator,0.24296962879640044,0.7567567567567568
+1,MLP,FGSM,spójny,0.2,DoS Hulk,0.02348215665070292,0.9781770001169089
+1,MLP,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+1,las losowy,FGSM,spójny,0.2,DoS Hulk,0.025065657345898346,0.9749285327976512
+1,las losowy,FGSM,spójny,0.2,FTP-Patator,0.0011248593925759281,0.9988738738738738
+1,MLP,PGD,spójny,0.2,DoS Hulk,0.0016607446315464237,0.9983243053661198
+1,MLP,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+1,las losowy,PGD,spójny,0.2,DoS Hulk,0.0035532210721458367,0.9964459553426562
+1,las losowy,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+1,MLP,losowe zaburzenie,spójny,0.2,DoS Hulk,0.4472037695040939,0.5507969291921593
+1,MLP,losowe zaburzenie,spójny,0.2,FTP-Patator,0.013498312710911136,0.9876126126126126
+1,las losowy,losowe zaburzenie,spójny,0.2,DoS Hulk,0.18156187239301716,0.8183960441937728
+1,las losowy,losowe zaburzenie,spójny,0.2,FTP-Patator,0.23959505061867267,0.7601351351351351
+2,MLP,FGSM,bez ograniczeń,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,FGSM,bez ograniczeń,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,PGD,bez ograniczeń,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,PGD,bez ograniczeń,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,FGSM,bez ograniczeń,0.01,DoS Hulk,0.9521473814305577,0.037706389788828565
+2,MLP,FGSM,bez ograniczeń,0.01,FTP-Patator,0.9718785151856018,0.027027027027026973
+2,las losowy,FGSM,bez ograniczeń,0.01,DoS Hulk,0.03190174571296153,0.9680883943749035
+2,las losowy,FGSM,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.01,DoS Hulk,0.9513749420670478,0.0384870603848706
+2,MLP,PGD,bez ograniczeń,0.01,FTP-Patator,0.9707536557930259,0.028153153153153143
+2,las losowy,PGD,bez ograniczeń,0.01,DoS Hulk,0.03178587980843504,0.9682042960902488
+2,las losowy,PGD,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.988992739069983,0.0013271400132713884
+2,MLP,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.05144446160976363,0.9485396383866481
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.11473565804274466,0.8851351351351351
+2,MLP,FGSM,bez ograniczeń,0.02,DoS Hulk,0.8161594314846284,0.17514344822202277
+2,MLP,FGSM,bez ograniczeń,0.02,FTP-Patator,0.5500562429696289,0.44932432432432434
+2,las losowy,FGSM,bez ograniczeń,0.02,DoS Hulk,0.006642978526185695,0.9933549683201978
+2,las losowy,FGSM,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.02,DoS Hulk,0.8104820021628302,0.1808813771029314
+2,MLP,PGD,bez ograniczeń,0.02,FTP-Patator,0.39032620922384703,0.6092342342342343
+2,las losowy,PGD,bez ograniczeń,0.02,DoS Hulk,0.00347597713579484,0.9965229485396384
+2,las losowy,PGD,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.9850146763479067,0.007806705960419991
+2,MLP,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.9775028121484814,0.021396396396396344
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.01757299551985169,0.9824215731726162
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.010123734533183352,0.9898648648648649
+2,MLP,FGSM,bez ograniczeń,0.05,DoS Hulk,0.00803336938050363,0.9918810258011632
+2,MLP,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+2,las losowy,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.05,DoS Hulk,0.007724393635099644,0.99219329403958
+2,MLP,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+2,las losowy,PGD,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+2,las losowy,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.9157654874092384,0.07943323314727346
+2,MLP,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.671541057367829,0.3288288288288288
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.00042484164993048044,0.9995750270437336
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+2,MLP,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+2,MLP,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+2,las losowy,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+2,las losowy,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+2,las losowy,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,0.6928781090684382,0.3039540965689528
+2,MLP,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.34308211473565803,0.6576576576576576
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,3.862196817549822e-05,0.9999613660948848
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+2,MLP,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+2,MLP,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+2,las losowy,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+2,las losowy,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+2,las losowy,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.5220145218600339,0.4751941918107655
+2,MLP,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.2440944881889764,0.7567567567567568
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+2,MLP,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+2,MLP,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+2,las losowy,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+2,MLP,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+2,las losowy,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+2,las losowy,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.39263092847211495,0.6050587454623522
+2,MLP,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.18672665916760406,0.8141891891891893
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+2,las losowy,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+2,MLP,FGSM,z maską,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,FGSM,z maską,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,PGD,z maską,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,PGD,z maską,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,losowe zaburzenie,z maską,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,losowe zaburzenie,z maską,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,FGSM,z maską,0.01,DoS Hulk,0.9845898346979762,0.0049182247550646485
+2,MLP,FGSM,z maską,0.01,FTP-Patator,0.9966254218222722,0.0022522522522522292
+2,las losowy,FGSM,z maską,0.01,DoS Hulk,0.9204387455584737,0.07935404110647504
+2,las losowy,FGSM,z maską,0.01,FTP-Patator,0.9865016872890888,0.012387387387387427
+2,MLP,PGD,z maską,0.01,DoS Hulk,0.9845898346979762,0.0049182247550646485
+2,MLP,PGD,z maską,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+2,las losowy,PGD,z maską,0.01,DoS Hulk,0.9204773675266491,0.07931540720135988
+2,las losowy,PGD,z maską,0.01,FTP-Patator,0.9853768278965129,0.013513513513513487
+2,MLP,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9887996292291055,0.0009368047152503722
+2,MLP,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9596014212884288,0.04017926131973415
+2,las losowy,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+2,MLP,FGSM,z maską,0.02,DoS Hulk,0.9607600803336938,0.02900191264296026
+2,MLP,FGSM,z maską,0.02,FTP-Patator,0.9718785151856018,0.027027027027026973
+2,las losowy,FGSM,z maską,0.02,DoS Hulk,0.5196585818013286,0.4802580744861691
+2,las losowy,FGSM,z maską,0.02,FTP-Patator,0.6636670416197975,0.3355855855855856
+2,MLP,PGD,z maską,0.02,DoS Hulk,0.9605283485246409,0.029236113821772935
+2,MLP,PGD,z maską,0.02,FTP-Patator,0.9718785151856018,0.027027027027026973
+2,las losowy,PGD,z maską,0.02,DoS Hulk,0.5196972037695041,0.4802194405810539
+2,las losowy,PGD,z maską,0.02,FTP-Patator,0.6569178852643419,0.3423423423423423
+2,MLP,losowe zaburzenie,z maską,0.02,DoS Hulk,0.989147226942685,0.003239782973574301
+2,MLP,losowe zaburzenie,z maską,0.02,FTP-Patator,0.9932508436445444,0.005630630630630629
+2,las losowy,losowe zaburzenie,z maską,0.02,DoS Hulk,0.7586513208713116,0.24115283572863544
+2,las losowy,losowe zaburzenie,z maską,0.02,FTP-Patator,0.9313835770528683,0.06756756756756754
+2,MLP,FGSM,z maską,0.05,DoS Hulk,0.7880812606210412,0.20352082438814945
+2,MLP,FGSM,z maską,0.05,FTP-Patator,0.08098987626546682,0.9189189189189189
+2,las losowy,FGSM,z maską,0.05,DoS Hulk,0.12718214120191565,0.8728558182661104
+2,las losowy,FGSM,z maską,0.05,FTP-Patator,0.0,1.0
+2,MLP,PGD,z maską,0.05,DoS Hulk,0.7825196972037695,0.2091416526796518
+2,MLP,PGD,z maską,0.05,FTP-Patator,0.012373453318335208,0.9876126126126126
+2,las losowy,PGD,z maską,0.05,DoS Hulk,0.1262552139657037,0.8737830319888734
+2,las losowy,PGD,z maską,0.05,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,z maską,0.05,DoS Hulk,0.956666151707091,0.040204535696163
+2,MLP,losowe zaburzenie,z maską,0.05,FTP-Patator,0.7930258717660292,0.20608108108108103
+2,las losowy,losowe zaburzenie,z maską,0.05,DoS Hulk,0.554263865286575,0.4456034615978983
+2,las losowy,losowe zaburzenie,z maską,0.05,FTP-Patator,0.49718785151856015,0.5022522522522522
+2,MLP,FGSM,z maską,0.1,DoS Hulk,0.10130542252433183,0.8976150513290917
+2,MLP,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,z maską,0.1,DoS Hulk,0.08755600185385447,0.9124942049142327
+2,las losowy,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+2,MLP,PGD,z maską,0.1,DoS Hulk,0.08794222153560946,0.9111206526406183
+2,MLP,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+2,las losowy,PGD,z maską,0.1,DoS Hulk,0.08346207322725166,0.9165893988564364
+2,las losowy,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,z maską,0.1,DoS Hulk,0.7774602193727792,0.21940747101760416
+2,MLP,losowe zaburzenie,z maską,0.1,FTP-Patator,0.3217097862767154,0.6790540540540541
+2,las losowy,losowe zaburzenie,z maską,0.1,DoS Hulk,0.5455739224470879,0.45429609024880235
+2,las losowy,losowe zaburzenie,z maską,0.1,FTP-Patator,0.45219347581552305,0.5472972972972974
+2,MLP,FGSM,z maską,0.15,DoS Hulk,0.015564653174725784,0.9842694874897537
+2,MLP,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,z maską,0.15,DoS Hulk,0.05175343735516762,0.9482305671457271
+2,las losowy,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+2,MLP,PGD,z maską,0.15,DoS Hulk,0.0036690869766723313,0.9962918146688005
+2,MLP,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+2,las losowy,PGD,z maską,0.15,DoS Hulk,0.029738915495133633,0.9702518930613506
+2,las losowy,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,z maską,0.15,DoS Hulk,0.5151784334929708,0.4812834224598931
+2,MLP,losowe zaburzenie,z maską,0.15,FTP-Patator,0.14960629921259844,0.8513513513513513
+2,las losowy,losowe zaburzenie,z maską,0.15,DoS Hulk,0.48180905298934035,0.5180420336887652
+2,las losowy,losowe zaburzenie,z maską,0.15,FTP-Patator,0.344206974128234,0.6554054054054055
+2,MLP,FGSM,z maską,0.2,DoS Hulk,0.006990576239765178,0.9929349311058199
+2,MLP,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,z maską,0.2,DoS Hulk,0.026687780009269274,0.9733039715654458
+2,las losowy,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+2,MLP,PGD,z maską,0.2,DoS Hulk,0.0008496832998609609,0.9991412623443539
+2,MLP,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+2,las losowy,PGD,z maską,0.2,DoS Hulk,0.0042097945311293065,0.9957889043424509
+2,las losowy,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,z maską,0.2,DoS Hulk,0.3435810288892322,0.653772590655373
+2,MLP,losowe zaburzenie,z maską,0.2,FTP-Patator,0.0798650168728909,0.920045045045045
+2,las losowy,losowe zaburzenie,z maską,0.2,DoS Hulk,0.4110922292600031,0.5887807139545665
+2,las losowy,losowe zaburzenie,z maską,0.2,FTP-Patator,0.3374578177727784,0.6621621621621622
+2,MLP,FGSM,spójny,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,FGSM,spójny,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,PGD,spójny,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,PGD,spójny,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,losowe zaburzenie,spójny,0.0,DoS Hulk,0.989456202688089,0.0
+2,MLP,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,losowe zaburzenie,spójny,0.0,DoS Hulk,0.999691024254596,0.0
+2,las losowy,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+2,MLP,FGSM,spójny,0.01,DoS Hulk,0.9882589216746486,0.0012100394238651058
+2,MLP,FGSM,spójny,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+2,las losowy,FGSM,spójny,0.01,DoS Hulk,0.9189711107678047,0.08086076340596504
+2,las losowy,FGSM,spójny,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+2,MLP,PGD,spójny,0.01,DoS Hulk,0.9882589216746486,0.0012100394238651058
+2,MLP,PGD,spójny,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+2,las losowy,PGD,spójny,0.01,DoS Hulk,0.9191255986405067,0.08059032607015915
+2,las losowy,PGD,spójny,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+2,MLP,losowe zaburzenie,spójny,0.01,DoS Hulk,0.990074154178897,7.806705960422544e-05
+2,MLP,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9585586281476904,0.04126101066295784
+2,las losowy,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+2,MLP,FGSM,spójny,0.02,DoS Hulk,0.9799938204850919,0.00960224833131662
+2,MLP,FGSM,spójny,0.02,FTP-Patator,0.9887514060742407,0.010135135135135087
+2,las losowy,FGSM,spójny,0.02,DoS Hulk,0.5192337401513981,0.48072168134755056
+2,las losowy,FGSM,spójny,0.02,FTP-Patator,0.6569178852643419,0.3423423423423423
+2,MLP,PGD,spójny,0.02,DoS Hulk,0.9798007106442145,0.00975838245052496
+2,MLP,PGD,spójny,0.02,FTP-Patator,0.9853768278965129,0.013513513513513487
+2,las losowy,PGD,spójny,0.02,DoS Hulk,0.5197358257376796,0.48010353886570856
+2,las losowy,PGD,spójny,0.02,FTP-Patator,0.6524184476940382,0.34684684684684686
+2,MLP,losowe zaburzenie,spójny,0.02,DoS Hulk,0.9922369843967248,0.0008197041258440896
+2,MLP,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9988751406074241,0.0
+2,las losowy,losowe zaburzenie,spójny,0.02,DoS Hulk,0.7566429785261857,0.2432390666048524
+2,las losowy,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9178852643419573,0.08108108108108103
+2,MLP,FGSM,spójny,0.05,DoS Hulk,0.8732813224161903,0.11756899176392521
+2,MLP,FGSM,spójny,0.05,FTP-Patator,0.5725534308211474,0.42680180180180183
+2,las losowy,FGSM,spójny,0.05,DoS Hulk,0.11995983315309748,0.8801576263328698
+2,las losowy,FGSM,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+2,MLP,PGD,spójny,0.05,DoS Hulk,0.8694191255986405,0.12131621062492681
+2,MLP,PGD,spójny,0.05,FTP-Patator,0.31046119235095615,0.6891891891891893
+2,las losowy,PGD,spójny,0.05,DoS Hulk,0.12057778464390545,0.8794235821356823
+2,las losowy,PGD,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+2,MLP,losowe zaburzenie,spójny,0.05,DoS Hulk,0.979530356866986,0.018267691947382758
+2,MLP,losowe zaburzenie,spójny,0.05,FTP-Patator,0.9448818897637795,0.05518018018018023
+2,las losowy,losowe zaburzenie,spójny,0.05,DoS Hulk,0.5542252433183995,0.4457193633132437
+2,las losowy,losowe zaburzenie,spójny,0.05,FTP-Patator,0.4668166479190101,0.5326576576576576
+2,MLP,FGSM,spójny,0.1,DoS Hulk,0.36455275760852773,0.6316796127873844
+2,MLP,FGSM,spójny,0.1,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,spójny,0.1,DoS Hulk,0.07697358257376796,0.9231185288208932
+2,las losowy,FGSM,spójny,0.1,FTP-Patator,0.0,1.0
+2,MLP,PGD,spójny,0.1,DoS Hulk,0.32952263247335084,0.6669659237284828
+2,MLP,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+2,las losowy,PGD,spójny,0.1,DoS Hulk,0.06388073536227407,0.9360995209395766
+2,las losowy,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,spójny,0.1,DoS Hulk,0.8725088830526804,0.12533666419454315
+2,MLP,losowe zaburzenie,spójny,0.1,FTP-Patator,0.3565804274465692,0.6441441441441442
+2,las losowy,losowe zaburzenie,spójny,0.1,DoS Hulk,0.4887996292291055,0.5111265646731571
+2,las losowy,losowe zaburzenie,spójny,0.1,FTP-Patator,0.37682789651293586,0.6227477477477478
+2,MLP,FGSM,spójny,0.15,DoS Hulk,0.028116792831762705,0.9715835903040712
+2,MLP,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,spójny,0.15,DoS Hulk,0.029661671558782635,0.9703291608715809
+2,las losowy,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+2,MLP,PGD,spójny,0.15,DoS Hulk,0.004866367990112776,0.9950817752449354
+2,MLP,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+2,las losowy,PGD,spójny,0.15,DoS Hulk,0.012088676038930943,0.9879075876989646
+2,las losowy,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,spójny,0.15,DoS Hulk,0.5787115711416654,0.4177368359420742
+2,MLP,losowe zaburzenie,spójny,0.15,FTP-Patator,0.08548931383577053,0.9155405405405406
+2,las losowy,losowe zaburzenie,spójny,0.15,DoS Hulk,0.2302641742623204,0.7697032916087159
+2,las losowy,losowe zaburzenie,spójny,0.15,FTP-Patator,0.3059617547806524,0.6936936936936937
+2,MLP,FGSM,spójny,0.2,DoS Hulk,0.011818322261702456,0.9880557398805574
+2,MLP,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+2,las losowy,FGSM,spójny,0.2,DoS Hulk,0.020276533292136568,0.9797171998145573
+2,las losowy,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+2,MLP,PGD,spójny,0.2,DoS Hulk,0.0016993665997219218,0.9982825246887076
+2,MLP,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+2,las losowy,PGD,spójny,0.2,DoS Hulk,0.0016607446315464237,0.9983387420800495
+2,las losowy,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+2,MLP,losowe zaburzenie,spójny,0.2,DoS Hulk,0.2808589525722231,0.7166946406963581
+2,MLP,losowe zaburzenie,spójny,0.2,FTP-Patator,0.043869516310461196,0.956081081081081
+2,las losowy,losowe zaburzenie,spójny,0.2,DoS Hulk,0.17009114784489418,0.8298562818729718
+2,las losowy,losowe zaburzenie,spójny,0.2,FTP-Patator,0.30821147356580425,0.6914414414414414
+3,MLP,FGSM,bez ograniczeń,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,FGSM,bez ograniczeń,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,PGD,bez ograniczeń,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,PGD,bez ograniczeń,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,FGSM,bez ograniczeń,0.01,DoS Hulk,0.9742391472269427,0.016837510231126007
+3,MLP,FGSM,bez ograniczeń,0.01,FTP-Patator,0.9471316085489314,0.05180180180180183
+3,las losowy,FGSM,bez ograniczeń,0.01,DoS Hulk,0.02912096400432566,0.9708700355431927
+3,las losowy,FGSM,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.01,DoS Hulk,0.9732349760543797,0.017850878902443745
+3,MLP,PGD,bez ograniczeń,0.01,FTP-Patator,0.9426321709786277,0.056306306306306286
+3,las losowy,PGD,bez ograniczeń,0.01,DoS Hulk,0.02892785416344817,0.9710632050687683
+3,las losowy,PGD,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.9907307276378804,0.0007015629262969725
+3,MLP,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.0499382048509192,0.9500463606861381
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.13048368953880765,0.8693693693693694
+3,MLP,FGSM,bez ograniczeń,0.02,DoS Hulk,0.8155414799938205,0.17698873601746112
+3,MLP,FGSM,bez ograniczeń,0.02,FTP-Patator,0.671541057367829,0.32770270270270274
+3,las losowy,FGSM,bez ograniczeń,0.02,DoS Hulk,0.0025104279314073843,0.9974887961675166
+3,las losowy,FGSM,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.02,DoS Hulk,0.8137262474895721,0.17882059476945866
+3,MLP,PGD,bez ograniczeń,0.02,FTP-Patator,0.6625421822272216,0.33671171171171166
+3,las losowy,PGD,bez ograniczeń,0.02,DoS Hulk,0.004402904372006798,0.9955957348168752
+3,las losowy,PGD,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.989996910242546,0.0031960088864637637
+3,MLP,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.9820022497187851,0.016891891891891886
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.011895566198053454,0.9881007572245403
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.012373453318335208,0.9876126126126126
+3,MLP,FGSM,bez ograniczeń,0.05,DoS Hulk,0.0015062567588444307,0.9984799469930233
+3,MLP,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+3,las losowy,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.05,DoS Hulk,0.0011972810134404448,0.9987917527380442
+3,MLP,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+3,las losowy,PGD,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+3,las losowy,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.914799938204851,0.08095256655103866
+3,MLP,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.6850393700787402,0.31418918918918914
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.00019310984087749113,0.9998068304744243
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+3,MLP,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+3,MLP,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+3,las losowy,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+3,las losowy,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+3,las losowy,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,0.6700139039085432,0.327357056553767
+3,MLP,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.3543307086614173,0.6452702702702703
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,3.862196817549822e-05,0.9999613660948848
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+3,MLP,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+3,MLP,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+3,las losowy,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+3,las losowy,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+3,las losowy,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.4973350841958906,0.5005651479128503
+3,MLP,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.2440944881889764,0.7556306306306306
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+3,MLP,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+3,MLP,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+3,las losowy,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+3,MLP,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+3,las losowy,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+3,las losowy,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.3759462382202997,0.6225201699341311
+3,MLP,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.18785151856017998,0.8119369369369369
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+3,las losowy,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+3,MLP,FGSM,z maską,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,FGSM,z maską,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,PGD,z maską,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,PGD,z maską,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,losowe zaburzenie,z maską,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,losowe zaburzenie,z maską,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,FGSM,z maską,0.01,DoS Hulk,0.9876409701838406,0.0033129360408465924
+3,MLP,FGSM,z maską,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+3,las losowy,FGSM,z maską,0.01,DoS Hulk,0.9209408311447551,0.07877453252974809
+3,las losowy,FGSM,z maską,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+3,MLP,PGD,z maską,0.01,DoS Hulk,0.9876409701838406,0.0033129360408465924
+3,MLP,PGD,z maską,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+3,las losowy,PGD,z maską,0.01,DoS Hulk,0.9209408311447551,0.07877453252974809
+3,las losowy,PGD,z maską,0.01,FTP-Patator,0.9977502812148481,0.0011261261261261701
+3,MLP,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9911169473196354,0.00031180574502087666
+3,MLP,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9607987023018693,0.03894297635605004
+3,las losowy,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+3,MLP,FGSM,z maską,0.02,DoS Hulk,0.9798007106442145,0.011225006820750671
+3,MLP,FGSM,z maską,0.02,FTP-Patator,0.8728908886389202,0.12612612612612617
+3,las losowy,FGSM,z maską,0.02,DoS Hulk,0.5225938513826665,0.47724462988718896
+3,las losowy,FGSM,z maską,0.02,FTP-Patator,0.9516310461192351,0.04729729729729726
+3,MLP,PGD,z maską,0.02,DoS Hulk,0.9781785879808435,0.012861986982110163
+3,MLP,PGD,z maską,0.02,FTP-Patator,0.8458942632170978,0.15315315315315314
+3,las losowy,PGD,z maską,0.02,DoS Hulk,0.5225938513826665,0.47724462988718896
+3,las losowy,PGD,z maską,0.02,FTP-Patator,0.7862767154105736,0.21283783783783783
+3,MLP,losowe zaburzenie,z maską,0.02,DoS Hulk,0.9914645450332149,0.000935417235062519
+3,MLP,losowe zaburzenie,z maską,0.02,FTP-Patator,0.9977502812148481,0.0011261261261261701
+3,las losowy,losowe zaburzenie,z maską,0.02,DoS Hulk,0.7518538544724239,0.2479524030288982
+3,las losowy,losowe zaburzenie,z maską,0.02,FTP-Patator,0.9763779527559056,0.022522522522522515
+3,MLP,FGSM,z maską,0.05,DoS Hulk,0.8081260621041249,0.1844720738979616
+3,MLP,FGSM,z maską,0.05,FTP-Patator,0.5489313835770528,0.4504504504504504
+3,las losowy,FGSM,z maską,0.05,DoS Hulk,0.1239378958751738,0.8760237984855509
+3,las losowy,FGSM,z maską,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+3,MLP,PGD,z maską,0.05,DoS Hulk,0.7980071064421443,0.19468371204739443
+3,MLP,PGD,z maską,0.05,FTP-Patator,0.020247469066366704,0.9797297297297297
+3,las losowy,PGD,z maską,0.05,DoS Hulk,0.11799011277614707,0.8819734198732808
+3,las losowy,PGD,z maską,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+3,MLP,losowe zaburzenie,z maską,0.05,DoS Hulk,0.97674957515835,0.01995556768133455
+3,MLP,losowe zaburzenie,z maską,0.05,FTP-Patator,0.7795275590551181,0.21959459459459463
+3,las losowy,losowe zaburzenie,z maską,0.05,DoS Hulk,0.5448401050517534,0.45503013444598983
+3,las losowy,losowe zaburzenie,z maską,0.05,FTP-Patator,0.45894263217097864,0.5405405405405406
+3,MLP,FGSM,z maską,0.1,DoS Hulk,0.1908697667233122,0.8073820010133687
+3,MLP,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,z maską,0.1,DoS Hulk,0.1330526803645914,0.8669061968783804
+3,las losowy,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+3,MLP,PGD,z maską,0.1,DoS Hulk,0.11833771048972655,0.8805783996570137
+3,MLP,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+3,las losowy,PGD,z maską,0.1,DoS Hulk,0.07469488645141356,0.9252820275073405
+3,las losowy,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,z maską,0.1,DoS Hulk,0.7903599567433957,0.20653233035818686
+3,MLP,losowe zaburzenie,z maską,0.1,FTP-Patator,0.30371203599550056,0.6959459459459459
+3,las losowy,losowe zaburzenie,z maską,0.1,DoS Hulk,0.5060636490035533,0.49381857518157934
+3,las losowy,losowe zaburzenie,z maską,0.1,FTP-Patator,0.37682789651293586,0.6227477477477478
+3,MLP,FGSM,z maską,0.15,DoS Hulk,0.006334002780781708,0.9936079822270726
+3,MLP,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,z maską,0.15,DoS Hulk,0.10733044955970956,0.8926363776850564
+3,las losowy,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+3,MLP,PGD,z maską,0.15,DoS Hulk,0.004287038467480303,0.9956736952878357
+3,MLP,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+3,las losowy,PGD,z maską,0.15,DoS Hulk,0.0325196972037695,0.9674702518930614
+3,las losowy,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,z maską,0.15,DoS Hulk,0.5292754518770276,0.4676696418131504
+3,MLP,losowe zaburzenie,z maską,0.15,FTP-Patator,0.14285714285714285,0.8569819819819819
+3,las losowy,losowe zaburzenie,z maską,0.15,DoS Hulk,0.4216360265719141,0.5782336578581363
+3,las losowy,losowe zaburzenie,z maską,0.15,FTP-Patator,0.2688413948256468,0.7308558558558558
+3,MLP,FGSM,z maską,0.2,DoS Hulk,0.000695195427158968,0.999298437073703
+3,MLP,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,z maską,0.2,DoS Hulk,0.059400587053916265,0.9405810539329316
+3,las losowy,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+3,MLP,PGD,z maską,0.2,DoS Hulk,0.00042484164993048044,0.9995712671005963
+3,MLP,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+3,las losowy,PGD,z maską,0.2,DoS Hulk,0.001892476440599413,0.9981069386493587
+3,las losowy,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,z maską,0.2,DoS Hulk,0.35281167928317625,0.6446194021124839
+3,MLP,losowe zaburzenie,z maską,0.2,FTP-Patator,0.07536557930258718,0.9245495495495495
+3,las losowy,losowe zaburzenie,z maską,0.2,DoS Hulk,0.3450486636799011,0.6548446917014372
+3,las losowy,losowe zaburzenie,z maską,0.2,FTP-Patator,0.2407199100112486,0.759009009009009
+3,MLP,FGSM,spójny,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,FGSM,spójny,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,PGD,spójny,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,PGD,spójny,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,losowe zaburzenie,spójny,0.0,DoS Hulk,0.9909238374787579,0.0
+3,MLP,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,losowe zaburzenie,spójny,0.0,DoS Hulk,0.999691024254596,0.0
+3,las losowy,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+3,MLP,FGSM,spójny,0.01,DoS Hulk,0.9891086049745095,0.0018318587519975393
+3,MLP,FGSM,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,FGSM,spójny,0.01,DoS Hulk,0.9182759153406458,0.08144027198269199
+3,las losowy,FGSM,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+3,MLP,PGD,spójny,0.01,DoS Hulk,0.9891086049745095,0.0018318587519975393
+3,MLP,PGD,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,PGD,spójny,0.01,DoS Hulk,0.9205932334311756,0.0791222376757843
+3,las losowy,PGD,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+3,MLP,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9915804109377414,0.0
+3,MLP,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9603738606519389,0.039367949312316464
+3,las losowy,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+3,MLP,FGSM,spójny,0.02,DoS Hulk,0.9873706164066121,0.003741668940250187
+3,MLP,FGSM,spójny,0.02,FTP-Patator,0.9921259842519685,0.006756756756756799
+3,las losowy,FGSM,spójny,0.02,DoS Hulk,0.5174571296153252,0.4824602070777314
+3,las losowy,FGSM,spójny,0.02,FTP-Patator,0.9921259842519685,0.006756756756756799
+3,MLP,PGD,spójny,0.02,DoS Hulk,0.98721612853391,0.003741668940250187
+3,MLP,PGD,spójny,0.02,FTP-Patator,0.9921259842519685,0.006756756756756799
+3,las losowy,PGD,spójny,0.02,DoS Hulk,0.5205082651011895,0.4793694946685211
+3,las losowy,PGD,spójny,0.02,FTP-Patator,0.9707536557930259,0.028153153153153143
+3,MLP,losowe zaburzenie,spójny,0.02,DoS Hulk,0.9928549358875328,0.0003897571812760958
+3,MLP,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9988751406074241,0.0
+3,las losowy,losowe zaburzenie,spójny,0.02,DoS Hulk,0.7527035377722848,0.2471410910214804
+3,las losowy,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9865016872890888,0.012387387387387427
+3,MLP,FGSM,spójny,0.05,DoS Hulk,0.9047196045110459,0.08730560860583858
+3,MLP,FGSM,spójny,0.05,FTP-Patator,0.6670416197975253,0.3322072072072072
+3,las losowy,FGSM,spójny,0.05,DoS Hulk,0.11343272053143828,0.8865708545819811
+3,las losowy,FGSM,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+3,MLP,PGD,spójny,0.05,DoS Hulk,0.8982697358257377,0.09350274778812795
+3,MLP,PGD,spójny,0.05,FTP-Patator,0.5815523059617548,0.4177927927927928
+3,las losowy,PGD,spójny,0.05,DoS Hulk,0.10875946238220299,0.8912455571009118
+3,las losowy,PGD,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+3,MLP,losowe zaburzenie,spójny,0.05,DoS Hulk,0.9938591070600958,0.004949916202205973
+3,MLP,losowe zaburzenie,spójny,0.05,FTP-Patator,0.906636670416198,0.09234234234234229
+3,las losowy,losowe zaburzenie,spójny,0.05,DoS Hulk,0.5510196199598332,0.44888734353268434
+3,las losowy,losowe zaburzenie,spójny,0.05,FTP-Patator,0.41394825646794153,0.5855855855855856
+3,MLP,FGSM,spójny,0.1,DoS Hulk,0.5940444925073382,0.4009042366605605
+3,MLP,FGSM,spójny,0.1,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,spójny,0.1,DoS Hulk,0.07477213038776456,0.9252433936022253
+3,las losowy,FGSM,spójny,0.1,FTP-Patator,0.0,1.0
+3,MLP,PGD,spójny,0.1,DoS Hulk,0.40101189556619804,0.5953151186810617
+3,MLP,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+3,las losowy,PGD,spójny,0.1,DoS Hulk,0.05094237602348216,0.9490418791531448
+3,las losowy,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,spójny,0.1,DoS Hulk,0.9201297698130697,0.07927661067155167
+3,MLP,losowe zaburzenie,spójny,0.1,FTP-Patator,0.33070866141732286,0.6689189189189189
+3,las losowy,losowe zaburzenie,spójny,0.1,DoS Hulk,0.45137494206704776,0.5485241848246021
+3,las losowy,losowe zaburzenie,spójny,0.1,FTP-Patator,0.3138357705286839,0.6858108108108107
+3,MLP,FGSM,spójny,0.15,DoS Hulk,0.09605283485246408,0.9033791947616635
+3,MLP,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,spójny,0.15,DoS Hulk,0.030511354858643598,0.9694792149590481
+3,las losowy,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+3,MLP,PGD,spójny,0.15,DoS Hulk,0.01347906689324888,0.9863974743734654
+3,MLP,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+3,las losowy,PGD,spójny,0.15,DoS Hulk,0.015487409238374788,0.9845078040488332
+3,las losowy,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,spójny,0.15,DoS Hulk,0.6500849683299861,0.3471177456444635
+3,MLP,losowe zaburzenie,spójny,0.15,FTP-Patator,0.07311586051743532,0.9268018018018018
+3,las losowy,losowe zaburzenie,spójny,0.15,DoS Hulk,0.20801792059323343,0.7919564209550302
+3,las losowy,losowe zaburzenie,spójny,0.15,FTP-Patator,0.23397075365579303,0.7657657657657657
+3,MLP,FGSM,spójny,0.2,DoS Hulk,0.014792213811215819,0.9850722999571268
+3,MLP,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+3,las losowy,FGSM,spójny,0.2,DoS Hulk,0.02155105824192801,0.978442280945758
+3,las losowy,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+3,MLP,PGD,spójny,0.2,DoS Hulk,0.0020469643133014057,0.9979342869392368
+3,MLP,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+3,las losowy,PGD,spójny,0.2,DoS Hulk,0.002549049899582883,0.9974501622624015
+3,las losowy,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+3,MLP,losowe zaburzenie,spójny,0.2,DoS Hulk,0.3460528348524641,0.6512842499123046
+3,MLP,losowe zaburzenie,spójny,0.2,FTP-Patator,0.024746906636670417,0.9752252252252253
+3,las losowy,losowe zaburzenie,spójny,0.2,DoS Hulk,0.12984705700602503,0.8701128110029361
+3,las losowy,losowe zaburzenie,spójny,0.2,FTP-Patator,0.23172103487064116,0.7680180180180181
+4,MLP,FGSM,bez ograniczeń,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,FGSM,bez ograniczeń,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,FGSM,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,PGD,bez ograniczeń,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,PGD,bez ograniczeń,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,PGD,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,FGSM,bez ograniczeń,0.01,DoS Hulk,0.9730804881816777,0.021135242239403218
+4,MLP,FGSM,bez ograniczeń,0.01,FTP-Patator,0.952755905511811,0.0461711711711712
+4,las losowy,FGSM,bez ograniczeń,0.01,DoS Hulk,0.041402749884134095,0.9585860536990535
+4,las losowy,FGSM,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.01,DoS Hulk,0.9704155723775684,0.02381599906756282
+4,MLP,PGD,bez ograniczeń,0.01,FTP-Patator,0.952755905511811,0.0461711711711712
+4,las losowy,PGD,bez ograniczeń,0.01,DoS Hulk,0.044453885369998454,0.9555340931041143
+4,las losowy,PGD,bez ograniczeń,0.01,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.9949019002008342,0.0015540619293679114
+4,MLP,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,1.0,0.0
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.01,DoS Hulk,0.05665842731345589,0.9433262507243577
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.01,FTP-Patator,0.12260967379077616,0.8772522522522522
+4,MLP,FGSM,bez ograniczeń,0.02,DoS Hulk,0.8386760389309439,0.1563386300944093
+4,MLP,FGSM,bez ograniczeń,0.02,FTP-Patator,0.595050618672666,0.4042792792792793
+4,las losowy,FGSM,bez ograniczeń,0.02,DoS Hulk,0.007531283794222154,0.9924666795441375
+4,las losowy,FGSM,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.02,DoS Hulk,0.834891086049745,0.1601460818213606
+4,MLP,PGD,bez ograniczeń,0.02,FTP-Patator,0.5815523059617548,0.4177927927927928
+4,las losowy,PGD,bez ograniczeń,0.02,DoS Hulk,0.007956125444152634,0.9920417230056017
+4,las losowy,PGD,bez ograniczeń,0.02,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.9909238374787579,0.0061773961692372925
+4,MLP,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.9876265466816648,0.012387387387387427
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.02,DoS Hulk,0.020392399196663063,0.9796020861502801
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.02,FTP-Patator,0.007874015748031496,0.9921171171171171
+4,MLP,FGSM,bez ograniczeń,0.05,DoS Hulk,0.040282712807044645,0.9594778351917324
+4,MLP,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+4,las losowy,FGSM,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.05,DoS Hulk,0.03958751737988568,0.9601771630599479
+4,MLP,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+4,las losowy,PGD,bez ograniczeń,0.05,DoS Hulk,0.0,1.0
+4,las losowy,PGD,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.9161130851228179,0.08151054819534553
+4,MLP,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.7277840269966255,0.2725225225225225
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.05,DoS Hulk,0.00038621968175498226,0.9996136758740584
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.05,FTP-Patator,0.0,1.0
+4,MLP,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+4,MLP,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+4,las losowy,FGSM,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+4,las losowy,PGD,bez ograniczeń,0.1,DoS Hulk,0.0,1.0
+4,las losowy,PGD,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,0.685269581337865,0.3132988849605657
+4,MLP,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.3880764904386952,0.6126126126126126
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.1,DoS Hulk,3.862196817549822e-05,0.9999613675874058
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.1,FTP-Patator,0.0,1.0
+4,MLP,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+4,MLP,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+4,las losowy,FGSM,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+4,las losowy,PGD,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+4,las losowy,PGD,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.5118569442298779,0.48692645401919266
+4,MLP,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.2575928008998875,0.7432432432432432
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.15,DoS Hulk,0.0,1.0
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.15,FTP-Patator,0.0,1.0
+4,MLP,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+4,MLP,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+4,las losowy,FGSM,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+4,MLP,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+4,las losowy,PGD,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+4,las losowy,PGD,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.3844816931870848,0.6145926415167644
+4,MLP,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.21147356580427445,0.7894144144144144
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.2,DoS Hulk,0.0,1.0
+4,las losowy,losowe zaburzenie,bez ograniczeń,0.2,FTP-Patator,0.0,1.0
+4,MLP,FGSM,z maską,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,FGSM,z maską,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,FGSM,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,PGD,z maską,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,PGD,z maską,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,PGD,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,losowe zaburzenie,z maską,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,losowe zaburzenie,z maską,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,losowe zaburzenie,z maską,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,FGSM,z maską,0.01,DoS Hulk,0.989224470879036,0.004895295077508854
+4,MLP,FGSM,z maską,0.01,FTP-Patator,0.9966254218222722,0.0022522522522522292
+4,las losowy,FGSM,z maską,0.01,DoS Hulk,0.9212884288583346,0.07846242997875219
+4,las losowy,FGSM,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+4,MLP,PGD,z maską,0.01,DoS Hulk,0.9891858489108605,0.004934146625742986
+4,MLP,PGD,z maską,0.01,FTP-Patator,0.9955005624296963,0.0033783783783783994
+4,las losowy,PGD,z maską,0.01,DoS Hulk,0.9213270508265101,0.07846242997875219
+4,las losowy,PGD,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+4,MLP,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9960219372779237,0.00042736703057622005
+4,MLP,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,losowe zaburzenie,z maską,0.01,DoS Hulk,0.9594083114475513,0.04037087116090399
+4,las losowy,losowe zaburzenie,z maską,0.01,FTP-Patator,0.9988751406074241,0.0
+4,MLP,FGSM,z maską,0.02,DoS Hulk,0.9746639888768731,0.019542328761801175
+4,MLP,FGSM,z maską,0.02,FTP-Patator,0.8503937007874016,0.14864864864864868
+4,las losowy,FGSM,z maską,0.02,DoS Hulk,0.5263401822956898,0.4735174811666989
+4,las losowy,FGSM,z maską,0.02,FTP-Patator,0.7131608548931384,0.286036036036036
+4,MLP,PGD,z maską,0.02,DoS Hulk,0.9735825737679592,0.020630172112358625
+4,MLP,PGD,z maską,0.02,FTP-Patator,0.8503937007874016,0.14864864864864868
+4,las losowy,PGD,z maską,0.02,DoS Hulk,0.5261856944229878,0.4737106432296697
+4,las losowy,PGD,z maską,0.02,FTP-Patator,0.6794150731158605,0.3198198198198198
+4,MLP,losowe zaburzenie,z maską,0.02,DoS Hulk,0.9962150471188012,0.0018260227670072737
+4,MLP,losowe zaburzenie,z maską,0.02,FTP-Patator,0.9977502812148481,0.0011261261261261701
+4,las losowy,losowe zaburzenie,z maską,0.02,DoS Hulk,0.7605051753437355,0.23932779602086152
+4,las losowy,losowe zaburzenie,z maską,0.02,FTP-Patator,0.9741282339707537,0.024774774774774744
+4,MLP,FGSM,z maską,0.05,DoS Hulk,0.8185539935115094,0.17658028672442594
+4,MLP,FGSM,z maską,0.05,FTP-Patator,0.06411698537682789,0.9358108108108109
+4,las losowy,FGSM,z maską,0.05,DoS Hulk,0.18581028889232196,0.8141394630094649
+4,las losowy,FGSM,z maską,0.05,FTP-Patator,0.0022497187851518562,0.9977477477477478
+4,MLP,PGD,z maską,0.05,DoS Hulk,0.7947242391472269,0.20055169198492562
+4,MLP,PGD,z maską,0.05,FTP-Patator,0.043869516310461196,0.956081081081081
+4,las losowy,PGD,z maską,0.05,DoS Hulk,0.174107832535146,0.8258837164380916
+4,las losowy,PGD,z maską,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+4,MLP,losowe zaburzenie,z maską,0.05,DoS Hulk,0.9621118492198363,0.03640390069544275
+4,MLP,losowe zaburzenie,z maską,0.05,FTP-Patator,0.7829021372328459,0.2173423423423423
+4,las losowy,losowe zaburzenie,z maską,0.05,DoS Hulk,0.5711416653792677,0.4287425149700599
+4,las losowy,losowe zaburzenie,z maską,0.05,FTP-Patator,0.4949381327334083,0.5045045045045045
+4,MLP,FGSM,z maską,0.1,DoS Hulk,0.21871620577784645,0.7799836823497417
+4,MLP,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,z maską,0.1,DoS Hulk,0.23733199443843658,0.7626038246088468
+4,las losowy,FGSM,z maską,0.1,FTP-Patator,0.0,1.0
+4,MLP,PGD,z maską,0.1,DoS Hulk,0.20485091920284257,0.7939313881658184
+4,MLP,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+4,las losowy,PGD,z maską,0.1,DoS Hulk,0.16147844894175808,0.8384778829437898
+4,las losowy,PGD,z maską,0.1,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,z maską,0.1,DoS Hulk,0.7350532983160822,0.26290842690081195
+4,MLP,losowe zaburzenie,z maską,0.1,FTP-Patator,0.2890888638920135,0.7117117117117118
+4,las losowy,losowe zaburzenie,z maską,0.1,DoS Hulk,0.563957979298625,0.43588951129998066
+4,las losowy,losowe zaburzenie,z maską,0.1,FTP-Patator,0.421822272215973,0.5777027027027026
+4,MLP,FGSM,z maską,0.15,DoS Hulk,0.0086899428394871,0.9912584016473056
+4,MLP,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,z maską,0.15,DoS Hulk,0.06820639579792986,0.9317751593587019
+4,las losowy,FGSM,z maską,0.15,FTP-Patator,0.0,1.0
+4,MLP,PGD,z maską,0.15,DoS Hulk,0.00027035377722848755,0.9997280391623606
+4,MLP,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+4,las losowy,PGD,z maską,0.15,DoS Hulk,0.010968638961841495,0.9890283948232567
+4,las losowy,PGD,z maską,0.15,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,z maską,0.15,DoS Hulk,0.47864205159894946,0.5194840514394499
+4,MLP,losowe zaburzenie,z maską,0.15,FTP-Patator,0.13835770528683913,0.8626126126126126
+4,las losowy,losowe zaburzenie,z maską,0.15,DoS Hulk,0.48570987177506564,0.514158779215762
+4,las losowy,losowe zaburzenie,z maską,0.15,FTP-Patator,0.3250843644544432,0.6745495495495495
+4,MLP,FGSM,z maską,0.2,DoS Hulk,0.0003089757454039858,0.9996891876141264
+4,MLP,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,z maską,0.2,DoS Hulk,0.05167619341881662,0.9483098319490052
+4,las losowy,FGSM,z maską,0.2,FTP-Patator,0.0,1.0
+4,MLP,PGD,z maską,0.2,DoS Hulk,0.00011586590452649467,0.9998834453552974
+4,MLP,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+4,las losowy,PGD,z maską,0.2,DoS Hulk,0.0006179514908079716,0.9993818813984934
+4,las losowy,PGD,z maską,0.2,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,z maską,0.2,DoS Hulk,0.3201374942067048,0.6782703290726135
+4,MLP,losowe zaburzenie,z maską,0.2,FTP-Patator,0.08098987626546682,0.9189189189189189
+4,las losowy,losowe zaburzenie,z maską,0.2,DoS Hulk,0.4280086513208713,0.5718756036314467
+4,las losowy,losowe zaburzenie,z maską,0.2,FTP-Patator,0.3160854893138358,0.6835585585585586
+4,MLP,FGSM,spójny,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,FGSM,spójny,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,FGSM,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,PGD,spójny,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,PGD,spójny,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,PGD,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,losowe zaburzenie,spójny,0.0,DoS Hulk,0.9940908388691487,0.0
+4,MLP,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,losowe zaburzenie,spójny,0.0,DoS Hulk,0.9997296462227715,0.0
+4,las losowy,losowe zaburzenie,spójny,0.0,FTP-Patator,0.9988751406074241,0.0
+4,MLP,FGSM,spójny,0.01,DoS Hulk,0.9940908388691487,0.0004662185788103512
+4,MLP,FGSM,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,FGSM,spójny,0.01,DoS Hulk,0.9195118183222617,0.08023952095808384
+4,las losowy,FGSM,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+4,MLP,PGD,spójny,0.01,DoS Hulk,0.9935501313146918,0.0005439216752787246
+4,MLP,PGD,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,PGD,spójny,0.01,DoS Hulk,0.9214042947628611,0.0783465327409697
+4,las losowy,PGD,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+4,MLP,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9974895720685926,3.8851548234242195e-05
+4,MLP,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+4,las losowy,losowe zaburzenie,spójny,0.01,DoS Hulk,0.9586358720840414,0.04114351941278738
+4,las losowy,losowe zaburzenie,spójny,0.01,FTP-Patator,0.9988751406074241,0.0
+4,MLP,FGSM,spójny,0.02,DoS Hulk,0.9906921056697049,0.004856443529274612
+4,MLP,FGSM,spójny,0.02,FTP-Patator,0.9955005624296963,0.0033783783783783994
+4,las losowy,FGSM,spójny,0.02,DoS Hulk,0.5257222308048818,0.4741742321807997
+4,las losowy,FGSM,spójny,0.02,FTP-Patator,0.9853768278965129,0.013513513513513487
+4,MLP,PGD,spójny,0.02,DoS Hulk,0.988992739069983,0.0051284043669139745
+4,MLP,PGD,spójny,0.02,FTP-Patator,0.9955005624296963,0.0033783783783783994
+4,las losowy,PGD,spójny,0.02,DoS Hulk,0.5276533292136567,0.4722039791384972
+4,las losowy,PGD,spójny,0.02,FTP-Patator,0.9932508436445444,0.005630630630630629
+4,MLP,losowe zaburzenie,spójny,0.02,DoS Hulk,0.9987254750502086,0.0002719608376393623
+4,MLP,losowe zaburzenie,spójny,0.02,FTP-Patator,1.0,0.0
+4,las losowy,losowe zaburzenie,spójny,0.02,DoS Hulk,0.759925845821103,0.23990728220977398
+4,las losowy,losowe zaburzenie,spójny,0.02,FTP-Patator,0.9955005624296963,0.0033783783783783994
+4,MLP,FGSM,spójny,0.05,DoS Hulk,0.8871466089911942,0.11014413924394884
+4,MLP,FGSM,spójny,0.05,FTP-Patator,0.6344206974128234,0.3648648648648649
+4,las losowy,FGSM,spójny,0.05,DoS Hulk,0.19886451413564035,0.8011203399652308
+4,las losowy,FGSM,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+4,MLP,PGD,spójny,0.05,DoS Hulk,0.8646300015448787,0.13023038968102874
+4,MLP,PGD,spójny,0.05,FTP-Patator,0.6524184476940382,0.34684684684684686
+4,las losowy,PGD,spójny,0.05,DoS Hulk,0.19832380658118337,0.8016611937415492
+4,las losowy,PGD,spójny,0.05,FTP-Patator,0.0011248593925759281,0.9988738738738738
+4,MLP,losowe zaburzenie,spójny,0.05,DoS Hulk,0.9904603738606519,0.008780449900928522
+4,MLP,losowe zaburzenie,spójny,0.05,FTP-Patator,0.922384701912261,0.07770270270270274
+4,las losowy,losowe zaburzenie,spójny,0.05,DoS Hulk,0.5721844585200062,0.4277380722426115
+4,las losowy,losowe zaburzenie,spójny,0.05,FTP-Patator,0.4409448818897638,0.5585585585585586
+4,MLP,FGSM,spójny,0.1,DoS Hulk,0.36613625830372315,0.6318038773845138
+4,MLP,FGSM,spójny,0.1,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,spójny,0.1,DoS Hulk,0.10964776765023945,0.8903612130577554
+4,las losowy,FGSM,spójny,0.1,FTP-Patator,0.0,1.0
+4,MLP,PGD,spójny,0.1,DoS Hulk,0.3242314228333076,0.673841252573915
+4,MLP,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+4,las losowy,PGD,spójny,0.1,DoS Hulk,0.07952263247335084,0.9204944948812053
+4,las losowy,PGD,spójny,0.1,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,spójny,0.1,DoS Hulk,0.8264714969874865,0.17320020202805086
+4,MLP,losowe zaburzenie,spójny,0.1,FTP-Patator,0.3734533183352081,0.6272522522522522
+4,las losowy,losowe zaburzenie,spójny,0.1,DoS Hulk,0.5035532210721458,0.49634923700985123
+4,las losowy,losowe zaburzenie,spójny,0.1,FTP-Patator,0.3689538807649044,0.6306306306306306
+4,MLP,FGSM,spójny,0.15,DoS Hulk,0.027073999691024253,0.972803916236062
+4,MLP,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,spójny,0.15,DoS Hulk,0.05020855862814769,0.9497778636275835
+4,las losowy,FGSM,spójny,0.15,FTP-Patator,0.0,1.0
+4,MLP,PGD,spójny,0.15,DoS Hulk,0.013208713116020392,0.9867127705039046
+4,MLP,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+4,las losowy,PGD,spójny,0.15,DoS Hulk,0.03618878418044184,0.9638400618118601
+4,las losowy,PGD,spójny,0.15,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,spójny,0.15,DoS Hulk,0.5166846902518152,0.4833521115816465
+4,MLP,losowe zaburzenie,spójny,0.15,FTP-Patator,0.0764904386951631,0.9245495495495495
+4,las losowy,losowe zaburzenie,spójny,0.15,DoS Hulk,0.24073072763788042,0.7592428047131543
+4,las losowy,losowe zaburzenie,spójny,0.15,FTP-Patator,0.2845894263217098,0.7150900900900901
+4,MLP,FGSM,spójny,0.2,DoS Hulk,0.0023559400587053916,0.9976689071059481
+4,MLP,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+4,las losowy,FGSM,spójny,0.2,DoS Hulk,0.01328595705237139,0.9867104500676067
+4,las losowy,FGSM,spójny,0.2,FTP-Patator,0.0,1.0
+4,MLP,PGD,spójny,0.2,DoS Hulk,3.862196817549822e-05,0.9999611484517658
+4,MLP,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+4,las losowy,PGD,spójny,0.2,DoS Hulk,0.0064498686853082035,0.9935483870967742
+4,las losowy,PGD,spójny,0.2,FTP-Patator,0.0,1.0
+4,MLP,losowe zaburzenie,spójny,0.2,DoS Hulk,0.24382048509192028,0.7556626131551343
+4,MLP,losowe zaburzenie,spójny,0.2,FTP-Patator,0.030371203599550055,0.9707207207207207
+4,las losowy,losowe zaburzenie,spójny,0.2,DoS Hulk,0.15958597250115866,0.840370871160904
+4,las losowy,losowe zaburzenie,spójny,0.2,FTP-Patator,0.2823397075365579,0.7173423423423424
